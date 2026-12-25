@@ -28,7 +28,8 @@
 - 適用項目已全數於首版一次納入（R034、R042 純文字 `by TaiOne` + 其他應用程式連結、統一意見許願箱連結、18 語系、`viewport-fit=cover` + `--top-gap`、零外部 CDN、穩定性底線）。
 
 ## 共用 webApps.html 與 GitHub 公開 webApps 目錄各自的登記及驗收狀態
-- GitHub 公開目錄投遞箱：待 GitHub 建倉推送完成後執行 `node ../webapp-kit/tools/publish-app.mjs nature-heuristics --publish --auto-queue`。
+- GitHub 公開目錄投遞箱：已透過 `node ../webapp-kit/tools/publish-app.mjs nature-heuristics --sync --queue` 排入投遞佇列（`directory_queue` `id: 51`，`status: pending`，`v001`，`https://peterkuo.github.io/nature-heuristics/`），待 `webApps` 專屬視窗執行 `flush` 合併公告。
+- Local 清單（`catalog.local`）：待後續清單刷新時核對同步狀態。
 
 ## 本機預覽、測試、建置及發布指令
 ```powershell
@@ -41,9 +42,12 @@ node ../webapp-kit/tools/stability-smoke.mjs nature-heuristics
 ```
 
 ## GitHub 儲存庫、分支、Pages 來源、正式網址
-- 預期儲存庫：`https://github.com/peterkuo/nature-heuristics`（公開，分支 `main`）
-- 預期正式網址：`https://peterkuo.github.io/nature-heuristics/`
-- 目前狀態：已完成本機開發、驗收與準備提交，等候 `gh-throttle` 冷卻期結束後建倉推送並啟用 Pages。
+- 儲存庫：`https://github.com/peterkuo/nature-heuristics`（公開，分支 `main`）
+- Pages 來源：`main` 分支根目錄 `/`，`https_enforced: true`
+- 正式網址：`https://peterkuo.github.io/nature-heuristics/`
+- 首次發布提交：`e72b514acf4fe616fd9065e623f4dd005e5b9d5c`（`v001 · Beta`）
+- GitHub Pages 部署：`pages build and deployment`（`51783287585`）**success**（build 5s / deploy 9s / report-build-status 3s）
+- GitHub Actions 驗證：`Verify Web App`（`51783294454`）**success**（36s，含靜態與離線驗證、Playwright 桌機＋手機煙霧測試、以及雲端 `Post-deploy Pages smoke check`）
 
 ## 已測項目與結果、實機待測項目
 - 自動化測試（2026-12-25）：

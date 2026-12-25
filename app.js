@@ -105,6 +105,7 @@ function loadState() {
   if (!state.deck.length && ITEMS.length) {
     state.deck = shuffledIds();
     state.cursor = 0;
+    if (saved) writeStorage();
   }
 }
 
@@ -120,8 +121,9 @@ function glossKey(lang) {
   return lang === 'zh-TW' ? 'zh' : 'en';
 }
 
-function pad3(n) {
-  return String(n).padStart(3, '0');
+function padIndex(n) {
+  const width = Math.max(3, String(ITEMS.length).length);
+  return String(n).padStart(width, '0');
 }
 
 function showToast(text, onUndo) {
@@ -209,7 +211,7 @@ function closeAudioQuietly() {
 function updateFeedbackLink() {
   const feedback = document.getElementById('feedback');
   if (!feedback) return;
-  const rel = typeof RELEASE === 'string' ? RELEASE : 'v001';
+  const rel = typeof RELEASE === 'string' ? RELEASE : 'v002';
   feedback.setAttribute('href', 'https://peterkuo.github.io/webApps/feedback/?app=nature-heuristics&v=' +
     encodeURIComponent(rel) + '&lang=' + encodeURIComponent(currentLang));
 }
@@ -225,7 +227,7 @@ function renderCard(item, animate) {
     const deckPos = state.deck.indexOf(item.id);
     const idxNum = deckPos >= 0 ? deckPos + 1 : 1;
 
-    document.getElementById('cardIndex').textContent = pad3(idxNum) + ' / ' + pad3(ITEMS.length);
+    document.getElementById('cardIndex').textContent = padIndex(idxNum) + ' / ' + padIndex(ITEMS.length);
     document.getElementById('cardField').textContent = item.field[gk];
     document.getElementById('cardTag').textContent = t['tag_' + item.tag] || '';
     document.getElementById('itemTitle').textContent = item.title[gk];

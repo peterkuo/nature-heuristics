@@ -13,20 +13,26 @@ const { messages, detectLanguage } = req('../locales.js');
 const { NATURE_HEURISTICS } = req('../heuristics.js');
 const read = file => readFileSync(file, 'utf8').replaceAll('\r\n', '\n');
 
-test('nature-heuristics dataset has >= 100 unique verified entries with complete bilingual fields', () => {
-  assert.ok(Array.isArray(NATURE_HEURISTICS) && NATURE_HEURISTICS.length >= 100);
+test('nature-heuristics dataset has >= 1000 unique verified entries with complete bilingual fields', () => {
+  assert.ok(Array.isArray(NATURE_HEURISTICS) && NATURE_HEURISTICS.length >= 1000);
   const ids = new Set();
   const zhTitles = new Set();
   const enTitles = new Set();
+  const zhBodies = new Set();
+  const enBodies = new Set();
   const allowedTags = new Set(['networks', 'geometry', 'energy', 'collective', 'ecology', 'evolution', 'resilience', 'physics']);
   for (const item of NATURE_HEURISTICS) {
     assert.match(item.id, /^[a-z0-9-]+$/);
     assert.ok(!ids.has(item.id), 'Duplicate id: ' + item.id);
     assert.ok(!zhTitles.has(item.title?.zh), 'Duplicate zh title: ' + item.title?.zh);
     assert.ok(!enTitles.has(item.title?.en?.toLowerCase()), 'Duplicate en title: ' + item.title?.en);
+    assert.ok(!zhBodies.has(item.body?.zh), 'Duplicate zh body: ' + item.id);
+    assert.ok(!enBodies.has(item.body?.en?.toLowerCase()), 'Duplicate en body: ' + item.id);
     ids.add(item.id);
     zhTitles.add(item.title.zh);
     enTitles.add(item.title.en.toLowerCase());
+    zhBodies.add(item.body.zh);
+    enBodies.add(item.body.en.toLowerCase());
     assert.ok(item.sci?.trim(), item.id + ' sci');
     assert.ok(item.field?.zh?.trim() && item.field?.en?.trim(), item.id + ' field');
     assert.ok(allowedTags.has(item.tag), item.id + ' tag');
@@ -34,6 +40,8 @@ test('nature-heuristics dataset has >= 100 unique verified entries with complete
     assert.ok(item.note?.zh?.trim() && item.note?.en?.trim(), item.id + ' note');
     assert.ok(item.query?.trim(), item.id + ' query');
   }
+  assert.equal(NATURE_HEURISTICS[0].id, 'slime-mold-tokyo-rail');
+  assert.equal(NATURE_HEURISTICS[119].id, 'heavytail-powerlaw-ecosystems');
   for (const required of [
     'slime-mold-tokyo-rail',
     'honeycomb-minimal-perimeter',
@@ -100,7 +108,7 @@ test('cache and home screen assets are local', () => {
   const files = new Set();
   const self = { registration: { scope: 'https://example.org/nature-heuristics/' }, addEventListener() {} };
   runInNewContext(read('sw.js') + '\nfor (const f of files) seen.add(f);',
-    { self, seen: files, importScripts() {}, RELEASE: 'v001' });
+    { self, seen: files, importScripts() {}, RELEASE: 'v002' });
   for (const f of files) assert.ok(f.startsWith('./') && existsSync(f), f);
   for (const [, url] of read('index.html').matchAll(/(?:href|src)="(\.\/[^"]+)"/g)) assert.ok(files.has(url), url);
   const manifest = JSON.parse(read('manifest.webmanifest'));
@@ -223,7 +231,7 @@ test('preview server allows every local asset referenced by index.html and sw.js
   const files = new Set();
   const self = { registration: { scope: 'https://example.org/nature-heuristics/' }, addEventListener() {} };
   runInNewContext(read('sw.js') + '\nfor (const f of files) seen.add(f);',
-    { self, seen: files, importScripts() {}, RELEASE: 'v001' });
+    { self, seen: files, importScripts() {}, RELEASE: 'v002' });
   for (const [, url] of read('index.html').matchAll(/(?:href|src)="(\.\/[^"]+)"/g)) files.add(url);
   for (const f of files) {
     if (f === './') continue;

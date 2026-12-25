@@ -2,17 +2,17 @@
 
 **Live site:** https://peterkuo.github.io/nature-heuristics/  
 **Public directory:** https://peterkuo.github.io/webApps/  
-**Status:** `v001 · Beta`
+**Status:** `v002 · Beta`
 
-A calm, minimal mineral-paper specimen card app featuring **120 verified heuristics** from evolutionary biology, low-energy natural strategies, and complex systems — including slime mold Tokyo rail networks (*Physarum polycephalum*), honeycomb minimal perimeters, Yellowstone wolf trophic cascades (with ecological nuance), mycorrhizal networks, ant pheromone routing, and Fibonacci phyllotaxis.
+A calm, minimal mineral-paper specimen card app featuring **1,000 verified heuristics** from evolutionary biology, biomimetic engineering, low-energy natural strategies, collective intelligence, ecology, resilience, and complex systems — including slime mold Tokyo rail networks (*Physarum polycephalum*), honeycomb minimal perimeters, Yellowstone wolf trophic cascades (with ecological nuance), mycorrhizal networks, ant pheromone routing, and Fibonacci phyllotaxis.
 
 One card at a time. Quiet mineral sage-slate paper. Zero accounts, zero uploads, zero external runtime CDNs.
 
 ## Features
 
-- **Minimal specimen card:** Monospace counter (`001 / 120`), discipline label, category pill, crisp serif title with italic scientific/mechanism name, 1–2 restrained sentences linking phenomenon to underlying heuristic, and concise citation/caveat note.
+- **Minimal specimen card:** Monospace counter (`0001 / 1000`), discipline label, category pill, crisp serif title with italic scientific/mechanism name, 1–2 restrained sentences linking phenomenon to underlying heuristic, and concise citation/caveat note.
 - **One-hand bottom action dock:**
-  - **Draw next** — full-deck Fisher-Yates shuffle without repeats until all 120 cards appear, with an optional gentle wood/leaf tap sound.
+  - **Draw next** — full-deck Fisher-Yates shuffle without repeats until all 1,000 cards appear, with an optional gentle wood/leaf tap sound.
   - **Explore on Google ↗** — opens a curated search query for deep diving in a new tab.
   - **Share this rule** — locks the card with a `#id` URL hash so anyone opening the link lands directly on the same specimen card.
 - **Local bookmarks inside `?`:** Save favorites from the card corner, jump back, or remove with Undo strictly on this device.

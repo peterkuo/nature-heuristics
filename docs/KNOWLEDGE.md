@@ -19,10 +19,12 @@
 
 ### 🗣️ 真人關鍵原話摘錄
 - `2026-12-25`（總控轉達授權）：「最後，想做的全都做。自己排程，一個對話負責一個 app。直接開工，git，gh 收尾，archive。全程自己判斷。不要問我。」
+- `2026-12-25`（使用者授權升級 1,000 則）：「一鍵短句／訊息子彈，都只有一百多句太少了。至少一千句吧」「8 案全部直接開工」。
 
 ## 💡 第二層：給人看的技術真相與決策依據
 
-- `2026-12-25`｜120 則條目語言分工｜120 則法則正文與考據註記以繁體中文（`zh-TW`）與英文（`en`）精編；其餘 16 語系完整翻譯操作按鈕、書籤管理、偏好設定、說明、分享與安裝外殼，卡片內容優雅回退英文（已在 `？` 說明誠實標註）。
+- `2026-12-25`｜v002 擴充至 1,000 則（原 120 則 ID 與順序完全不動，再追加 880 則）｜涵蓋網路拓撲（`networks` 126）、幾何效率（`geometry` 125）、低耗能（`energy` 125）、群體湧現（`collective` 125）、生態級聯（`ecology` 125）、演化博弈（`evolution` 124）、韌性容錯（`resilience` 125）、物理控制（`physics` 125）；`app.js` 編號升級為動態 `padIndex`（1,000 則呈 `0001 / 1000`），`style.css` 對 `.card-index` 加上 `flex-shrink: 0` 確保窄螢幕絕不換行；`v001` 封存於 `history/v001.html`。
+- `2026-12-25`｜1,000 則條目語言分工｜1,000 則法則正文與考據註記以繁體中文（`zh-TW`）與英文（`en`）精編；其餘 16 語系完整翻譯操作按鈕、書籤管理、偏好設定、說明、分享與安裝外殼，卡片內容優雅回退英文（已在 `？` 說明誠實標註）。
 - `2026-12-25`｜Google 深挖連結與離線檢查平衡｜靜態 `index.html` 的 `#searchBtn` 保留 `href="#search"`，執行時由 `app.js` 以 `setAttribute('href', ...)` 動態填入精準查詢網址，確保 `offline.html` 靜態零額外外部網址且通過 `tools/history.mjs` 封存檢查。
 - `2026-12-25`｜音效區隔與生命週期｜採用約 70ms 的 Web Audio 溫潤木／石輕敲＋微弱紙擦音（不同於 `world-words` 純白噪音翻紙聲），只在抽卡或開啟音效時觸發；頁面隱藏自動 `suspend()`、`pagehide` 自動 `close()`。
 - `2026-12-25`｜歷史封存隔離相容｜`app.js` 直接呼叫 `localStorage.getItem/setItem/removeItem(STORAGE_KEY)`（鍵名 `nature-heuristics:state:v1`），錯誤逃生按鈕使用 `location.assign(location.href)`，確保相容 `tools/history.mjs` 自動隔離與離線正則檢查。
@@ -34,6 +36,8 @@
 - `2026-12-25`｜專屬圖示純程式生成｜`tools/icons.mjs` 以 SDF 幾何繪製深針葉灰綠封面上的雙層標本紙卡，中央為六角蜂巢框＋13 點黃金角斐波那契葉序。
 
 ### 踩坑與解法
+- `2026-12-25`｜v001→v002 升級時 `loadState()` 重洗 1,000 張牌堆後未立即回寫 `localStorage`｜解法：於 `if (!state.deck.length && ITEMS.length)` 補上 `if (saved) writeStorage();`，確保舊版使用者重整前就將新 1,000 張牌堆持久化，同時保留既有書籤、語言與音效偏好。
+- `2026-12-25`｜`heuristics.js` 內文須避開 `history.mjs`/`verify.mjs` 靜態禁用字樣（`href=`、`src=`、`fetch(` 等）並嚴查簡體字／誤植英文｜解法：以獨立稽核腳本自動驗證重複 ID、標題、主文、簡體字、禁用正則與中英混雜錯字，合併前一次修淨。
 - `2026-12-25`｜PowerShell 雙引號內嵌 Node script 會破壞中文引號｜解法：多語系產生腳本改寫入獨立 `.mjs` 檔執行（`scratch/build-locales.mjs`），避免殼層跳脫錯誤。
 - `2026-12-25`｜沿用 `world-words` 驗證經驗｜`tools/smoke.mjs` 對 `offline.html` 直接使用 `offlinePath.href`（避免誤傳 `URL` 給 `pathToFileURL`）；`app.js` 避免出現 `.href =` 與 `location.reload()`。
 

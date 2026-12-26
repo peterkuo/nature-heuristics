@@ -7,7 +7,7 @@
 
 ## 使用者已確認的偏好、專案例外及原因
 - 首版由總控全權授權直接開工、驗收、本機提交、發布 GitHub Pages、投遞公開目錄佇列並收尾。
-- 當前版本標記為 `v002 · Beta`（`version.js` 保持 `const RELEASE = 'v002';`，畫面版號旁低調顯示 `· Beta`；`v001` 封存於 `history/v001.html` 供歷史版本查閱）。
+- 當前版本標記為 `v003 · Beta`（`version.js` 保持 `const RELEASE = 'v003';`，畫面版號旁低調顯示 `· Beta`；`v001` 封存於 `history/v001.html` 供歷史版本查閱）。
 - 內文語系分工：1,000 則法則標題、正文與科學註記以 `zh-TW` 與 `en` 精編撰寫；其餘 16 語系完整翻譯操作按鈕、書籤管理、偏好設定、說明、分享／安裝與意見箱外殼，卡片內容優雅回退英文（已在 `？` 內誠實標註）。
 - 分享按鈕歸類（R053）：屬於「帶 `#id` 參數內容卡／互動分享型」，因此將「分享這一則」置於主頁底部拇指區。
 
@@ -46,9 +46,18 @@ node ../webapp-kit/tools/stability-smoke.mjs nature-heuristics
 - Pages 來源：`main` 分支根目錄 `/`，`https_enforced: true`
 - 正式網址：`https://peterkuo.github.io/nature-heuristics/`
 - 歷史封存：`history/v001.html`（封存自 `d59edfb8568d0ce40d56a42e8fdfe3214626f3c2`，已登記 `history/index.json`）
-- 本輪發布：`v002 · Beta`（1,000 則語料，詳見最新 `git log -1`）
+- 本輪發布：`v003 · Beta`（依 `docs/REVIEW.md` 完成 Top 3 與關鍵 Bug 修繕，詳見最新 `git log -1`）
 
 ## 已測項目與結果、實機待測項目
+- 自動化測試（2026-12-26，v003 · Beta — Wave4B-CardDeck）：
+  - **依 `docs/REVIEW.md` Top 3 修繕**：
+    1. **上一張歷史堆疊與防誤跳**：`app.js` 新增 20 步 `historyStack`、支援 `←` / `P` 與 `#cardIndex` 左側低調回看鈕 `#prevBtn`；透過 `#id` 分享連結進站時不再覆寫使用者原本牌堆 `state.cursor`，按下一則可無縫續接原進度。
+    2. **v002 長標題清洗與錯置 ID 修正**：將 `heuristics.js` 全部 426 筆超過 16 字的 `title.zh` 收斂為 6–16 字標本名牌（0 問號、0 重複、順修「適度幹擾」→「適度干擾」）；修正 `ant-solar-polar-rain-drop` → `mosquito-raindrop-momentum`（並在 `app.js` 保留 `ID_ALIASES` 兼容舊 hash 與書籤）；同步更新 `docs/RIGHTS.md`（120→1,000 則）與 `tools/verify.mjs` 長度防迴歸斷言。
+    3. **桌機複製分享文案升級與視覺微調**：`shareCurrentCard()` 剪貼簿回退改輸出完整「標題（學名）＋正文＋`#id` 連結」，同步更新 18 語系 `prevCard` / `copied` / `guideShortcuts`；`#cardTag` 移除假按鈕膠囊框改為靜態標本分類標記，`.bookmark-jump strong` 單行省略不撐爆，`#toast` 補上 `popover="manual"`（R098）。
+  - 單檔離線版：`node tools/offline.mjs` 重建 `offline.html` 同步至 `v003`。
+  - `node --test tools/verify.mjs`：**15/15 PASS**（283ms）。
+  - `node ../webapp-kit/tools/stability-lint.mjs nature-heuristics --strict`：**PASS（0 error, 0 warn）**。
+  - `node ../webapp-kit/tools/stability-smoke.mjs nature-heuristics`：**PASS（5/5 gates）**。
 - 自動化測試（2026-12-25，v002 · Beta）：
   - 語料品質稽核：保留首版 120 則原 ID 與順序，追加 880 則至 **1,000 則**（`networks` 126、`geometry` 125、`energy` 125、`collective` 125、`ecology` 125、`evolution` 124、`resilience` 125、`physics` 125）；0 筆重複 ID、0 筆重複中英標題、0 筆重複中英主文、0 筆禁用關鍵字、0 筆誤混常見簡體字。
   - `node --test tools/verify.mjs`：**15/15 PASS**（294ms，含 1,000 則唯一性／欄位／首尾原 ID 鎖定驗證、18 語系完整度、離線單檔一致性、SW 預快取、`preview.mjs` 放行清單、歷史封存檢驗、無孤兒互動控件）。

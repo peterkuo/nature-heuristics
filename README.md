@@ -2,7 +2,7 @@
 
 **Live site:** https://peterkuo.github.io/nature-heuristics/  
 **Public directory:** https://peterkuo.github.io/webApps/  
-**Status:** `v002 · Beta`
+**Status:** `v003 · Beta`
 
 A calm, minimal mineral-paper specimen card app featuring **1,000 verified heuristics** from evolutionary biology, biomimetic engineering, low-energy natural strategies, collective intelligence, ecology, resilience, and complex systems — including slime mold Tokyo rail networks (*Physarum polycephalum*), honeycomb minimal perimeters, Yellowstone wolf trophic cascades (with ecological nuance), mycorrhizal networks, ant pheromone routing, and Fibonacci phyllotaxis.
 
@@ -23,6 +23,7 @@ One card at a time. Quiet mineral sage-slate paper. Zero accounts, zero uploads,
 ## Keyboard Shortcuts
 
 - `Space` / `→` / `N` — Draw next card
+- `←` / `P` — Return to previous card (up to 20-step session history)
 - `B` — Toggle bookmark
 - `S` — Share current card
 - `?` — Open / close Help & Bookmarks

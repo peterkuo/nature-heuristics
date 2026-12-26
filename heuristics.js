@@ -7198,7 +7198,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'wood-frog-liver-sugar-dump',
-    title: { zh: '跳蚤背墊彈性蛋白回能千倍加速免燒肌肉', en: 'Flea Resilin Catapult Jump' },
+    title: { zh: '跳蚤彈性蛋白彈射跳躍', en: 'Flea Resilin Catapult Jump' },
     sci: 'Siphonaptera · Resilin pad',
     field: { zh: '蓄能彈射', en: 'Elastic Catapult' },
     tag: 'energy',
@@ -7214,7 +7214,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'desert-roadrunner-sunbath-skin',
-    title: { zh: '走鵑清晨露背裸黑皮曬太陽免燃脂肪暖機', en: 'Roadrunner Black-Skin Solar Warmth' },
+    title: { zh: '走鵑黑皮晨間太陽能暖機', en: 'Roadrunner Black-Skin Solar Warmth' },
     sci: 'Geococcyx californianus',
     field: { zh: '免費暖機', en: 'Passive Warm-Up' },
     tag: 'energy',
@@ -7230,7 +7230,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mussel-shell-passive-orientation',
-    title: { zh: '鳥類高空遷徙精準挑選順風氣層把巡航速度翻倍', en: 'Migratory Tailwind Altitude Picking' },
+    title: { zh: '候鳥高空順風氣層巡航', en: 'Migratory Tailwind Altitude Picking' },
     sci: 'Wind-layer selection',
     field: { zh: '氣層選道', en: 'Altitude Selection' },
     tag: 'energy',
@@ -7616,7 +7616,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'crow-funeral-threat-learning',
-    title: { zh: '烏鴉聚悼同伴其實在集體更新危險地圖', en: 'Corvid Mobbing Threat Broadcast' },
+    title: { zh: '烏鴉聚悼的危險地圖廣播', en: 'Corvid Mobbing Threat Broadcast' },
     sci: 'Corvus brachyrhynchos',
     field: { zh: '社會學習', en: 'Social Learning' },
     tag: 'collective',
@@ -8416,7 +8416,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'honeybee-queen-piping-contest',
-    title: { zh: '蜂后出房前鳴叫確認避免兩王同時決鬥', en: 'Virgin Queen Tooting & Quacking' },
+    title: { zh: '蜂后出房前的鳴叫排程', en: 'Virgin Queen Tooting & Quacking' },
     sci: 'Apis mellifera · Acoustic standoff',
     field: { zh: '錯峰出世', en: 'Staggered Rollout' },
     tag: 'collective',
@@ -8432,7 +8432,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'social-amoeba-macrocyst-fusion',
-    title: { zh: '環境惡化到極點才啟動高風險性別重組', en: 'Facultative Sex Under Stress' },
+    title: { zh: '逆境觸發的兼性有性重組', en: 'Facultative Sex Under Stress' },
     sci: 'Stress-induced genetic mixing',
     field: { zh: '風險切換', en: 'Conditional Mixing' },
     tag: 'collective',
@@ -8672,7 +8672,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'penguin-huddle-merge-defrost',
-    title: { zh: '南極企鵝團在嚴風下依表面積比例收縮', en: 'Huddle Packing Surface Scaling' },
+    title: { zh: '企鵝冬團的表面積收縮律', en: 'Huddle Packing Surface Scaling' },
     sci: 'Aptenodytes · Min perimeter',
     field: { zh: '幾何防禦', en: 'Perimeter Defense' },
     tag: 'collective',
@@ -8688,7 +8688,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bee-comb-wax-team-festoon',
-    title: { zh: '蜜蜂互相拉手結「花綵簾」控溫分泌蠟', en: 'Honeybee Wax-Building Festoons' },
+    title: { zh: '蜜蜂花綵簾的協同控溫築蠟', en: 'Honeybee Wax-Building Festoons' },
     sci: 'Apis mellifera · Festoon chains',
     field: { zh: '臨時鷹架', en: 'Temp Scaffolding' },
     tag: 'collective',
@@ -8816,7 +8816,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fish-school-split-rejoin-flash',
-    title: { zh: '魚群遇突襲上演「噴泉效應」分合躲避', en: 'Fish Fountain-Effect Split' },
+    title: { zh: '魚群突襲分合的噴泉效應', en: 'Fish Fountain-Effect Split' },
     sci: 'Flash expansion · Re-merge',
     field: { zh: '分合閃避', en: 'Split-and-Merge' },
     tag: 'collective',
@@ -8848,7 +8848,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'social-spider-caste-bias',
-    title: { zh: '部分群居動物依飢餓程度調整共享容忍', en: 'Hunger-Gated Sharing Tolerance' },
+    title: { zh: '飢餓門檻調節的共享容忍', en: 'Hunger-Gated Sharing Tolerance' },
     sci: 'Resource-dependent generosity',
     field: { zh: '情境倫理', en: 'Context-Bound Sharing' },
     tag: 'collective',
@@ -8864,7 +8864,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bird-formation-leader-rotation',
-    title: { zh: '隱䴉 V 字領飛者與追隨者精準互換時間', en: 'Ibis Fair Turn-Taking Leaders' },
+    title: { zh: '隱䴉 V 字編隊的公平輪飛', en: 'Ibis Fair Turn-Taking Leaders' },
     sci: 'Geronticus eremita · Pairwise swap',
     field: { zh: '對稱輪班', en: 'Exact Reciprocity' },
     tag: 'collective',
@@ -8928,7 +8928,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'honeybee-winter-cluster-contract',
-    title: { zh: '蜜蜂冬團隨氣溫反比收縮保核心 30°C', en: 'Honeybee Dynamic Thermal Cluster' },
+    title: { zh: '蜜蜂冬團的動態溫控收縮', en: 'Honeybee Dynamic Thermal Cluster' },
     sci: 'Variable cluster radius',
     field: { zh: '彈性打包', en: 'Elastic Clustering' },
     tag: 'collective',
@@ -8960,7 +8960,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'starling-murmuration-dusk-safety',
-    title: { zh: '鳥群集結不是尋美食常為夜間抗敵兼保溫', en: 'Roost Aggregation Multi-Payoff' },
+    title: { zh: '鳥群夜棲的抗敵保溫複利', en: 'Roost Aggregation Multi-Payoff' },
     sci: 'Communal roost trade-offs',
     field: { zh: '多重收益', en: 'Stacked Payoffs' },
     tag: 'collective',
@@ -8976,7 +8976,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'honeybee-waggle-noise-averaging',
-    title: { zh: '蜂群同時聽多位偵察員回報平均後消除個人飛行誤差', en: 'Waggle-Dance Error Averaging' },
+    title: { zh: '蜜蜂搖擺舞的多源均值降噪', en: 'Waggle-Dance Error Averaging' },
     sci: 'Apis mellifera · Angle pooling',
     field: { zh: '多源校準', en: 'Sensor Averaging' },
     tag: 'collective',
@@ -8992,7 +8992,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'jackdaw-roost-takeoff-quorum',
-    title: { zh: '寒鴉清晨集體起飛前靠鳴叫音量當投票表決器', en: 'Jackdaw Chorus Takeoff Quorum' },
+    title: { zh: '寒鴉晨飛的合唱音量表決', en: 'Jackdaw Chorus Takeoff Quorum' },
     sci: 'Corvus monedula · Acoustic vote',
     field: { zh: '聲量表決', en: 'Chorus Consensus' },
     tag: 'collective',
@@ -9042,7 +9042,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'shark-reef-landscape-of-fear',
-    title: { zh: '鯊魚不靠吃光獵物而靠「恐懼地圖」護草', en: 'Shark Landscape of Fear Seagrass' },
+    title: { zh: '鯊魚恐懼地圖守護海草床', en: 'Shark Landscape of Fear Seagrass' },
     sci: 'Galeocerdo cuvier · Fear cascade',
     field: { zh: '行為級聯', en: 'Behavioral Cascade' },
     tag: 'ecology',
@@ -9234,7 +9234,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'janzen-connell-diversity-rule',
-    title: { zh: '母樹周圍專一病蟲壓抑讓雨林維持高多樣', en: 'Janzen–Connell Spacing Law' },
+    title: { zh: '詹曾—康奈爾雨林間距律', en: 'Janzen–Connell Spacing Law' },
     sci: 'Density-dependent mortality',
     field: { zh: '多樣性維持', en: 'Diversity Engine' },
     tag: 'ecology',
@@ -9250,7 +9250,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'intermediate-disturbance-hypothesis',
-    title: { zh: '適度幹擾反而比絕對安靜維持更多物種', en: 'Intermediate Disturbance Balance' },
+    title: { zh: '適度干擾的多樣性平衡', en: 'Intermediate Disturbance Balance' },
     sci: 'Connell (1978) · IDH nuance',
     field: { zh: '擾動生態', en: 'Disturbance Balance' },
     tag: 'ecology',
@@ -9266,7 +9266,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'competitive-exclusion-gause',
-    title: { zh: '完全重疊的兩競爭者終究無法長期共存', en: 'Gause Competitive Exclusion' },
+    title: { zh: '高斯競爭排除原則', en: 'Gause Competitive Exclusion' },
     sci: 'Gause (1934) · Niche partitioning',
     field: { zh: '競爭原則', en: 'Niche Theory' },
     tag: 'ecology',
@@ -9314,7 +9314,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'azolla-fern-nitrogen-revolution',
-    title: { zh: '滿江紅水蕨攜藍綠菌化身稻田天然氮廠', en: 'Azolla Floating Nitrogen Factory' },
+    title: { zh: '滿江紅漂浮固氮工廠', en: 'Azolla Floating Nitrogen Factory' },
     sci: 'Azolla · Anabaena azollae',
     field: { zh: '農業生態', en: 'Agro-Ecology' },
     tag: 'ecology',
@@ -9330,7 +9330,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'termite-savanna-fertility-islands',
-    title: { zh: '白蟻丘在貧瘠莽原創造高肥力「綠島」', en: 'Termite Savanna Nutrient Islands' },
+    title: { zh: '白蟻丘的莽原肥力綠島', en: 'Termite Savanna Nutrient Islands' },
     sci: 'Macrotermes · Bioturbation',
     field: { zh: '土壤工程', en: 'Soil Engineering' },
     tag: 'ecology',
@@ -9346,7 +9346,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'earthworm-bioturbation-soil-engine',
-    title: { zh: '蚯蚓垂直鑽孔讓表土變成透氣排水海綿', en: 'Earthworm Soil-Pore Engineering' },
+    title: { zh: '蚯蚓鑽孔的土壤海綿工程', en: 'Earthworm Soil-Pore Engineering' },
     sci: 'Lumbricus terrestris · Casts',
     field: { zh: '地底翻耕', en: 'Subsurface Tilling' },
     tag: 'ecology',
@@ -9362,7 +9362,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'wasp-pollinator-orchid-deception',
-    title: { zh: '角蜂蘭不產一滴蜜卻靠假雌性氣味騙授粉', en: 'Orchid Sexual-Deception Pollination' },
+    title: { zh: '角蜂蘭的性欺騙授粉術', en: 'Orchid Sexual-Deception Pollination' },
     sci: 'Ophrys · Pseudocopulation',
     field: { zh: '欺騙互作', en: 'Deceptive Systems' },
     tag: 'ecology',
@@ -9410,7 +9410,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mycorrhizal-carbon-nitrogen-tradeoff',
-    title: { zh: '高氮土壤讓樹木反過來解除對菌根投資', en: 'Nutrient Plenty Loosens Symbiosis' },
+    title: { zh: '富氮土壤鬆動菌根共生', en: 'Nutrient Plenty Loosens Symbiosis' },
     sci: 'Context-dependent mutualism',
     field: { zh: '關係動態', en: 'Dynamic Alliances' },
     tag: 'ecology',
@@ -9474,7 +9474,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ant-plant-epiphyte-garden',
-    title: { zh: '樹蟻搬種子播種空中花園打造防雨高樓', en: 'Amazonian Ant-Garden Epiphytes' },
+    title: { zh: '亞馬遜樹蟻的空中花園', en: 'Amazonian Ant-Garden Epiphytes' },
     sci: 'Camponotus · Parahabitat',
     field: { zh: '互利建築', en: 'Co-Built Habitat' },
     tag: 'ecology',
@@ -9490,7 +9490,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'soil-mycorrhiza-phosphorus-mining',
-    title: { zh: '菌絲微管鑽入微米礦孔開採植物夠不到的磷', en: 'Hyphal Sub-Micron Mineral Mining' },
+    title: { zh: '菌絲微管的次微米採磷術', en: 'Hyphal Sub-Micron Mineral Mining' },
     sci: 'Hyphal width ~2–5 µm',
     field: { zh: '尺度互補', en: 'Scale Complement' },
     tag: 'ecology',
@@ -9506,7 +9506,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mangrove-crab-litter-burial',
-    title: { zh: '紅樹林相手蟹急著拖葉入洞留住有機質', en: 'Mangrove Crab Litter Retention' },
+    title: { zh: '紅樹林蟹的落葉封存保肥', en: 'Mangrove Crab Litter Retention' },
     sci: 'Sesarmidae · Organic burial',
     field: { zh: '防漏工程', en: 'Retention Loop' },
     tag: 'ecology',
@@ -9522,7 +9522,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'lichen-cyanobacteria-pulse-n',
-    title: { zh: '森林高枝掛著的藍綠菌地衣替老林補氮', en: 'Canopy Lichen Nitrogen Rain' },
+    title: { zh: '樹冠地衣的藍綠菌補氮雨', en: 'Canopy Lichen Nitrogen Rain' },
     sci: 'Lobaria oregana · Epiphytic N₂',
     field: { zh: '高空補給', en: 'Aerial Input' },
     tag: 'ecology',
@@ -9538,7 +9538,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'keystone-pisaster-starfish',
-    title: { zh: '海星吃掉強勢貽貝才留得出礁岩多元層', en: 'Pisaster Keystone Starfish' },
+    title: { zh: '海星捕食維繫的關鍵種多樣', en: 'Pisaster Keystone Starfish' },
     sci: 'Pisaster ochraceus · Paine (1966)',
     field: { zh: '關鍵物種', en: 'Keystone Species' },
     tag: 'ecology',
@@ -9554,7 +9554,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'otter-kelp-carbon-feedback',
-    title: { zh: '巨藻林在海獺護持下壓低海膽暴增風險', en: 'Kelp Forest Alternative States' },
+    title: { zh: '海獺護持的巨藻穩態切換', en: 'Kelp Forest Alternative States' },
     sci: 'Strongylocentrotus · Urchin barrens',
     field: { zh: '雙穩態相變', en: 'Regime Shifts' },
     tag: 'ecology',
@@ -9570,7 +9570,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'river-beaver-wildfire-refuge',
-    title: { zh: '河狸打造的濕地竟然成為野火超級防火牆', en: 'Beaver Wetlands as Firebreaks' },
+    title: { zh: '河狸濕地的天然野火防火牆', en: 'Beaver Wetlands as Firebreaks' },
     sci: 'Castor · Wildfire refugia',
     field: { zh: '災難避難', en: 'Fire Refugia' },
     tag: 'ecology',
@@ -9586,7 +9586,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'peatland-sphagnum-acid-engineer',
-    title: { zh: '泥炭蘚酸化積水凍住腐爛替自己留天下', en: 'Sphagnum Acidifying Engineer' },
+    title: { zh: '泥炭蘚酸化鎖水的生態工程', en: 'Sphagnum Acidifying Engineer' },
     sci: 'Sphagnum · Carbon lockbox',
     field: { zh: '環境改造', en: 'Niche Engineering' },
     tag: 'ecology',
@@ -9618,7 +9618,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'vulture-dog-rabies-india-shock',
-    title: { zh: '印度禿鷲暴減竟引發野狗狂犬病連鎖爆發', en: 'India Vulture Crash Disease Cascade' },
+    title: { zh: '印度禿鷲銳減的疫病級聯', en: 'India Vulture Crash Disease Cascade' },
     sci: 'Gyps · Diclofenac poisoning',
     field: { zh: '級聯警示', en: 'Cascade Warning' },
     tag: 'ecology',
@@ -9634,7 +9634,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sea-grass-blue-carbon-sulfide',
-    title: { zh: '海草藉根部送氧給貝類聯手解毒硫化物', en: 'Lucinid Clam–Seagrass Sulfur Pact' },
+    title: { zh: '海草與蛤類的硫化物解毒盟', en: 'Lucinid Clam–Seagrass Sulfur Pact' },
     sci: 'Loripes orbiculatus',
     field: { zh: '三方互利', en: 'Three-Way Pact' },
     tag: 'ecology',
@@ -9650,7 +9650,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-bleaching-heat-memory',
-    title: { zh: '少數經歷輕微暖波的珊瑚反而耐受下場酷暑', en: 'Coral Mild-Stress Acclimation' },
+    title: { zh: '珊瑚輕度暖波的耐熱馴化', en: 'Coral Mild-Stress Acclimation' },
     sci: 'Thermal preconditioning',
     field: { zh: '適應訓練', en: 'Stress Priming' },
     tag: 'ecology',
@@ -9666,7 +9666,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'whale-noise-scavenging-void',
-    title: { zh: '深海盲鰻藉黏液塞住鯊魚鰓逼退爭食者', en: 'Hagfish Instant Slime Exclusion' },
+    title: { zh: '盲鰻黏液的瞬間塞鰓退敵', en: 'Hagfish Instant Slime Exclusion' },
     sci: 'Myxinidae · Instant hydrogel',
     field: { zh: '排除競爭', en: 'Instant Defense' },
     tag: 'ecology',
@@ -9682,7 +9682,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'river-logjam-habitat-mosaic',
-    title: { zh: '天然倒木堵流反而造出鮭魚深潭與慢水帶', en: 'River Logjams Build Nursery Pools' },
+    title: { zh: '河川倒木造就的鮭魚育幼潭', en: 'River Logjams Build Nursery Pools' },
     sci: 'Large woody debris (LWD)',
     field: { zh: '結構棲地', en: 'Roughness Value' },
     tag: 'ecology',
@@ -9698,7 +9698,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sea-grass-wave-damping-belt',
-    title: { zh: '海草柔韌搖擺把湧浪能量化為無害阻尼', en: 'Seagrass Flexible Wave Attenuation' },
+    title: { zh: '海草柔韌搖擺的消浪阻尼', en: 'Seagrass Flexible Wave Attenuation' },
     sci: 'Viscous drag damping',
     field: { zh: '柔順消能', en: 'Flexible Damping' },
     tag: 'ecology',
@@ -9746,7 +9746,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mycorrhiza-saprotroph-competition',
-    title: { zh: '外生菌根菌抑壓腐生菌搶緩碳釋放速度', en: 'Gadgil Effect Forest Carbon Lock' },
+    title: { zh: '蓋吉爾效應的森林碳鎖定', en: 'Gadgil Effect Forest Carbon Lock' },
     sci: 'Gadgil & Gadgil (1971)',
     field: { zh: '競爭副產', en: 'Competition Lock' },
     tag: 'ecology',
@@ -9762,7 +9762,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'salmon-bear-eagle-web',
-    title: { zh: '一場鮭魚洄游同時牽動熊、鷹、昆蟲與樹林', en: 'Salmon Cross-Ecosystem Pulse' },
+    title: { zh: '鮭魚洄游的跨生態養分脈衝', en: 'Salmon Cross-Ecosystem Pulse' },
     sci: 'Oncorhynchus · Marine nitrogen',
     field: { zh: '脈衝擴散', en: 'Resource Pulse' },
     tag: 'ecology',
@@ -9778,7 +9778,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'whale-barnacle-commensal-ride',
-    title: { zh: '鯨魚藤壺免費搭遠洋快車兼任生物紀錄簿', en: 'Whale Barnacle Living Passports' },
+    title: { zh: '鯨魚藤壺的遠洋生物護照', en: 'Whale Barnacle Living Passports' },
     sci: 'Coronula diadema · δ¹⁸O',
     field: { zh: '附生指標', en: 'Bio-Telemetry' },
     tag: 'ecology',
@@ -9794,7 +9794,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sea-grass-dugong-seed-dispersal',
-    title: { zh: '儒艮與綠蠵龜消化道竟然替海草做跨灣播種', en: 'Megagrazer Marine Seed Couriers' },
+    title: { zh: '海龜與儒艮的跨灣播種快遞', en: 'Megagrazer Marine Seed Couriers' },
     sci: 'Dugong · Thalassia transport',
     field: { zh: '海上播種', en: 'Aquatic Dispersal' },
     tag: 'ecology',
@@ -9810,7 +9810,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bat-seed-rain-degraded-pasture',
-    title: { zh: '果蝠夜越廢耕牧場糞播先鋒種子重造雨林', en: 'Fruit Bats Re-Seeding Pastures' },
+    title: { zh: '果蝠夜飛的廢耕地雨林重播', en: 'Fruit Bats Re-Seeding Pastures' },
     sci: 'Artibeus · Deforested flight',
     field: { zh: '復育先鋒', en: 'Restoration Couriers' },
     tag: 'ecology',
@@ -9826,7 +9826,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ecosystem-memory-legacy-wood',
-    title: { zh: '森林災後殘留的焦木與種子庫加快重啟速度', en: 'Biological Legacies Speed Recovery' },
+    title: { zh: '災後生物遺產的系統重啟', en: 'Biological Legacies Speed Recovery' },
     sci: 'Franklin · Disturbance legacy',
     field: { zh: '災後遺產', en: 'Recovery Memory' },
     tag: 'ecology',
@@ -9842,7 +9842,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'reef-soundscape-larvae-homing',
-    title: { zh: '珊瑚礁魚苗在黑暗外海靠礁聲找回家門', en: 'Reef Acoustic Homing Beacons' },
+    title: { zh: '珊瑚礁魚苗的聲學返家信標', en: 'Reef Acoustic Homing Beacons' },
     sci: 'Snapping shrimp crackle',
     field: { zh: '聲音路標', en: 'Habitat Beacons' },
     tag: 'ecology',
@@ -9858,7 +9858,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'dung-beetle-methane-cut',
-    title: { zh: '糞金龜火速埋糞大幅砍低溫室氣體逸散', en: 'Dung Beetle Greenhouse Reduction' },
+    title: { zh: '糞金龜速埋減碳的溫室降排', en: 'Dung Beetle Greenhouse Reduction' },
     sci: 'Scarabaeinae · Aerobic aeration',
     field: { zh: '副產抑損', en: 'Emission Reduction' },
     tag: 'ecology',
@@ -9874,7 +9874,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'trophic-downgrading-global',
-    title: { zh: '移除頂級掠食者往往引爆遠超預期的連鎖失衡', en: 'Global Trophic Downgrading' },
+    title: { zh: '頂級掠食者缺失的營養級聯', en: 'Global Trophic Downgrading' },
     sci: 'Estes et al. (2011) · Top-down',
     field: { zh: '系統失衡', en: 'Top-Down Risk' },
     tag: 'ecology',
@@ -9890,7 +9890,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'nutrient-spiraling-river-retention',
-    title: { zh: '健康河川讓養分反覆「螺旋停留」而非直沖入海', en: 'River Nutrient Spiraling Length' },
+    title: { zh: '健康河川的養分螺旋滯留', en: 'River Nutrient Spiraling Length' },
     sci: 'Stream spiraling length (S_w)',
     field: { zh: '流速滯留', en: 'Retention Physics' },
     tag: 'ecology',
@@ -9906,7 +9906,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-clean-fish-station-health',
-    title: { zh: '拿走礁岩小小清潔魚竟讓附近魚種多樣性暴跌', en: 'Cleaner Wrasse Diversity Anchor' },
+    title: { zh: '清潔魚維繫的礁岩多樣錨點', en: 'Cleaner Wrasse Diversity Anchor' },
     sci: 'Labroides dimidiatus · Reef hub',
     field: { zh: '服務樞紐', en: 'Service Hubs' },
     tag: 'ecology',
@@ -9922,7 +9922,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'whale-pump-phytoplankton-carbon',
-    title: { zh: '抹香鯨潛深吃魷魚上浮排鐵養活表層碳泵', en: 'Sperm Whale Iron Pump' },
+    title: { zh: '抹香鯨深潛排鐵的表層碳泵', en: 'Sperm Whale Iron Pump' },
     sci: 'Physeter · Southern Ocean iron',
     field: { zh: '垂直施肥', en: 'Vertical Fertilization' },
     tag: 'ecology',
@@ -9938,7 +9938,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'seagrass-epiphyte-snail-shield',
-    title: { zh: '海草藉海蛞蝓吃掉遮光附生藻類避免悶死', en: 'Mesograzer Epibiont Weeders' },
+    title: { zh: '海蛞蝓除藻護海草的微牧者', en: 'Mesograzer Epibiont Weeders' },
     sci: 'Trophic grazing shield',
     field: { zh: '外包清潔', en: 'Outsourced Cleaning' },
     tag: 'ecology',
@@ -9954,7 +9954,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fungal-endophyte-grass-armor',
-    title: { zh: '牧草體內養內生真菌用生物鹼驅蟲防草食', en: 'Grass Endophyte Chemical Bodyguard' },
+    title: { zh: '牧草內生真菌的化學護衛', en: 'Grass Endophyte Chemical Bodyguard' },
     sci: 'Epichloë · Alkaloid shield',
     field: { zh: '內部護衛', en: 'Internal Guards' },
     tag: 'ecology',
@@ -9986,7 +9986,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'prairie-bison-fire-patch-mosaic',
-    title: { zh: '野牛追著剛燒過的新嫩綠草自然輪牧免過牧', en: 'Pyric Herbivory Patch Rotation' },
+    title: { zh: '野牛追燒新草的火耕輪牧', en: 'Pyric Herbivory Patch Rotation' },
     sci: 'Fire–grazing interaction',
     field: { zh: '空間輪牧', en: 'Self-Rotating Use' },
     tag: 'ecology',
@@ -10002,7 +10002,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ants-dispersed-plant-richness-fire',
-    title: { zh: '澳洲桉樹林灌木靠螞蟻搬深避野火烘烤', en: 'Ant Burial Shields Fire Lands' },
+    title: { zh: '蟻運深埋的野火種子防護', en: 'Ant Burial Shields Fire Lands' },
     sci: 'Seed burial depth',
     field: { zh: '避難互利', en: 'Fire-Safe Caching' },
     tag: 'ecology',
@@ -10018,7 +10018,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'kelp-reef-urchin-disease-balance',
-    title: { zh: '珊瑚與巨藻仰賴掠食者與微病菌共守動態穩態', en: 'Multiple Checks Stabilize Reefs' },
+    title: { zh: '多重制衡維繫的礁岩穩態', en: 'Multiple Checks Stabilize Reefs' },
     sci: 'Redundant predation & disease',
     field: { zh: '多重剎車', en: 'Redundant Brakes' },
     tag: 'ecology',
@@ -10034,7 +10034,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'peat-bog-bog-bodies-preservation',
-    title: { zh: '泥炭沼澤三重抑菌物理化學鎖保存數千年', en: 'Peat Bog Preservation Triad' },
+    title: { zh: '泥炭沼澤的三重千年防腐鎖', en: 'Peat Bog Preservation Triad' },
     sci: 'Low O₂ · Low pH · Sphagnan',
     field: { zh: '封存機制', en: 'Storage Triad' },
     tag: 'ecology',
@@ -10050,7 +10050,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'deep-sea-marine-snow-coupling',
-    title: { zh: '海表微小屍屑「海雪」餵養四千米暗海', en: 'Marine Snow Vertical Conveyor' },
+    title: { zh: '海雪沉降的深海垂直輸送帶', en: 'Marine Snow Vertical Conveyor' },
     sci: 'Pelagic–benthic coupling',
     field: { zh: '垂直補給', en: 'Vertical Supply' },
     tag: 'ecology',
@@ -10066,7 +10066,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'wood-wide-web-fungi-myth-check',
-    title: { zh: '溫帶森林「母樹偏愛自家幼苗」仍具強烈爭議', en: 'Wood-Wide Web Evidence Check' },
+    title: { zh: '森林母樹偏愛的實證檢核', en: 'Wood-Wide Web Evidence Check' },
     sci: 'Karst, Jones & Hoeksema (2023)',
     field: { zh: '科學求真', en: 'Citation Audit' },
     tag: 'ecology',
@@ -10082,7 +10082,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'estuary-salinity-mixing-nursery',
-    title: { zh: '河口半鹹水交界處是海洋幼體避敵溫床', en: 'Estuary Transition Nursery Zone' },
+    title: { zh: '河口半鹹水帶的幼體避風港', en: 'Estuary Transition Nursery Zone' },
     sci: 'Brackish salinity filter',
     field: { zh: '過渡緩衝', en: 'Ecotone Nurseries' },
     tag: 'ecology',
@@ -10098,7 +10098,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ecotone-edge-richness-rule',
-    title: { zh: '森林與草原交界「生態交會帶」物種最豐', en: 'Ecotone Edge-Effect Richness' },
+    title: { zh: '生態交會帶的邊緣多樣效應', en: 'Ecotone Edge-Effect Richness' },
     sci: 'Ecotone biodiversity peak',
     field: { zh: '跨界紅利', en: 'Interface Bonus' },
     tag: 'ecology',
@@ -10114,7 +10114,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fig-keystone-year-round-fruit',
-    title: { zh: '熱帶榕樹錯開非同步結果充當全年救命糧', en: 'Asynchronous Figs as Famine Food' },
+    title: { zh: '熱帶榕樹錯期結果的救荒糧', en: 'Asynchronous Figs as Famine Food' },
     sci: 'Ficus · All-season fruiting',
     field: { zh: '錯峰供給', en: 'Staggered Buffer' },
     tag: 'ecology',
@@ -10130,7 +10130,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'whale-shark-remora-ecosystem',
-    title: { zh: '漂浮馬尾藻團在無岸大洋自成流動孤島', en: 'Sargasso Floating Oasis Web' },
+    title: { zh: '馬尾藻團的大洋流動綠洲', en: 'Sargasso Floating Oasis Web' },
     sci: 'Sargassum natans',
     field: { zh: '流動棲地', en: 'Mobile Habitats' },
     tag: 'ecology',
@@ -10146,7 +10146,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'lichen-air-pollution-sentinel',
-    title: { zh: '毫無蠟皮保護的地衣直接化身天然空氣測站', en: 'Lichen Zero-Filter Bioindicators' },
+    title: { zh: '無蠟地衣的天然空氣感測站', en: 'Lichen Zero-Filter Bioindicators' },
     sci: 'No cuticle · Direct uptake',
     field: { zh: '敏感哨兵', en: 'Passive Sentinels' },
     tag: 'ecology',
@@ -10162,7 +10162,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'desert-cryptobiotic-soil-crust',
-    title: { zh: '荒漠地表不起眼的藍綠菌結皮鎖住整片沙丘', en: 'Desert Biocrust Erosion Armor' },
+    title: { zh: '荒漠藍綠菌結皮的固沙護甲', en: 'Desert Biocrust Erosion Armor' },
     sci: 'Biological soil crust (BSC)',
     field: { zh: '微型護膜', en: 'Microbial Skin' },
     tag: 'ecology',
@@ -10178,7 +10178,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bird-feather-seed-hitch-mud',
-    title: { zh: '水鳥腳趾沾泥帶動跨洲湖泊植物基因交流', en: 'Waterbird Mud-Carried Dispersal' },
+    title: { zh: '水鳥沾泥的跨洲種子遷徙', en: 'Waterbird Mud-Carried Dispersal' },
     sci: 'Epizoochory · Wetland links',
     field: { zh: '跨區搭便', en: 'Hidden Vectors' },
     tag: 'ecology',
@@ -10194,7 +10194,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'wolf-scavenger-winter-subsidy',
-    title: { zh: '狼群獵殺讓冬季渡鴉與禿鷹得以免挨餓', en: 'Predator Carrion Subsidy Loop' },
+    title: { zh: '狼群獵殺的冬季腐食補貼鏈', en: 'Predator Carrion Subsidy Loop' },
     sci: 'Spatial carrion provisioning',
     field: { zh: '穩定供糧', en: 'Smoothed Supply' },
     tag: 'ecology',
@@ -10210,7 +10210,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mangrove-coral-nursery-relay',
-    title: { zh: '紅樹林—海草床—珊瑚礁三站接力育魚鏈', en: 'Coastal Three-Habitat Fish Relay' },
+    title: { zh: '沿岸三棲地的魚苗接力鏈', en: 'Coastal Three-Habitat Fish Relay' },
     sci: 'Ontogenetic habitat shift',
     field: { zh: '分齡接力', en: 'Staged Nurseries' },
     tag: 'ecology',
@@ -10226,7 +10226,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fire-grass-savanna-feedback',
-    title: { zh: '熱帶草類刻意易燃以燒光遮陽競爭樹木', en: 'Savanna Grass Fire Feedback' },
+    title: { zh: '莽原草類的助燃清場回饋', en: 'Savanna Grass Fire Feedback' },
     sci: 'C4 flammable biomass loop',
     field: { zh: '環境鎖定', en: 'Regime Locking' },
     tag: 'ecology',
@@ -10242,7 +10242,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'hummingbird-flower-mite-taxi',
-    title: { zh: '專食花蜜的小蟎蟲搭蜂鳥鼻孔轉場搬家', en: 'Flower Mites Hitching Bird Beaks' },
+    title: { zh: '花蟎搭蜂鳥鼻孔的轉場搬家', en: 'Flower Mites Hitching Bird Beaks' },
     sci: 'Rhinoseius · Host-switching ride',
     field: { zh: '精準便車', en: 'Precision Hitching' },
     tag: 'ecology',
@@ -10258,7 +10258,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-carnivory-bog-nitrogen',
-    title: { zh: '豬籠草與毛氈苔在貧瘠酸沼轉行吃蟲補氮', en: 'Carnivory Pays Only in Lean Bogs' },
+    title: { zh: '貧瘠酸沼限定的食蟲補氮', en: 'Carnivory Pays Only in Lean Bogs' },
     sci: 'Givnish cost-benefit model',
     field: { zh: '跨界轉型', en: 'Pivot Economics' },
     tag: 'ecology',
@@ -10290,7 +10290,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'parasite-biomass-ecosystem-weight',
-    title: { zh: '健康生態系中寄生蟲總重量竟媲美頂級猛獸', en: 'Hidden Biomass of Healthy Parasites' },
+    title: { zh: '健康生態系的隱形寄生量', en: 'Hidden Biomass of Healthy Parasites' },
     sci: 'Kuris et al., Nature (2008)',
     field: { zh: '隱性份量', en: 'Hidden Weight' },
     tag: 'ecology',
@@ -10306,7 +10306,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'tree-nurse-shade-desert-cactus',
-    title: { zh: '沙漠老灌木充當「保姆植物」護住幼仙人掌', en: 'Desert Nurse-Plant Facilitation' },
+    title: { zh: '沙漠老灌木的保姆庇蔭效應', en: 'Desert Nurse-Plant Facilitation' },
     sci: 'Carnegiea · Prosopis shade',
     field: { zh: '初期庇護', en: 'Startup Facilitation' },
     tag: 'ecology',
@@ -10322,7 +10322,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'river-beaver-salmon-temp-buffer',
-    title: { zh: '深層地下湧泉與潭池替冷水魚留住夏暑避風港', en: 'Thermal Refugia in Warming Streams' },
+    title: { zh: '湧泉深潭的冷水魚熱避難所', en: 'Thermal Refugia in Warming Streams' },
     sci: 'Hyporheic cold patches',
     field: { zh: '微溫庇護', en: 'Thermal Refugia' },
     tag: 'ecology',
@@ -10338,7 +10338,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'frugivore-large-seed-megafauna',
-    title: { zh: '大象滅絕讓大果實古樹失去唯一長距搬運客', en: 'Megafauna Ghost-Tree Dispersal' },
+    title: { zh: '巨獸滅絕後的幽靈大果樹', en: 'Megafauna Ghost-Tree Dispersal' },
     sci: 'Janzen & Martin (1982) · Anachronisms',
     field: { zh: '失去夥伴', en: 'Lost Couriers' },
     tag: 'ecology',
@@ -10354,7 +10354,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'seabird-nutrient-upwelling-feedback',
-    title: { zh: '上升流孕育魚群→海鳥→鳥糞再反哺沿岸微生態', en: 'Upwelling-to-Island Nutrient Loop' },
+    title: { zh: '上升流與鳥糞的沿岸養分環', en: 'Upwelling-to-Island Nutrient Loop' },
     sci: 'Marine–terrestrial subsidy',
     field: { zh: '循環閉環', en: 'Cross-Realm Loops' },
     tag: 'ecology',
@@ -10370,7 +10370,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'soil-biochar-dark-earth-loop',
-    title: { zh: '低氧悶燒木炭孔隙長期留住熱帶農土肥力', en: 'Terra Preta Charcoal Matrix' },
+    title: { zh: '亞馬遜黑土的木炭保肥基質', en: 'Terra Preta Charcoal Matrix' },
     sci: 'Porous carbon adsorption',
     field: { zh: '長效吸附', en: 'Long-Term Matrix' },
     tag: 'ecology',
@@ -10386,7 +10386,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-macroalgae-allelopathy',
-    title: { zh: '海藻分泌脂溶性毒素擦傷鄰居珊瑚搶領地', en: 'Algal Allelopathy Turf War' },
+    title: { zh: '海藻毒素擦傷珊瑚的領地戰', en: 'Algal Allelopathy Turf War' },
     sci: 'Chemical warfare · Contact',
     field: { zh: '化學領域', en: 'Chemical Borders' },
     tag: 'ecology',
@@ -10402,7 +10402,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'river-beaver-sediment-trap',
-    title: { zh: '河狸壩沉降懸浮泥沙與重金屬淨化下游', en: 'Beaver Ponds as Sediment Sinks' },
+    title: { zh: '河狸壩的泥沙重金屬沉降池', en: 'Beaver Ponds as Sediment Sinks' },
     sci: 'Fluvial settling basin',
     field: { zh: '沉降緩衝', en: 'Settling Basins' },
     tag: 'ecology',
@@ -10418,7 +10418,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'island-trophic-cascade-goats',
-    title: { zh: '孤島移除外來山羊後幾十年內雲霧林自動復活', en: 'Island Recovery After Goat Removal' },
+    title: { zh: '孤島除羊後的雲霧林復活', en: 'Island Recovery After Goat Removal' },
     sci: 'Passive rewilding resilience',
     field: { zh: '解除壓制', en: 'Release Recovery' },
     tag: 'ecology',
@@ -10434,7 +10434,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'kelp-drift-subsidy-beach',
-    title: { zh: '衝上海灘的腐爛海帶餵活陸地沙蚤與海鳥', en: 'Beached Kelp Subsidizing Shore Webs' },
+    title: { zh: '擱淺海帶反哺的海岸食物網', en: 'Beached Kelp Subsidizing Shore Webs' },
     sci: 'Wrack-line ecology',
     field: { zh: '漂流補貼', en: 'Drift Subsidies' },
     tag: 'ecology',
@@ -10450,7 +10450,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'freshwater-mussel-water-polish',
-    title: { zh: '淡水蚌把魚苗掛上鰓片借宿順帶淨化溪底', en: 'Freshwater Mussel Fish-Taxi Lifecycle' },
+    title: { zh: '淡水蚌借魚鰓遷徙的濾溪鏈', en: 'Freshwater Mussel Fish-Taxi Lifecycle' },
     sci: 'Unionida · Glochidia lure',
     field: { zh: '搭車演化', en: 'Host-Taxi Cycle' },
     tag: 'ecology',
@@ -10466,7 +10466,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'soil-nematode-trophic-release',
-    title: { zh: '土壤原蟲與線蟲啃細菌反而加速植物吸氮', en: 'Microbial Loop Mineral Release' },
+    title: { zh: '土壤原蟲啃菌加速植物吸氮', en: 'Microbial Loop Mineral Release' },
     sci: 'Clarholm microbial loop',
     field: { zh: '加速週轉', en: 'Turnover Unlock' },
     tag: 'ecology',
@@ -10482,7 +10482,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ant-myrmecophyte-trash-feed',
-    title: { zh: '豬籠草與食蟲鳳梨乾脆直接把樹鼩或螞蟻當廁所', en: 'Pitcher-Plant Lavatory Mutualisms' },
+    title: { zh: '豬籠草與樹鼩的廁所互利盟', en: 'Pitcher-Plant Lavatory Mutualisms' },
     sci: 'Nepenthes lowii · Tupaia montana',
     field: { zh: '轉化共生', en: 'Mutualism Pivot' },
     tag: 'ecology',
@@ -10498,7 +10498,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mangrove-salt-leaf-sacrifice',
-    title: { zh: '紅樹林把過量毒素全集中送入幾片即將掉落老葉', en: 'Mangrove Sacrificial Salt Leaves' },
+    title: { zh: '紅樹林老葉的棄車排鹽法', en: 'Mangrove Sacrificial Salt Leaves' },
     sci: 'Excoecaria · Senescent dumping',
     field: { zh: '棄葉排毒', en: 'Targeted Purge' },
     tag: 'ecology',
@@ -10514,7 +10514,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'seabird-burrow-aeration-forest',
-    title: { zh: '海燕挖洞築巢兼排糞竟然替沿海雨林翻土施肥', en: 'Shearwater Burrows Driving Forest' },
+    title: { zh: '海燕掘巢排糞的森林翻肥網', en: 'Shearwater Burrows Driving Forest' },
     sci: 'Ardenna · Soil disturbance',
     field: { zh: '翻土供養', en: 'Burrow Engineering' },
     tag: 'ecology',
@@ -10530,7 +10530,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'whale-fish-nursery-carcass-bone',
-    title: { zh: '海洋浮游矽藻爆發後養活深海與極地食物網', en: 'Polar Upwelling Spring Bloom' },
+    title: { zh: '極地湧升的春季矽藻爆發', en: 'Polar Upwelling Spring Bloom' },
     sci: 'Spring critical depth trigger',
     field: { zh: '時機點火', en: 'Seasonal Ignition' },
     tag: 'ecology',
@@ -10546,7 +10546,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-parrotfish-space-clearing',
-    title: { zh: '野火或颱風清出空岩才給慢生珊瑚重新安家機會', en: 'Clean Substrate Resets Growth' },
+    title: { zh: '災變清岩重啟的珊瑚定居窗', en: 'Clean Substrate Resets Growth' },
     sci: 'Clearing biofilms & space',
     field: { zh: '清盤重啟', en: 'Substrate Reset' },
     tag: 'ecology',
@@ -10562,7 +10562,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ecosystem-engineer-gopher-ash',
-    title: { zh: '囊鼠挖土把地下良土翻蓋在死灰層上方救活草原', en: 'Pocket Gopher Ash-Flipping' },
+    title: { zh: '囊鼠翻土覆灰的草原復育術', en: 'Pocket Gopher Ash-Flipping' },
     sci: 'Thomomys · Bioturbation',
     field: { zh: '翻層救災', en: 'Layer Mixing' },
     tag: 'ecology',
@@ -10578,7 +10578,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'forest-understory-sunfleck-harvest',
-    title: { zh: '雨林底層耐陰草專靠數秒鐘移動「光斑」活下去', en: 'Understory Sunfleck Harvesting' },
+    title: { zh: '雨林底層草的瞬間光斑捕獲', en: 'Understory Sunfleck Harvesting' },
     sci: 'Transient canopy light gaps',
     field: { zh: '碎片紅利', en: 'Micro-Pulse Intake' },
     tag: 'ecology',
@@ -10594,7 +10594,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'river-clam-invasive-warning',
-    title: { zh: '過濾速度太快的外來斑馬貽貝竟徹底抽乾湖面養分', en: 'Zebra Mussel Clear-Water Shock' },
+    title: { zh: '斑馬貽貝過度濾水的清湖災', en: 'Zebra Mussel Clear-Water Shock' },
     sci: 'Dreissena polymorpha',
     field: { zh: '過度最佳化', en: 'Over-Optimization' },
     tag: 'ecology',
@@ -10610,7 +10610,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mangrove-crab-carbon-balance',
-    title: { zh: '高溫乾季草原植物透過落葉保留根部微環境', en: 'Savanna Dry-Season Self-Mulch' },
+    title: { zh: '乾季草原落葉的自給覆蓋層', en: 'Savanna Dry-Season Self-Mulch' },
     sci: 'Dry litter thermal blanket',
     field: { zh: '地表覆蓋', en: 'Self-Mulching' },
     tag: 'ecology',
@@ -10626,7 +10626,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'reef-fish-nocturnal-diurnal-shift',
-    title: { zh: '珊瑚礁採「早晚兩班制」把同一棟住宅用兩次', en: 'Coral Reef Day–Night Shift Swap' },
+    title: { zh: '珊瑚礁的日夜兩班制共享宅', en: 'Coral Reef Day–Night Shift Swap' },
     sci: 'Diurnal–nocturnal turnover',
     field: { zh: '時分複用', en: 'Time-Sharing Space' },
     tag: 'ecology',
@@ -10642,7 +10642,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'soil-mycorrhiza-water-lift',
-    title: { zh: '深根巨樹夜晚把地下水「泵」上乾涸表土分享', en: 'Hydraulic Lift Soil Redistribution' },
+    title: { zh: '深根巨樹的水力提升夜泵', en: 'Hydraulic Lift Soil Redistribution' },
     sci: 'Hydraulic redistribution',
     field: { zh: '夜間均勻', en: 'Nighttime Redistribution' },
     tag: 'ecology',
@@ -10658,7 +10658,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'river-beaver-amphibian-nursery',
-    title: { zh: '河狸打造的靜水淺池大幅推高兩棲與蜻蜓多樣性', en: 'Beaver Ponds Boost Amphibian Grids' },
+    title: { zh: '河狸靜水淺池的兩棲孵化網', en: 'Beaver Ponds Boost Amphibian Grids' },
     sci: 'Lentic habitat creation',
     field: { zh: '補齊異質', en: 'Habitat Diversity' },
     tag: 'ecology',
@@ -10674,7 +10674,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'deep-ocean-whale-fall-succession',
-    title: { zh: '沒有陽光的海底連沉木也能撐起專屬分解社群', en: 'Wood-Fall Deep-Sea Communities' },
+    title: { zh: '深海沉木撐起的孤島分解群', en: 'Wood-Fall Deep-Sea Communities' },
     sci: 'Xylophaga wood-boring clams',
     field: { zh: '隨機綠洲', en: 'Random Oases' },
     tag: 'ecology',
@@ -10690,7 +10690,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mangrove-eelgrass-carbonate-buffer',
-    title: { zh: '海草床行光合作用時局部拉高海水酸鹼值替鄰近珊瑚緩衝酸化', en: 'Seagrass Local Acid-Buffering Halo' },
+    title: { zh: '海草床光合作用的局部抗酸暈', en: 'Seagrass Local Acid-Buffering Halo' },
     sci: 'CO₂ drawdown · pH halo',
     field: { zh: '微域緩衝', en: 'pH Buffering' },
     tag: 'ecology',
@@ -10706,7 +10706,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fungal-lichen-nitrogen-fix-moss',
-    title: { zh: '北方苔原羽狀苔蘚背著藍綠菌當行動氮肥廠撐起整片寒林', en: 'Feather Moss Nitrogen Symbiosis' },
+    title: { zh: '北方羽蘚的藍綠菌行動氮廠', en: 'Feather Moss Nitrogen Symbiosis' },
     sci: 'Pleurozium schreberi · Nostoc',
     field: { zh: '寒帶供養', en: 'Boreal Fertilizer' },
     tag: 'ecology',
@@ -10722,7 +10722,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'beaver-pond-groundwater-recharge',
-    title: { zh: '河狸築起的連串小水池像漏斗般慢慢把洪水補灌回乾涸地下含水層', en: 'Beaver Ponds Recharge Aquifers' },
+    title: { zh: '河狸連池的含水層緩慢補灌', en: 'Beaver Ponds Recharge Aquifers' },
     sci: 'Hyporheic infiltration',
     field: { zh: '蓄水補庫', en: 'Aquifer Recharge' },
     tag: 'ecology',
@@ -10738,7 +10738,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-parrotfish-sleeping-cocoon',
-    title: { zh: '鸚鵡魚每晚吐出透明「氣味睡袋」隔絕體味避開夜間海鰻嗅探', en: 'Parrotfish Odor-Blocking Cocoon' },
+    title: { zh: '鸚鵡魚夜間防嗅的透明睡袋', en: 'Parrotfish Odor-Blocking Cocoon' },
     sci: 'Scarus · Mucus sleeping bag',
     field: { zh: '夜宿隱匿', en: 'Scent Stealth' },
     tag: 'ecology',
@@ -10754,7 +10754,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'whale-fall-bone-worms-acid',
-    title: { zh: '食骨蠕蟲沒有嘴卻派綠色「根毛」滴酸溶開鯨骨吃盡深海殘存脂肪', en: 'Bone-Eating Worm Acid Mining' },
+    title: { zh: '食骨蠕蟲滴酸採脂的深海礦', en: 'Bone-Eating Worm Acid Mining' },
     sci: 'Osedax · Symbiotic roots',
     field: { zh: '深度榨取', en: 'Asset Deconstruction' },
     tag: 'ecology',
@@ -10804,7 +10804,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'hawk-dove-ess-equilibrium',
-    title: { zh: '鷹鴿賽局揭示「偶爾退讓」才是演化穩定解', en: 'Hawk–Dove Evolutionarily Stable Mix' },
+    title: { zh: '鷹鴿賽局的演化穩定混合解', en: 'Hawk–Dove Evolutionarily Stable Mix' },
     sci: 'Maynard Smith & Price (1973)',
     field: { zh: '演化賽局', en: 'Evolutionary Game Theory' },
     tag: 'evolution',
@@ -10820,7 +10820,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'peacock-tail-runaway-selection',
-    title: { zh: '費雪失控選擇能推高華而不實的奢侈特徵', en: 'Fisherian Runaway Ornamentation' },
+    title: { zh: '費雪失控選擇的奢侈裝飾', en: 'Fisherian Runaway Ornamentation' },
     sci: 'Positive mating preference loop',
     field: { zh: '性擇理論', en: 'Sexual Selection' },
     tag: 'evolution',
@@ -10836,7 +10836,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mullers-ratchet-asexual-decay',
-    title: { zh: '純無性繁殖難逃有害突變單向累積棘輪', en: 'Muller’s Ratchet Mutation Decay' },
+    title: { zh: '穆勒棘輪的無性突變累積', en: 'Muller’s Ratchet Mutation Decay' },
     sci: 'Hermann Muller (1964)',
     field: { zh: '遺傳代價', en: 'Genetic Load' },
     tag: 'evolution',
@@ -10852,7 +10852,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'dollo-law-irreversibility',
-    title: { zh: '失去的複雜器官極難照原路徑完整長回來', en: 'Dollo’s Law of Irreversibility' },
+    title: { zh: '多洛定律的器官不可逆性', en: 'Dollo’s Law of Irreversibility' },
     sci: 'Louis Dollo (1893)',
     field: { zh: '路徑依賴', en: 'Path Dependence' },
     tag: 'evolution',
@@ -10868,7 +10868,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'allopatric-speciation-isolation',
-    title: { zh: '物理隔離切斷雜交才能讓實驗分支獨立成型', en: 'Allopatric Isolation Speciation' },
+    title: { zh: '地理隔離催生的異域種化', en: 'Allopatric Isolation Speciation' },
     sci: 'Geographic barrier divergence',
     field: { zh: '物種分化', en: 'Speciation Mechanics' },
     tag: 'evolution',
@@ -10884,7 +10884,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sympatric-speciation-apple-maggot',
-    title: { zh: '不必隔開山海光靠改換作息時間也能分裂物種', en: 'Sympatric Timing Divergence' },
+    title: { zh: '錯開作息的同域時間分化', en: 'Sympatric Timing Divergence' },
     sci: 'Rhagoletis pomonella',
     field: { zh: '快速分化', en: 'Timing Speciation' },
     tag: 'evolution',
@@ -10900,7 +10900,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ring-species-gradual-drift',
-    title: { zh: '環形物種證明微小漸進差異累積後也能斷成兩邊', en: 'Ring Species Continuum Proof' },
+    title: { zh: '環形物種的漸變斷裂實證', en: 'Ring Species Continuum Proof' },
     sci: 'Ensatina · Larus continuum',
     field: { zh: '連續分化', en: 'Continuum Splitting' },
     tag: 'evolution',
@@ -10916,7 +10916,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evo-devo-hox-toolkit-reuse',
-    title: { zh: '果蠅與人類共用同一套「總開關基因工具箱」', en: 'Deep Homology Hox Toolkit' },
+    title: { zh: '跨物種共用的 Hox 基因工具箱', en: 'Deep Homology Hox Toolkit' },
     sci: 'Hox genes · Evo-devo',
     field: { zh: '模組重組', en: 'Module Reuse' },
     tag: 'evolution',
@@ -10932,7 +10932,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'founder-effect-bottleneck-drift',
-    title: { zh: '極少數開拓者帶走什麼基因便決定未來千秋', en: 'Founder Effect Path Bias' },
+    title: { zh: '拓荒者效應的路徑依賴偏差', en: 'Founder Effect Path Bias' },
     sci: 'Genetic bottleneck · Drift',
     field: { zh: '初始偏誤', en: 'Startup Sampling' },
     tag: 'evolution',
@@ -10948,7 +10948,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'epistasis-rugged-fitness-landscape',
-    title: { zh: '基因互動造出崎嶇山谷讓局部最佳難以跳越', en: 'Fitness Landscape Valley Traps' },
+    title: { zh: '適應度地景的局部山谷陷阱', en: 'Fitness Landscape Valley Traps' },
     sci: 'Sewall Wright (1932) · Epistasis',
     field: { zh: '搜尋地形', en: 'Landscape Topology' },
     tag: 'evolution',
@@ -10964,7 +10964,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'hitchhiking-selective-sweep',
-    title: { zh: '搭上強勢更新順風車的平庸缺點也能橫掃全網', en: 'Genetic Hitchhiking Sweeps' },
+    title: { zh: '基因搭便車的連帶橫掃效應', en: 'Genetic Hitchhiking Sweeps' },
     sci: 'Maynard Smith & Haigh (1974)',
     field: { zh: '捆綁效應', en: 'Bundled Side-Effects' },
     tag: 'evolution',
@@ -10980,7 +10980,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'pleiotropy-mutation-constraint',
-    title: { zh: '一個關鍵模組牽動太多下游會讓它幾乎改不動', en: 'Pleiotropy Freezes Core Hubs' },
+    title: { zh: '基因多效性凍結核心模組', en: 'Pleiotropy Freezes Core Hubs' },
     sci: 'One gene → many traits',
     field: { zh: '耦合僵化', en: 'Coupling Lock-In' },
     tag: 'evolution',
@@ -10996,7 +10996,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'gene-duplication-neofunction',
-    title: { zh: '先複製備份一份再大膽魔改出全新功能', en: 'Gene Duplication & Innovation' },
+    title: { zh: '基因複製備份後的創新試錯', en: 'Gene Duplication & Innovation' },
     sci: 'Ohno (1970) · Copy then edit',
     field: { zh: '備份創新', en: 'Copy-Then-Innovate' },
     tag: 'evolution',
@@ -11012,7 +11012,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sexual-conflict-arms-race',
-    title: { zh: '雌雄利益並不完全一致反而催生內部軍備競賽', en: 'Sexual Conflict Coevolution' },
+    title: { zh: '雌雄利益分歧的性擇軍備賽', en: 'Sexual Conflict Coevolution' },
     sci: 'Water strider · Grasping vs shield',
     field: { zh: '內部博弈', en: 'Internal Arms Race' },
     tag: 'evolution',
@@ -11028,7 +11028,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'parent-offspring-weaning-conflict',
-    title: { zh: '父母想均攤資源生下一胎，幼崽卻想獨佔更多', en: 'Parent–Offspring Resource Conflict' },
+    title: { zh: '親子資源分配的演化拉鋸戰', en: 'Parent–Offspring Resource Conflict' },
     sci: 'Trivers (1974) · Asymmetry',
     field: { zh: '跨代權衡', en: 'Allocation Tension' },
     tag: 'evolution',
@@ -11044,7 +11044,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'brood-parasite-cuckoo-mafia',
-    title: { zh: '部分寄生鳥對拒絕養蛋的宿主施加毀巢報復', en: 'Cuckoo Mafia Retaliation' },
+    title: { zh: '杜鵑寄生鳥的黑幫毀巢報復', en: 'Cuckoo Mafia Retaliation' },
     sci: 'Clamator glandarius · Mafiosi',
     field: { zh: '脅迫博弈', en: 'Retaliation Game' },
     tag: 'evolution',
@@ -11060,7 +11060,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coevolution-pollinator-long-tongue',
-    title: { zh: '長距彗星蘭與極長喙天蛾互相拉高專屬門檻', en: 'Co-Evolved Extreme Spur & Tongue' },
+    title: { zh: '彗星蘭與長喙蛾的極端協同', en: 'Co-Evolved Extreme Spur & Tongue' },
     sci: 'Angraecum sesquipedale',
     field: { zh: '雙向升級', en: 'Bilateral Escalation' },
     tag: 'evolution',
@@ -11076,7 +11076,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'convergent-echolocation-bat-whale',
-    title: { zh: '蝙蝠與齒鯨隔絕億年卻改到同幾顆聽覺蛋白', en: 'Convergent Acoustic Protein Edits' },
+    title: { zh: '蝙蝠與齒鯨的趨同聽覺蛋白', en: 'Convergent Acoustic Protein Edits' },
     sci: 'Prestin · Bat & dolphin convergence',
     field: { zh: '分子趨同', en: 'Molecular Convergence' },
     tag: 'evolution',
@@ -11092,7 +11092,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'convergent-marsupial-placental',
-    title: { zh: '澳洲袋狼與北美灰狼雖分道億年卻長出相似頭骨', en: 'Marsupial–Placental Shape Mirrors' },
+    title: { zh: '袋狼與灰狼的跨洲頭骨趨同', en: 'Marsupial–Placental Shape Mirrors' },
     sci: 'Thylacinus · Canis convergence',
     field: { zh: '生態趨同', en: 'Morphological Mirror' },
     tag: 'evolution',
@@ -11108,7 +11108,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'neoteny-axolotl-juvenile-keep',
-    title: { zh: '墨西哥鈍口螈保留幼態腮羽跳過高風險變態', en: 'Axolotl Paedomorphosis Shortcut' },
+    title: { zh: '鈍口螈保留幼態的變態捷徑', en: 'Axolotl Paedomorphosis Shortcut' },
     sci: 'Ambystoma mexicanum',
     field: { zh: '跳躍簡化', en: 'Developmental Skip' },
     tag: 'evolution',
@@ -11124,7 +11124,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'domestication-syndrome-neural-crest',
-    title: { zh: '馴化狐狸只挑溫馴個性卻連帶長出垂耳與捲尾', en: 'Fox Domestication Side-Effects' },
+    title: { zh: '狐狸溫馴選育的連帶形貌變', en: 'Fox Domestication Side-Effects' },
     sci: 'Belyaev · Vulpes vulpes',
     field: { zh: '連帶效應', en: 'Bundled Traits' },
     tag: 'evolution',
@@ -11140,7 +11140,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'frequency-dependent-left-handed-fish',
-    title: { zh: '左歪嘴與右歪嘴慈鯛靠稀有優勢永遠維持 50/50', en: 'Scale-Eating Fish Parity Cycle' },
+    title: { zh: '歪嘴慈鯛的負頻率均勢循環', en: 'Scale-Eating Fish Parity Cycle' },
     sci: 'Perissodus microlepis',
     field: { zh: '平衡選擇', en: 'Negative Frequency' },
     tag: 'evolution',
@@ -11156,7 +11156,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'peppered-moth-industrial-melanism',
-    title: { zh: '煤煙燻黑樹皮翻轉白蛾與黑蛾的生死比例', en: 'Peppered Moth Selection Flip' },
+    title: { zh: '樺尺蛾隨煤煙翻轉的天擇比', en: 'Peppered Moth Selection Flip' },
     sci: 'Biston betularia · Rapid shift',
     field: { zh: '環境翻轉', en: 'Rapid Selection' },
     tag: 'evolution',
@@ -11172,7 +11172,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'stickleback-armored-freshwater-loss',
-    title: { zh: '海生棘魚搬進安靜淡水湖後很快丟掉沉重骨甲', en: 'Stickleback Armor Shedding' },
+    title: { zh: '棘魚入淡水卸甲的減重演化', en: 'Stickleback Armor Shedding' },
     sci: 'Gasterosteus aculeatus · Pitx1',
     field: { zh: '減重卸甲', en: 'Shedding Overhead' },
     tag: 'evolution',
@@ -11188,7 +11188,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'cavefish-eye-loss-energy-savings',
-    title: { zh: '盲眼洞魚關掉眼睛不只是退化更是省下高額電費', en: 'Cavefish Eye Loss Saves Energy' },
+    title: { zh: '盲眼洞魚關眼的耗能大減法', en: 'Cavefish Eye Loss Saves Energy' },
     sci: 'Astyanax mexicanus',
     field: { zh: '剪除冗餘', en: 'Deleting Unused Load' },
     tag: 'evolution',
@@ -11204,7 +11204,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'antibiotic-resistance-cost-reversion',
-    title: { zh: '抗藥突變常帶平常運作成本但後續會被補償修掉', en: 'Resistance Cost & Compensation' },
+    title: { zh: '抗藥突變的代價與補償修補', en: 'Resistance Cost & Compensation' },
     sci: 'Compensatory mutations',
     field: { zh: '演化債償', en: 'Debt Compensation' },
     tag: 'evolution',
@@ -11220,7 +11220,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'endosymbiosis-mitochondria-merger',
-    title: { zh: '真核大飛躍源於兩個單細胞合併而非單打獨鬥', en: 'Mitochondrial Endosymbiosis Leap' },
+    title: { zh: '粒線體內共生的真核大飛躍', en: 'Mitochondrial Endosymbiosis Leap' },
     sci: 'Lynn Margulis (1967)',
     field: { zh: '併購躍升', en: 'Merger Leap' },
     tag: 'evolution',
@@ -11236,7 +11236,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'lizard-rapid-italian-island',
-    title: { zh: '移置荒島僅三十六年壁蜥便長出全新消化瓣膜', en: '36-Year Lizard Gut Evolution' },
+    title: { zh: '荒島壁蜥三十六年新腸瓣膜', en: '36-Year Lizard Gut Evolution' },
     sci: 'Podarcis siculus · Cecal valves',
     field: { zh: '急速改版', en: 'Fast Evolution' },
     tag: 'evolution',
@@ -11252,7 +11252,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'darwins-finches-drought-beak-shift',
-    title: { zh: '一場乾旱就能在單一年度拉升整座島鳥喙厚度', en: 'One Drought Shifts Beak Specs' },
+    title: { zh: '單季乾旱改寫的達爾文雀喙', en: 'One Drought Shifts Beak Specs' },
     sci: 'Geospiza fortis · Grants (1977)',
     field: { zh: '即時篩選', en: 'Real-Time Selection' },
     tag: 'evolution',
@@ -11268,7 +11268,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'peacock-mantis-weapon-speed-limit',
-    title: { zh: '大刀與重槌兩派競爭逼出極端彈簧蓄能', en: 'Power Amplification Springs' },
+    title: { zh: '蝦蛄大刀與重槌的彈簧蓄能', en: 'Power Amplification Springs' },
     sci: 'Latch-mediated spring (LaMSA)',
     field: { zh: '彈射突破', en: 'Latch Amplification' },
     tag: 'evolution',
@@ -11284,7 +11284,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'kin-recognition-greenbeard-effect',
-    title: { zh: '「綠鬍子基因」靠單一標籤精準互利但易遭偽裝', en: 'Green-Beard Gene Self-Tagging' },
+    title: { zh: '綠鬍子基因的標籤互利困境', en: 'Green-Beard Gene Self-Tagging' },
     sci: 'Richard Dawkins · Flo1/csA',
     field: { zh: '標籤博弈', en: 'Tag-Based Trust' },
     tag: 'evolution',
@@ -11300,7 +11300,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'life-history-r-vs-k-selection',
-    title: { zh: '動盪荒原偏愛快生快散，穩定滿員偏愛精養長存', en: 'Fast-vs-Slow Life-History Spectrum' },
+    title: { zh: '快生快散與精養長存的光譜', en: 'Fast-vs-Slow Life-History Spectrum' },
     sci: 'r / K continuum (MacArthur)',
     field: { zh: '世代策略', en: 'Pace-of-Life' },
     tag: 'evolution',
@@ -11316,7 +11316,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'senescence-selection-shadow',
-    title: { zh: '演化對繁殖期之後出現的缺陷幾乎視而不見', en: 'Medawar Selection Shadow' },
+    title: { zh: '梅達瓦的繁殖後期選擇陰影', en: 'Medawar Selection Shadow' },
     sci: 'Declining force of selection',
     field: { zh: '老化根源', en: 'Selection Shadow' },
     tag: 'evolution',
@@ -11332,7 +11332,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'peto-paradox-whale-cancer',
-    title: { zh: '藍鯨細胞數是人類千倍卻幾乎不比人類易罹癌', en: 'Peto’s Paradox Cancer Scaling' },
+    title: { zh: '佩托悖論的巨獸抗癌尺度律', en: 'Peto’s Paradox Cancer Scaling' },
     sci: 'TP53 · Elephants & whales',
     field: { zh: '規模防禦', en: 'Scale-Proofing' },
     tag: 'evolution',
@@ -11348,7 +11348,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'altruism-price-equation-sorting',
-    title: { zh: '合作能否存續關鍵看「好夥伴是否更常遇見同好」', en: 'Assortment Drives Cooperation' },
+    title: { zh: '同好相遇率決定的合作存續', en: 'Assortment Drives Cooperation' },
     sci: 'Price equation · rB > C',
     field: { zh: '群體數學', en: 'Assortment Rule' },
     tag: 'evolution',
@@ -11364,7 +11364,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bet-hedging-annual-flower',
-    title: { zh: '沙漠一年生植物刻意分散開花日期抗災變', en: 'Desert Annual Germination Spread' },
+    title: { zh: '沙漠植物的跨年分散萌發術', en: 'Desert Annual Germination Spread' },
     sci: 'Geometric mean fitness',
     field: { zh: '幾何均值', en: 'Geometric Optimization' },
     tag: 'evolution',
@@ -11380,7 +11380,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'genetic-assimilation-waddington',
-    title: { zh: '先靠彈性適應撐過去，久而久之再固化成預設寫死', en: 'Waddington Genetic Assimilation' },
+    title: { zh: '瓦丁頓的彈性適應基因固化', en: 'Waddington Genetic Assimilation' },
     sci: 'Plasticity → hardwired trait',
     field: { zh: '從軟到硬', en: 'Soft-to-Hard Path' },
     tag: 'evolution',
@@ -11396,7 +11396,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'maternal-effect-transgenerational',
-    title: { zh: '母體承受飢荒會提前替尚未出生後代「寫入預警標籤」', en: 'Maternal Predictive Conditioning' },
+    title: { zh: '母體飢荒寫入的跨代預警籤', en: 'Maternal Predictive Conditioning' },
     sci: 'Epigenetic priming',
     field: { zh: '跨代預警', en: 'Intergenerational Cue' },
     tag: 'evolution',
@@ -11412,7 +11412,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'host-switch-spillover-bottleneck',
-    title: { zh: '病毒跨物種成功流行必須連闖暴露、適配與傳播三道窄門', en: 'Spillover Triad Bottleneck' },
+    title: { zh: '病毒跨物種流行的三重窄門', en: 'Spillover Triad Bottleneck' },
     sci: 'Exposure · Compatibility · Spread',
     field: { zh: '多閘門模型', en: 'Multi-Gate Filter' },
     tag: 'evolution',
@@ -11428,7 +11428,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evolvability-modular-bodyplan',
-    title: { zh: '體節分段架構讓演化不必重造全身也能魔改單一關節', en: 'Modular Body-Plan Evolvability' },
+    title: { zh: '體節模組化的低風險演化力', en: 'Modular Body-Plan Evolvability' },
     sci: 'Arthropod tagmosis · Segments',
     field: { zh: '模組架構', en: 'Modular Design' },
     tag: 'evolution',
@@ -11444,7 +11444,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coevolution-brood-mimic-escalation',
-    title: { zh: '宿主把蛋色變成個人密碼防偽逼迫寄生鳥反覆升級', en: 'Anti-Counterfeit Egg Signatures' },
+    title: { zh: '宿主鳥蛋花紋的個人防偽碼', en: 'Anti-Counterfeit Egg Signatures' },
     sci: 'Signature vs forgery arms race',
     field: { zh: '密碼升級', en: 'Identity Race' },
     tag: 'evolution',
@@ -11460,7 +11460,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'island-loss-of-flight-thrift',
-    title: { zh: '沒有陸生猛獸的孤島上連飛鳥也會迅速卸除飛行肌', en: 'Island Birds Drop Flight Costs' },
+    title: { zh: '無天敵孤島鳥類的卸翼省能', en: 'Island Birds Drop Flight Costs' },
     sci: 'Dodo · Rallidae flightlessness',
     field: { zh: '卸載減費', en: 'Dropping Heavy Assets' },
     tag: 'evolution',
@@ -11476,7 +11476,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'cryptic-species-invisible-split',
-    title: { zh: '外觀一模一樣的物種其實可能早已分化成兩條孤線', en: 'Cryptic Species Under Uniformity' },
+    title: { zh: '外貌雷同下的隱蔽物種分化', en: 'Cryptic Species Under Uniformity' },
     sci: 'Morphological stasis · Genetic split',
     field: { zh: '表面假象', en: 'Hidden Divergence' },
     tag: 'evolution',
@@ -11492,7 +11492,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'tradeoff-brain-vs-gut-expensive',
-    title: { zh: '人類大腦耗能暴衝可能仰賴熟食縮短高耗能腸道', en: 'Expensive-Tissue Brain Trade-Off' },
+    title: { zh: '熟食縮腸換腦的耗能權衡說', en: 'Expensive-Tissue Brain Trade-Off' },
     sci: 'Aiello & Wheeler (1995) nuance',
     field: { zh: '預算轉移', en: 'Budget Reallocation' },
     tag: 'evolution',
@@ -11508,7 +11508,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'epigenetic-rapid-adaptation-weed',
-    title: { zh: '基因序列一字不改仍靠甲基化開關應付環境驟變', en: 'Epigenetic Tuning Without Edits' },
+    title: { zh: '不改序列的表觀甲基化調控', en: 'Epigenetic Tuning Without Edits' },
     sci: 'DNA methylation · Histone shift',
     field: { zh: '參數微調', en: 'Config Over Rewrite' },
     tag: 'evolution',
@@ -11524,7 +11524,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'convergent-sugar-gliding-folds',
-    title: { zh: '跨越有袋類、囓齒類與蜥蜴竟反覆長出類似滑翔膜', en: 'Multiple Evolutions of Gliding Skin' },
+    title: { zh: '多譜系獨立演化的滑翔皮膜', en: 'Multiple Evolutions of Gliding Skin' },
     sci: 'Petaurus · Pteromys · Draco',
     field: { zh: '滑翔趨同', en: 'Gliding Convergence' },
     tag: 'evolution',
@@ -11540,7 +11540,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'runaway-arms-race-coiled-duck',
-    title: { zh: '性擇衝突將水鳥生殖構造演化出反向螺旋防鎖', en: 'Antagonistic Spiral Coevolution' },
+    title: { zh: '水鳥生殖道的反向螺旋防鎖', en: 'Antagonistic Spiral Coevolution' },
     sci: 'Brennan et al. (2007)',
     field: { zh: '逆向解耦', en: 'Anti-Lock Geometry' },
     tag: 'evolution',
@@ -11556,7 +11556,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'convergent-crab-carcinization',
-    title: { zh: '甲殼類至少五度獨立把細長身體壓扁進化成「螃蟹」', en: 'Carcinization: Why Nature Crabs' },
+    title: { zh: '甲殼類五度趨同的螃蟹化', en: 'Carcinization: Why Nature Crabs' },
     sci: 'Borradaile (1916) · Decapoda',
     field: { zh: '形態收斂', en: 'Canonical Form' },
     tag: 'evolution',
@@ -11572,7 +11572,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'neutral-mutation-cryptic-reserve',
-    title: { zh: '看似冗餘的中性變異其實在暗中儲存明日翻盤籌碼', en: 'Neutral Variation Enables Future Shifts' },
+    title: { zh: '中性變異暗藏的未來演化庫', en: 'Neutral Variation Enables Future Shifts' },
     sci: 'Wagner · Neutral networks',
     field: { zh: '暗中儲備', en: 'Hidden Option Value' },
     tag: 'evolution',
@@ -11588,7 +11588,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'cheater-suppression-policing-bee',
-    title: { zh: '工蜂集體巡邏吞掉其他工蜂偷產的私生卵維持公義', en: 'Worker Policing Curbs Internal Cheats' },
+    title: { zh: '工蜂巡邏吞私卵的群體執法', en: 'Worker Policing Curbs Internal Cheats' },
     sci: 'Apis mellifera · Egg policing',
     field: { zh: '內部稽核', en: 'Internal Policing' },
     tag: 'evolution',
@@ -11604,7 +11604,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'red-queen-sex-parasite-armor',
-    title: { zh: '為什麼耗能又風險高的「有性生殖」沒被淘汰？靠寄生蟲', en: 'Parasites Drive Costly Sex' },
+    title: { zh: '寄生蟲驅動的高成本有性生殖', en: 'Parasites Drive Costly Sex' },
     sci: 'Hamilton · Potamopyrgus snails',
     field: { zh: '動態防禦', en: 'Moving-Target Armor' },
     tag: 'evolution',
@@ -11620,7 +11620,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evolutionary-mismatch-light-moth',
-    title: { zh: '百萬年磨出的精準導航遇到人造街燈瞬間失靈', en: 'Evolutionary Mismatch Traps' },
+    title: { zh: '古導航遇上街燈的演化錯配', en: 'Evolutionary Mismatch Traps' },
     sci: 'Artificial light at night (ALAN)',
     field: { zh: '規則過期', en: 'Stale Heuristics' },
     tag: 'evolution',
@@ -11636,7 +11636,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'domino-coevolution-plant-toxins',
-    title: { zh: '十字花科芥子油毒彈反而成了白粉蝶專享識別證', en: 'Toxin Shield Turns Into Beacon' },
+    title: { zh: '植物毒盾反成天敵識別信標', en: 'Toxin Shield Turns Into Beacon' },
     sci: 'Glucosinolates · Pieris rapae',
     field: { zh: '攻守反轉', en: 'Defense Inversion' },
     tag: 'evolution',
@@ -11652,7 +11652,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'adaptive-radiation-cichlid-lakes',
-    title: { zh: '單一空曠大湖幾十萬年內分化出數百種專屬口器魚', en: 'Cichlid Explosion in Empty Lakes' },
+    title: { zh: '空曠大湖的慈鯛輻射大爆發', en: 'Cichlid Explosion in Empty Lakes' },
     sci: 'Lake Victoria · Pharyngeal jaws',
     field: { zh: '爆量分化', en: 'Adaptive Radiation' },
     tag: 'evolution',
@@ -11668,7 +11668,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coyne-haldane-hybrid-rule',
-    title: { zh: '雜交後代總是「異形配子性別」最先失能不育', en: 'Haldane’s Hybrid Rule' },
+    title: { zh: '霍爾丹法則的雜交不育傾向', en: 'Haldane’s Hybrid Rule' },
     sci: 'J. B. S. Haldane (1922)',
     field: { zh: '邊界相容', en: 'Hybrid Fragility' },
     tag: 'evolution',
@@ -11684,7 +11684,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'genetic-conflict-meiotic-drive',
-    title: { zh: '連減數分裂的 50/50 公平硬幣都會出現自私作弊基因', en: 'Selfish Meiotic-Drive Genes' },
+    title: { zh: '減數分裂的自私基因作弊戰', en: 'Selfish Meiotic-Drive Genes' },
     sci: 'Segregation distorter · t-haplotype',
     field: { zh: '底層作弊', en: 'Core Exploits' },
     tag: 'evolution',
@@ -11700,7 +11700,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bacteriophage-arm-race-crispr',
-    title: { zh: '細菌把病毒 DNA 碎塊貼進「通緝簿」形成可遺傳免疫', en: 'CRISPR Heritable Virus Archive' },
+    title: { zh: '細菌 CRISPR 可遺傳病毒庫', en: 'CRISPR Heritable Virus Archive' },
     sci: 'CRISPR–Cas adaptive archive',
     field: { zh: '共享防毒庫', en: 'Viral Blacklist' },
     tag: 'evolution',
@@ -11716,7 +11716,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evolution-evolves-mutation-rate',
-    title: { zh: '危機當頭連「錯誤率本身」都會被推高加快尋解', en: 'Stress-Induced Hypermutation' },
+    title: { zh: '危機觸發的應激超高突變率', en: 'Stress-Induced Hypermutation' },
     sci: 'SOS response · Error-prone pol',
     field: { zh: '探索升檔', en: 'Dynamic Error Rate' },
     tag: 'evolution',
@@ -11732,7 +11732,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'convergent-caffeine-nicotine-plants',
-    title: { zh: '咖啡、茶樹與可可獨立發明一模一樣的咖啡因防蟲', en: 'Caffeine Converged Three Times' },
+    title: { zh: '咖啡茶可可三度趨同咖啡因', en: 'Caffeine Converged Three Times' },
     sci: 'Coffea · Camellia · Theobroma',
     field: { zh: '化學趨同', en: 'Chemical Convergence' },
     tag: 'evolution',
@@ -11748,7 +11748,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'kleptoplasty-sea-slug-steal',
-    title: { zh: '綠葉海蛞蝓把吃下的海藻葉綠體整顆偷來當太陽能板', en: 'Sea Slug Solar-Cell Theft' },
+    title: { zh: '海蛞蝓竊取藻類葉綠體發電', en: 'Sea Slug Solar-Cell Theft' },
     sci: 'Elysia chlorotica · Kleptoplasty',
     field: { zh: '借用模組', en: 'Borrowed Hardware' },
     tag: 'evolution',
@@ -11764,7 +11764,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evolution-of-cooking-soft-jaw',
-    title: { zh: '外置前處理技術（如用火）直接卸除自身硬體負擔', en: 'External Tools Shrink Body Specs' },
+    title: { zh: '外置用火工具卸除生理硬體', en: 'External Tools Shrink Body Specs' },
     sci: 'Thermal processing · Jaw gracilization',
     field: { zh: '卸載硬體', en: 'Tool Offloading' },
     tag: 'evolution',
@@ -11780,7 +11780,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'character-displacement-finches',
-    title: { zh: '兩近緣種住在一起被逼分化，分開住反而長一樣', en: 'Living Together Sharpens Differences' },
+    title: { zh: '近緣共居逼出的特徵位移', en: 'Living Together Sharpens Differences' },
     sci: 'Brown & Wilson (1956)',
     field: { zh: '差異放大', en: 'Forced Separation' },
     tag: 'evolution',
@@ -11796,7 +11796,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evo-constraint-giraffes-neck-larynx',
-    title: { zh: '長頸鹿那條繞心臟五公尺的喉神經見證歷史技術債', en: 'Giraffe Laryngeal Nerve Detour' },
+    title: { zh: '長頸鹿喉神經的歷史技術債', en: 'Giraffe Laryngeal Nerve Detour' },
     sci: 'Recurrent laryngeal nerve',
     field: { zh: '歷史包袱', en: 'Legacy Detours' },
     tag: 'evolution',
@@ -11812,7 +11812,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'human-blind-spot-vs-octopus',
-    title: { zh: '章魚視網膜沒盲點，人類倒接線路卻靠大腦後製補洞', en: 'Blind Spot vs Software Patch' },
+    title: { zh: '章魚零盲點與人類軟體補洞', en: 'Blind Spot vs Software Patch' },
     sci: 'Inverted vertebrate retina',
     field: { zh: '補丁哲學', en: 'Post-Processing Fix' },
     tag: 'evolution',
@@ -11828,7 +11828,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'pseudogene-olfaction-swap',
-    title: { zh: '靈長類獲得三色視覺後默默報廢了大半嗅覺基因', en: 'Color Vision Traded Off Scent Genes' },
+    title: { zh: '三色視覺換走嗅覺基因權衡', en: 'Color Vision Traded Off Scent Genes' },
     sci: 'Olfactory receptor pseudogenes',
     field: { zh: '感官替換', en: 'Sensory Trade-Off' },
     tag: 'evolution',
@@ -11844,7 +11844,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ant-supergene-social-layout',
-    title: { zh: '把一整群相關行為基因鎖成「不拆分包裹」同步遺傳', en: 'Supergene Bundled Morphologies' },
+    title: { zh: '超級基因的整包行為鎖定', en: 'Supergene Bundled Morphologies' },
     sci: 'Solenopsis invicta · Sb/SB',
     field: { zh: '套組封裝', en: 'Bundled Configs' },
     tag: 'evolution',
@@ -11860,7 +11860,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'domestication-lactase-persistence',
-    title: { zh: '畜牧文化反過來推動人類成人消化乳糖基因突變擴散', en: 'Gene–Culture Coevolution: Dairy' },
+    title: { zh: '畜牧文化驅動的乳糖耐受', en: 'Gene–Culture Coevolution: Dairy' },
     sci: 'LCT gene · Niche construction',
     field: { zh: '文化改基因', en: 'Culture Drives Genes' },
     tag: 'evolution',
@@ -11876,7 +11876,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'epigenetic-hybrid-vigor-heterosis',
-    title: { zh: '兩個不同純系雜交出的第一代往往同時勝過雙方父母', en: 'Heterosis Hybrid-Vigor Boost' },
+    title: { zh: '異系雜交第一代的優勢爆發', en: 'Heterosis Hybrid-Vigor Boost' },
     sci: 'Heterosis · Complementing defects',
     field: { zh: '異質補強', en: 'Cross-Pollination Lift' },
     tag: 'evolution',
@@ -11892,7 +11892,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'island-tameness-naivete',
-    title: { zh: '長久沒有掠食者的孤島住民會喪失警覺演成「島嶼溫馴」', en: 'Island Tameness Vulnerability' },
+    title: { zh: '無天敵孤島的島嶼溫馴脆弱', en: 'Island Tameness Vulnerability' },
     sci: 'Predator-free naivety',
     field: { zh: '鬆弛脆弱', en: 'Complacency Trap' },
     tag: 'evolution',
@@ -11908,7 +11908,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'horizontal-transfer-sweet-potato',
-    title: { zh: '農桿菌幾千年前竟默默替地瓜植入細菌基因變成天然轉基因', en: 'Sweet Potato Natural GMO' },
+    title: { zh: '農桿菌植入地瓜的天然轉殖', en: 'Sweet Potato Natural GMO' },
     sci: 'Ipomoea batatas · Agrobacterium',
     field: { zh: '自然借碼', en: 'Natural Gene Import' },
     tag: 'evolution',
@@ -11924,7 +11924,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'parasite-manipulation-zombie-ant',
-    title: { zh: '寄生菌劫持宿主神經系統逼牠爬上高枝替自己播孢子', en: 'Extended-Phenotype Host Hijack' },
+    title: { zh: '寄生菌劫持宿主的延伸表現型', en: 'Extended-Phenotype Host Hijack' },
     sci: 'Ophiocordyceps · Camponotus',
     field: { zh: '延伸表型', en: 'Extended Phenotype' },
     tag: 'evolution',
@@ -11940,7 +11940,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'vampire-bird-beak-tool-shift',
-    title: { zh: '加拉巴哥仙人掌雀靠折仙人掌刺挑蟲彌補欠缺啄木鳥長舌', en: 'Tool Use Replaces Missing Anatomy' },
+    title: { zh: '仙人掌雀折刺補缺的工具術', en: 'Tool Use Replaces Missing Anatomy' },
     sci: 'Camarhynchus pallidus',
     field: { zh: '工具補償', en: 'Tool Substitution' },
     tag: 'evolution',
@@ -11956,7 +11956,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mutual-coevolution-cleaner-mimic',
-    title: { zh: '偽裝清潔魚假裝免費看診卻猛偷咬一塊魚肉跑路', en: 'Sabre-Tooth Blenny Impostor' },
+    title: { zh: '偽裝清潔魚的偷咬詐欺術', en: 'Sabre-Tooth Blenny Impostor' },
     sci: 'Aspidontus taeniatus',
     field: { zh: '仿冒攻擊', en: 'Trust Exploitation' },
     tag: 'evolution',
@@ -11972,7 +11972,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'polyploid-plant-instant-speciation',
-    title: { zh: '植物允許整套染色體直接加倍瞬間彈出全新巨型物種', en: 'Plant Polyploidy Instant Speciation' },
+    title: { zh: '植物多倍體的瞬間新種誕生', en: 'Plant Polyploidy Instant Speciation' },
     sci: 'Allopolyploidy · Triticum wheat',
     field: { zh: '全套翻倍', en: 'Whole-Genome Leap' },
     tag: 'evolution',
@@ -11988,7 +11988,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evolution-of-sleep-brain-reset',
-    title: { zh: '從水母到人類都保留睡眠證明「離線停機整理」無法繞開', en: 'Universal Sleep Across Animals' },
+    title: { zh: '跨越水母到人類的離線睡眠', en: 'Universal Sleep Across Animals' },
     sci: 'Cassiopea · Brainless sleep',
     field: { zh: '共通底層', en: 'Mandatory Reset' },
     tag: 'evolution',
@@ -12004,7 +12004,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'gould-contingency-tape-of-life',
-    title: { zh: '倒轉地球生命錄影帶重播，微小的隨機偶然能改寫整條主線', en: 'Contingency & Replaying Life’s Tape' },
+    title: { zh: '重播生命錄影帶的偶然分岔', en: 'Contingency & Replaying Life’s Tape' },
     sci: 'Stephen Jay Gould (1989)',
     field: { zh: '偶發歷史', en: 'Historical Contingency' },
     tag: 'evolution',
@@ -12020,7 +12020,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evo-stasis-horseshoe-crab',
-    title: { zh: '穩定適配環境的基礎架構能跨越四億年幾乎零改版', en: 'Evolutionary Stasis & Good-Enough' },
+    title: { zh: '跨越四億年的夠好演化停滯', en: 'Evolutionary Stasis & Good-Enough' },
     sci: 'Limulus polyphemus · Stabilizing',
     field: { zh: '穩定選擇', en: 'Long-Term Fit' },
     tag: 'evolution',
@@ -12036,7 +12036,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ant-fungus-domestication-trap',
-    title: { zh: '五千萬年前馴化真菌後切葉蟻也回不去野外採集生活', en: 'Mutual Domestication Lock-In' },
+    title: { zh: '切葉蟻與真菌的雙向馴化鎖', en: 'Mutual Domestication Lock-In' },
     sci: 'Attine ants · Co-dependency',
     field: { zh: '深度鎖定', en: 'Lock-In Dynamics' },
     tag: 'evolution',
@@ -12052,7 +12052,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evolution-cooperative-cancer-lesson',
-    title: { zh: '多細胞生命本質是細胞簽訂「不搶跑分裂」和平契約', en: 'Multicellularity as Anti-Cheat Pact' },
+    title: { zh: '多細胞生命的反作弊和平約', en: 'Multicellularity as Anti-Cheat Pact' },
     sci: 'Cancer as evolutionary reversion',
     field: { zh: '演化契約', en: 'Social Contract' },
     tag: 'evolution',
@@ -12068,7 +12068,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mimicry-ring-bates-muller-blend',
-    title: { zh: '看似二分的擬態其實存在從「微毒到劇毒」的連續譜系', en: 'Quasi-Batesian Mimicry Spectrum' },
+    title: { zh: '微毒至劇毒的擬態連續譜系', en: 'Quasi-Batesian Mimicry Spectrum' },
     sci: 'Gradient toxicity rings',
     field: { zh: '連續譜系', en: 'Spectrum Thinking' },
     tag: 'evolution',
@@ -12084,7 +12084,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sperm-competition-testes-ratio',
-    title: { zh: '動物的硬體投資比例直接誠實反映背後的競爭賽制', en: 'Anatomy Reveals Incentive Rules' },
+    title: { zh: '解剖投資比例映射競爭賽制', en: 'Anatomy Reveals Incentive Rules' },
     sci: 'Relative testes size · Mating system',
     field: { zh: '激勵映射', en: 'Incentive Forensics' },
     tag: 'evolution',
@@ -12100,7 +12100,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'guppy-life-history-predation',
-    title: { zh: '高死亡風險水池讓孔雀魚迅速轉向早熟多生策略', en: 'High Risk Shifts Pace-of-Life' },
+    title: { zh: '高風險水池催生的早熟策略', en: 'High Risk Shifts Pace-of-Life' },
     sci: 'Reznick & Endler (1982)',
     field: { zh: '風險定價', en: 'Risk Repricing' },
     tag: 'evolution',
@@ -12116,7 +12116,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'cuckoo-host-nest-desertion',
-    title: { zh: '分不清假蛋的小鳥有時乾脆整巢放棄重來止損', en: 'Host Clutch Abandonment Exit' },
+    title: { zh: '辨偽失敗後的整巢棄守止損', en: 'Host Clutch Abandonment Exit' },
     sci: 'Sunk-cost rejection',
     field: { zh: '捨棄沉沒', en: 'Sunk-Cost Exit' },
     tag: 'evolution',
@@ -12132,7 +12132,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'peacock-train-dual-signal',
-    title: { zh: '鳥類多重裝飾各自通報「免疫、營養與年齡」不同欄位', en: 'Multi-Trait Redundant Signaling' },
+    title: { zh: '鳥類多重裝飾的分欄誠實訊', en: 'Multi-Trait Redundant Signaling' },
     sci: 'Multiple-message hypothesis',
     field: { zh: '多元驗證', en: 'Multi-Channel Checks' },
     tag: 'evolution',
@@ -12148,7 +12148,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coevolution-milkweed-monarch',
-    title: { zh: '帝王斑蝶把植物劇毒轉存自家翅膀反向武裝', en: 'Monarch Sequesters Host Poison' },
+    title: { zh: '帝王斑蝶轉存寄主劇毒武裝', en: 'Monarch Sequesters Host Poison' },
     sci: 'Danaus plexippus · Cardenolides',
     field: { zh: '轉毒為盾', en: 'Weapon Recycling' },
     tag: 'evolution',
@@ -12164,7 +12164,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evolution-cooperation-spatial-grid',
-    title: { zh: '即使零記憶零親緣，只要留在原鄰居旁就足以扶起合作', en: 'Spatial Viscosity Fosters Trust' },
+    title: { zh: '空間黏滯性扶起的無記憶合作', en: 'Spatial Viscosity Fosters Trust' },
     sci: 'Nowak & May (1992) · Spatial PD',
     field: { zh: '在地凝聚', en: 'Spatial Clustering' },
     tag: 'evolution',
@@ -12180,7 +12180,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'convergent-shark-ichthyosaur-dolphin',
-    title: { zh: '魚類、爬蟲與哺乳類進軍遠洋追速皆壓出同款魚雷身', en: 'Hydrodynamics Shapes Three Lineages' },
+    title: { zh: '流體力學壓出的三系魚雷身', en: 'Hydrodynamics Shapes Three Lineages' },
     sci: 'Shark · Ichthyosaur · Dolphin',
     field: { zh: '物理收斂', en: 'Physics Convergence' },
     tag: 'evolution',
@@ -12196,7 +12196,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'selection-efficiency-ne-size',
-    title: { zh: '族群太小時隨機噪訊會蓋過天擇，讓壞決策隨波定居', en: 'Small Populations Obey Noise' },
+    title: { zh: '小族群由隨機噪訊主導漂變', en: 'Small Populations Obey Noise' },
     sci: 'Effective population size (N_e)',
     field: { zh: '雜訊支配', en: 'Drift Dominates Small N' },
     tag: 'evolution',
@@ -12212,7 +12212,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'convergent-electric-organs',
-    title: { zh: '放電魚類至少六次獨立把肌肉改裝成水下發電電池', en: 'Six Independent Electric Muscles' },
+    title: { zh: '六度獨立改裝的放電肌肉池', en: 'Six Independent Electric Muscles' },
     sci: 'Electrocyte stacking',
     field: { zh: '電池改裝', en: 'Muscle-to-Battery' },
     tag: 'evolution',
@@ -12228,7 +12228,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'human-cooperative-eye-white',
-    title: { zh: '人類比黑猩猩露出顯眼眼白，犧牲隱蔽換取團隊目光協作', en: 'Cooperative Eye-White Signal' },
+    title: { zh: '人類顯眼眼白的團隊目光協作', en: 'Cooperative Eye-White Signal' },
     sci: 'Sclera contrast · Tomasello (2007)',
     field: { zh: '透明協作', en: 'Legible Intent' },
     tag: 'evolution',
@@ -12244,7 +12244,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coevolution-cleaner-mutual-trust',
-    title: { zh: '寄生與共生並非固定標籤而是隨時隨資源拉鋸的動態線', en: 'Alliances Drift With Context' },
+    title: { zh: '隨資源漂移的寄生共生光譜', en: 'Alliances Drift With Context' },
     sci: 'Parasitism ↔ Mutualism shift',
     field: { zh: '關係演變', en: 'Contract Drift' },
     tag: 'evolution',
@@ -12260,7 +12260,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'adaptive-plasticity-daphnia-helmet',
-    title: { zh: '水蚤聞到掠食者氣味才現場長出尖頭盔，免平時白扛重量', en: 'Daphnia On-Demand Armor Helmet' },
+    title: { zh: '水蚤嗅敵現長的按需尖頭盔', en: 'Daphnia On-Demand Armor Helmet' },
     sci: 'Inducible defenses · Kairomones',
     field: { zh: '按需武裝', en: 'Just-in-Time Armor' },
     tag: 'evolution',
@@ -12276,7 +12276,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'neutral-drift-protein-stability',
-    title: { zh: '蛋白質多半保有「冗餘熱穩定度」好替下一次創新買緩衝', en: 'Protein Stability Buffers Innovation' },
+    title: { zh: '蛋白質熱穩餘裕的創新緩衝', en: 'Protein Stability Buffers Innovation' },
     sci: 'Thermodynamic margin (Bloom 2006)',
     field: { zh: '餘裕創新', en: 'Margin Fuels Change' },
     tag: 'evolution',
@@ -12292,7 +12292,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'epigenetic-cancer-elephant-lif',
-    title: { zh: '大象除複製抑癌基因外還復活了已報廢的「殭屍基因」殺癌', en: 'Elephant Resurrected Zombie Gene' },
+    title: { zh: '大象復活殭屍基因的抗癌盾', en: 'Elephant Resurrected Zombie Gene' },
     sci: 'LIF6 · Pseudogene reboot',
     field: { zh: '舊碼重啟', en: 'Archive Reboot' },
     tag: 'evolution',
@@ -12308,7 +12308,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'social-evolution-fair-division',
-    title: { zh: '細菌與真菌會主動對「不肯分攤成本者」斷水斷電維護公地', en: 'Microbial Sanctions Stop Shirkers' },
+    title: { zh: '微生物斷供懲罰搭便車者', en: 'Microbial Sanctions Stop Shirkers' },
     sci: 'Partner choice & sanctions',
     field: { zh: '獎懲明確', en: 'Targeted Sanctions' },
     tag: 'evolution',
@@ -12324,7 +12324,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'convergent-eyes-independent-times',
-    title: { zh: '視覺器官在動物界獨立誕生數十次，證明感測訊號投資回報最高', en: 'Eyes Evolved Over Forty Times' },
+    title: { zh: '視覺器官四十餘次獨立誕生', en: 'Eyes Evolved Over Forty Times' },
     sci: 'Pax6 · Convergent optics',
     field: { zh: '高回報感官', en: 'High-ROI Sensing' },
     tag: 'evolution',
@@ -12340,7 +12340,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'convergent-vultures-old-new-world',
-    title: { zh: '舊大陸禿鷲與美洲神鷲不同祖卻同走高空滑翔禿頭路線', en: 'Convergent Scavenger Blueprints' },
+    title: { zh: '新舊大陸禿鷲的趨同清道夫', en: 'Convergent Scavenger Blueprints' },
     sci: 'Accipitridae vs Cathartidae',
     field: { zh: '職業趨同', en: 'Role Convergence' },
     tag: 'evolution',
@@ -12356,7 +12356,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'parasite-virulence-transmission-tradeoff',
-    title: { zh: '病毒並非越致命越好，讓宿主還走得動才傳得遠', en: 'Virulence–Transmission Balance' },
+    title: { zh: '病毒毒力與傳播距離的權衡', en: 'Virulence–Transmission Balance' },
     sci: 'Anderson & May (1982)',
     field: { zh: '致命折衝', en: 'Spread Optimization' },
     tag: 'evolution',
@@ -12372,7 +12372,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evolution-of-pain-nociception',
-    title: { zh: '痛覺並非折磨缺陷而是保護脆弱肉身的強優先中斷信號', en: 'Pain as Protective Hardware Interrupt' },
+    title: { zh: '痛覺作為護身的最高中斷訊', en: 'Pain as Protective Hardware Interrupt' },
     sci: 'Congenital insensitivity lesson',
     field: { zh: '保護中斷', en: 'Safety Interrupts' },
     tag: 'evolution',
@@ -12388,7 +12388,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evolutionary-medicine-fever-benefit',
-    title: { zh: '適度發燒不是機體失靈而是主動調升鍋爐阻礙病菌複製', en: 'Fever as Controlled Defense' },
+    title: { zh: '適度發燒的受控升溫抑菌盾', en: 'Fever as Controlled Defense' },
     sci: 'Kluger · Optimal fever zone',
     field: { zh: '適應反應', en: 'Purposeful Discomfort' },
     tag: 'evolution',
@@ -12404,7 +12404,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evolution-forgetting-memory-prune',
-    title: { zh: '適度遺忘不是大腦退化而是定期清掉過期雜訊快取', en: 'Adaptive Forgetting Frees Recall' },
+    title: { zh: '適度遺忘的過期雜訊快取清', en: 'Adaptive Forgetting Frees Recall' },
     sci: 'Richards & Frankland (2017)',
     field: { zh: '主動清快取', en: 'Active Cache Pruning' },
     tag: 'evolution',
@@ -12420,7 +12420,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'convergent-echolocation-oilbird-swift',
-    title: { zh: '南美油鴟與金絲燕在漆黑洞穴裡獨立造出可聽音階聲納', en: 'Cave Birds Reinvent Audible Sonar' },
+    title: { zh: '洞穴鳥類獨立造出的聽覺聲納', en: 'Cave Birds Reinvent Audible Sonar' },
     sci: 'Steatornis · Aerodramus',
     field: { zh: '低規替代', en: 'Low-Tech Sonar' },
     tag: 'evolution',
@@ -12436,7 +12436,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coevolution-mutual-diversity-escape',
-    title: { zh: '越強的寄生壓力越逼使多數宿主群落維持極高「個體差異性」', en: 'Immune Polymorphism Race (MHC)' },
+    title: { zh: '寄生壓力驅動的 MHC 多態賽', en: 'Immune Polymorphism Race (MHC)' },
     sci: 'Major histocompatibility complex',
     field: { zh: '異質防火牆', en: 'Polymorphic Shields' },
     tag: 'evolution',
@@ -12452,7 +12452,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evolution-cooperative-domestication-dog',
-    title: { zh: '浪犬藉吃人類垃圾堆溫馴化並演化出專對人眨眼的「小狗眼神」', en: 'Dogs Evolved Eyebrow Empathy' },
+    title: { zh: '浪犬溫馴演化出的挑眉共情', en: 'Dogs Evolved Eyebrow Empathy' },
     sci: 'Canis familiaris · AU101 muscle',
     field: { zh: '介面親和', en: 'Social Interface' },
     tag: 'evolution',
@@ -12468,7 +12468,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'evolutionary-trap-turtle-plastic',
-    title: { zh: '當假訊號比真訊號更鮮豔亮麗便會誘發致命「演化陷阱」', en: 'Supernormal Stimuli & Traps' },
+    title: { zh: '超常刺激誘發的致命演化罠', en: 'Supernormal Stimuli & Traps' },
     sci: 'Tinbergen (1951) · Plastic/glass',
     field: { zh: '假指標陷阱', en: 'Supernormal Traps' },
     tag: 'evolution',
@@ -12484,7 +12484,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'darwin-red-queen-ecological-ghost',
-    title: { zh: '適應的終點從不是絕對完美，而是剛剛好比隔壁對手快半拍', en: 'Relative Fitness Beats Perfection' },
+    title: { zh: '相對適應勝過絕對完美原則', en: 'Relative Fitness Beats Perfection' },
     sci: 'Competitive shifting bar',
     field: { zh: '相對優勢', en: 'Relative Bar' },
     tag: 'evolution',
@@ -12500,7 +12500,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'domestication-plant-non-shatter',
-    title: { zh: '水稻與小麥單一落粒基因突變，讓野生撒種習慣瞬間翻轉成農業基礎', en: 'Single-Gene Shatter Switch in Crops' },
+    title: { zh: '單一落粒基因翻轉農業起源', en: 'Single-Gene Shatter Switch in Crops' },
     sci: 'Sh4 / Brittle rachis locus',
     field: { zh: '槓桿單點', en: 'Keystone Mutation' },
     tag: 'evolution',
@@ -12518,7 +12518,7 @@ const NATURE_HEURISTICS = [
   // === Resilience & Repair (expanded) (+110) ===
   {
     id: 'deinococcus-radiodurans-dna-puzzle',
-    title: { zh: '耐輻射奇球菌備份四套基因組秒速拼回碎碼', en: 'Radiodurans Redundant DNA Repair' },
+    title: { zh: '奇球菌四套備份的碎碼重組', en: 'Radiodurans Redundant DNA Repair' },
     sci: 'Deinococcus radiodurans',
     field: { zh: '極端容錯', en: 'Radiation Repair' },
     tag: 'resilience',
@@ -12550,7 +12550,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'turritopsis-reverse-lifecycle',
-    title: { zh: '燈塔水母重傷老去能「倒帶回幼年」重新啟動', en: 'Immortal Jellyfish Reverse Reboot' },
+    title: { zh: '燈塔水母重傷倒帶的返老重生', en: 'Immortal Jellyfish Reverse Reboot' },
     sci: 'Turritopsis dohrnii',
     field: { zh: '狀態回滾', en: 'Lifecycle Rollback' },
     tag: 'resilience',
@@ -12566,7 +12566,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'resurrection-plant-glass-leaves',
-    title: { zh: '卷柏與復活草流失九成五水分仍以糖漿態活十年', en: 'Resurrection Plant Dry Vitrification' },
+    title: { zh: '復活草九五脫水的糖漿休眠', en: 'Resurrection Plant Dry Vitrification' },
     sci: 'Selaginella · Trehalose glass',
     field: { zh: '耐旱鎖態', en: 'Vitrified Dormancy' },
     tag: 'resilience',
@@ -12582,7 +12582,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bdelloid-rotifer-horizontal-repair',
-    title: { zh: '蛭形輪蟲乾旱脫水修復時順手吸收環境外來基因', en: 'Rotifer Drought Repair & DNA Theft' },
+    title: { zh: '輪蟲脫水修復順手吸外來碼', en: 'Rotifer Drought Repair & DNA Theft' },
     sci: 'Bdelloidea · Cryptobiosis',
     field: { zh: '修復借碼', en: 'Repair + Import' },
     tag: 'resilience',
@@ -12598,7 +12598,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sea-cucumber-evisceration-reset',
-    title: { zh: '海參遇險吐出整副內臟換命再花數週重新長齊', en: 'Sea Cucumber Sacrificial Evisceration' },
+    title: { zh: '海參吐臟斷尾求生的棄車術', en: 'Sea Cucumber Sacrificial Evisceration' },
     sci: 'Holothuroidea · Autotomy',
     field: { zh: '棄重換生', en: 'Sacrificial Shed' },
     tag: 'resilience',
@@ -12614,7 +12614,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'shark-tooth-conveyor-redundancy',
-    title: { zh: '鯊魚排隊備份數排牙齒掉一顆立刻前推補位', en: 'Shark Tooth Conveyor Backup' },
+    title: { zh: '鯊魚輸送帶式的排隊備份齒', en: 'Shark Tooth Conveyor Backup' },
     sci: 'Polyphyodonty · Infinite swap',
     field: { zh: '熱備替換', en: 'Hot-Swap Spares' },
     tag: 'resilience',
@@ -12630,7 +12630,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'starfish-arm-regeneration-disc',
-    title: { zh: '海星只要保住中央圓盤就能從殘骸重塑五臂', en: 'Starfish Central-Disc Recovery' },
+    title: { zh: '海星保住中央盤的五臂重塑', en: 'Starfish Central-Disc Recovery' },
     sci: 'Linckia · Modular disc',
     field: { zh: '核心錨點', en: 'Core Preservation' },
     tag: 'resilience',
@@ -12646,7 +12646,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'lungfish-mud-cocoon-drought',
-    title: { zh: '非洲肺魚在乾河床掘繭休眠長達四五年等雨季', en: 'Lungfish Dry-Mud Cocoon Vault' },
+    title: { zh: '非洲肺魚乾泥繭的數年休眠', en: 'Lungfish Dry-Mud Cocoon Vault' },
     sci: 'Protopterus · Mucus cocoon',
     field: { zh: '封存休眠', en: 'Long-Term Vault' },
     tag: 'resilience',
@@ -12662,7 +12662,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bristlecone-pine-partial-dieback',
-    title: { zh: '千年狐尾松刻意讓九成樹幹枯死只養活一條生脈', en: 'Bristlecone Strip-Bark Survival' },
+    title: { zh: '狐尾松捨九保一的條狀生脈', en: 'Bristlecone Strip-Bark Survival' },
     sci: 'Pinus longaeva · Strip bark',
     field: { zh: '降規求活', en: 'Graceful Shedding' },
     tag: 'resilience',
@@ -12678,7 +12678,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'eucalyptus-epicormic-bud-bank',
-    title: { zh: '桉樹把備份發芽點深藏厚樹皮下，大火一過立刻重抽綠葉', en: 'Eucalypt Hidden Epicormic Buds' },
+    title: { zh: '桉樹深藏厚皮的火後再生芽', en: 'Eucalypt Hidden Epicormic Buds' },
     sci: 'Eucalyptus · Sub-bark backups',
     field: { zh: '離線備份', en: 'Buried Backups' },
     tag: 'resilience',
@@ -12694,7 +12694,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'redwood-lignotuber-burl-backup',
-    title: { zh: '紅杉與灌木把地下再生節瘤藏進土層防火防鋸', en: 'Subterranean Lignotuber Vaults' },
+    title: { zh: '紅杉地下木質瘤的防火保險庫', en: 'Subterranean Lignotuber Vaults' },
     sci: 'Burls · Underground root crowns',
     field: { zh: '地底備援', en: 'Root-Vault Restart' },
     tag: 'resilience',
@@ -12710,7 +12710,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-abscission-layer-clean-drop',
-    title: { zh: '缺水時植物在葉柄預設乾淨切線「無傷斷捨」保主幹', en: 'Plant Abscission Fuse Line' },
+    title: { zh: '植物葉柄預設切線的斷捨保幹', en: 'Plant Abscission Fuse Line' },
     sci: 'Abscission zone · Seal first',
     field: { zh: '預埋斷線', en: 'Clean Ejection' },
     tag: 'resilience',
@@ -12726,7 +12726,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ant-amputation-lifesaving-surgery',
-    title: { zh: '木蟻會為受傷同伴執行「截肢手術」或舔傷抗菌救活九成', en: 'Ant Selective Amputation Triage' },
+    title: { zh: '木蟻截肢檢傷的傷員搶救術', en: 'Ant Selective Amputation Triage' },
     sci: 'Camponotus floridanus · Triage',
     field: { zh: '分級處置', en: 'Surgical Triage' },
     tag: 'resilience',
@@ -12742,7 +12742,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'horse-shoe-crab-lal-blood-clot',
-    title: { zh: '鱟的藍色血液遇見極微內毒素便瞬間凝膠封鎖傷口', en: 'Horseshoe Crab Endotoxin Gel Lock' },
+    title: { zh: '鱟藍血遇微量毒素瞬間凝封', en: 'Horseshoe Crab Endotoxin Gel Lock' },
     sci: 'Limulus amebocyte lysate (LAL)',
     field: { zh: '極敏隔離', en: 'Instant Containment' },
     tag: 'resilience',
@@ -12758,7 +12758,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'human-hemostasis-clot-cascade',
-    title: { zh: '血液凝血採用多道「放大瀑布＋對抗溶解」防誤爆', en: 'Coagulation Cascade & Fibrinolysis' },
+    title: { zh: '凝血瀑布與纖溶的雙向防爆', en: 'Coagulation Cascade & Fibrinolysis' },
     sci: 'Platelets · Thrombin · Plasmin',
     field: { zh: '雙向制衡', en: 'Safe Amplification' },
     tag: 'resilience',
@@ -12774,7 +12774,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fever-iron-withholding-nutrition',
-    title: { zh: '發炎時身體主動把鐵質藏進肝臟「餓死」入侵細菌', en: 'Nutritional Immunity Iron Lock' },
+    title: { zh: '發炎藏鐵餓死病菌的營養盾', en: 'Nutritional Immunity Iron Lock' },
     sci: 'Hepcidin · Ferritin sequestration',
     field: { zh: '斷糧防禦', en: 'Supply Denial' },
     tag: 'resilience',
@@ -12790,7 +12790,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'crispr-phage-anti-crispr-dance',
-    title: { zh: '病毒亦演化反制剪刀逼出防禦層絕不能單一依賴', en: 'Defense-in-Depth Microbial Shields' },
+    title: { zh: '微生物多層縱深防禦的啟示', en: 'Defense-in-Depth Microbial Shields' },
     sci: 'RM · CRISPR · Abi · Thoeris',
     field: { zh: '多層縱深', en: 'Layered Defense' },
     tag: 'resilience',
@@ -12806,7 +12806,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-liver-regeneration-hyperplasia',
-    title: { zh: '肝臟切掉七成竟然能在數週內靠代償增生補回原重', en: 'Liver Functional-Mass Recovery' },
+    title: { zh: '肝臟切除七成的代償重塑力', en: 'Liver Functional-Mass Recovery' },
     sci: 'Hepatocyte compensatory growth',
     field: { zh: '彈性擴容', en: 'Capacity Recovery' },
     tag: 'resilience',
@@ -12822,7 +12822,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'immune-tolerance-regulatory-t',
-    title: { zh: '免疫系統花大量資源養「煞車細胞」避免錯殺自己與有益菌', en: 'Regulatory T-Cell Peacekeepers' },
+    title: { zh: '調節 T 細胞的免疫煞車維和', en: 'Regulatory T-Cell Peacekeepers' },
     sci: 'FOXP3 · Treg tolerance',
     field: { zh: '抑制誤殺', en: 'Anti-Autoimmunity' },
     tag: 'resilience',
@@ -12838,7 +12838,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-assisted-migration-acclimation',
-    title: { zh: '熱帶魚類與珊瑚靠漂流幼體逐步往兩極移動避開過熱老家', en: 'Poleward Range Shifts Under Heat' },
+    title: { zh: '熱帶海生幼體逐暖向極遷徙', en: 'Poleward Range Shifts Under Heat' },
     sci: 'Marine isotherm tracking',
     field: { zh: '空間遷移', en: 'Dynamic Relocation' },
     tag: 'resilience',
@@ -12854,7 +12854,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'arctic-char-landlocked-dwarf',
-    title: { zh: '資源驟降的封閉湖泊中魚類縮減體型壓低個體生存門檻', en: 'Stunted Dwarf Morph Survival' },
+    title: { zh: '資源驟降湖魚的矮化降門檻', en: 'Stunted Dwarf Morph Survival' },
     sci: 'Salvelinus alpinus · Plasticity',
     field: { zh: '降規存活', en: 'Downscaling Grit' },
     tag: 'resilience',
@@ -12870,7 +12870,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-lung-surfactant-collapse',
-    title: { zh: '肺泡內壁表面活性劑把微小泡囊拉回穩定不致互吞崩塌', en: 'Lung Surfactant Bubble Physics' },
+    title: { zh: '肺泡表面活性劑的防塌穩壓', en: 'Lung Surfactant Bubble Physics' },
     sci: 'Laplace law · P = 2γ/r',
     field: { zh: '壓差均衡', en: 'Laplace Stabilization' },
     tag: 'resilience',
@@ -12886,7 +12886,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bird-crop-buffer-feast-famine',
-    title: { zh: '鳥類食道「嗉囊」與駱駝胃袋充當分離進食與消化的暫存佇列', en: 'Crop & Rumen Input Queues' },
+    title: { zh: '嗉囊與瘤胃的進食消化佇列', en: 'Crop & Rumen Input Queues' },
     sci: 'Buffering burst intake',
     field: { zh: '輸入佇列', en: 'Ingestion Queues' },
     tag: 'resilience',
@@ -12902,7 +12902,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'beech-mast-fungus-soil-legacy',
-    title: { zh: '極地地衣遇強烈紫外線立刻分泌黑色素替光合搭檔遮陽', en: 'Fungal Melanin UV Armor' },
+    title: { zh: '極地地衣分泌黑色素抗紫盾', en: 'Fungal Melanin UV Armor' },
     sci: 'Radiotrophic fungi · Melanin',
     field: { zh: '吸害轉盾', en: 'Radiation Shield' },
     tag: 'resilience',
@@ -12918,7 +12918,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'antarctic-fish-antifreeze-glyco',
-    title: { zh: '南極冰魚把血液中的「防凍蛋白」貼死微冰晶止漲防爆', en: 'Antarctic Antifreeze Blood Proteins' },
+    title: { zh: '南極冰魚防凍蛋白鎖死微冰', en: 'Antarctic Antifreeze Blood Proteins' },
     sci: 'AFGP · Ice-crystal pinning',
     field: { zh: '抑制擴散', en: 'Early Pinning' },
     tag: 'resilience',
@@ -12934,7 +12934,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'extremophile-thermophile-taq-pol',
-    title: { zh: '溫泉嗜熱菌替蛋白質多打幾道「內部鹽橋鎖」免於沸水散架', en: 'Thermophilic Protein Cross-Locks' },
+    title: { zh: '嗜熱菌內部鹽橋鎖的抗沸構', en: 'Thermophilic Protein Cross-Locks' },
     sci: 'Thermus aquaticus · Salt bridges',
     field: { zh: '高溫穩構', en: 'Compact Rigidity' },
     tag: 'resilience',
@@ -12950,7 +12950,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'halophile-salt-in-balance',
-    title: { zh: '嗜鹽古菌不耗巨力抽乾鹽水而是直接讓體內同樣變鹹抵消壓差', en: 'Halophile Salt-In Balance' },
+    title: { zh: '嗜鹽古菌體內變鹹的滲壓平', en: 'Halophile Salt-In Balance' },
     sci: 'Halobacterium · KCl match',
     field: { zh: '等壓順應', en: 'Gradient Matching' },
     tag: 'resilience',
@@ -12966,7 +12966,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'spruce-budworm-periodic-reset',
-    title: { zh: '北方雲杉林受周期蛾災清盤看似災難卻阻斷百年死水老化', en: 'Spruce Budworm Aging Reset' },
+    title: { zh: '北方雲杉蛾災的森林老化重啟', en: 'Spruce Budworm Aging Reset' },
     sci: 'Choristoneura · Cycle ~35 yr',
     field: { zh: '週期更新', en: 'Cyclic Purge' },
     tag: 'resilience',
@@ -12982,7 +12982,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-allelopathy-walnut-buffer',
-    title: { zh: '極端冷暖交替的植物用「分層休眠期」避免單一暖冬誤騙開花', en: 'Double-Trigger Bud Break Safety' },
+    title: { zh: '雙重溫時門檻的防早花安全鎖', en: 'Double-Trigger Bud Break Safety' },
     sci: 'Chilling + GDD degree days',
     field: { zh: '雙重驗證', en: 'Dual-Key Trigger' },
     tag: 'resilience',
@@ -12998,7 +12998,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'octopus-rna-editing-cold-adapt',
-    title: { zh: '章魚與烏賊少靠改 DNA 而大量在執行期「熱修補 RNA 轉錄」', en: 'Cephalopod Live RNA Editing' },
+    title: { zh: '章魚執行期大量熱修補 RNA', en: 'Cephalopod Live RNA Editing' },
     sci: 'ADAR · Cold acclimation',
     field: { zh: '熱修韌體', en: 'Runtime Hotfix' },
     tag: 'resilience',
@@ -13014,7 +13014,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sponge-single-cell-reassembly',
-    title: { zh: '海綿過篩被打散成單細胞泥漿竟仍能彼此認親重新拼回原體', en: 'Sponge Reaggregation From Mash' },
+    title: { zh: '海綿打散成泥後的認親重組', en: 'Sponge Reaggregation From Mash' },
     sci: 'Microciona · Cell adhesion',
     field: { zh: '模組重聚', en: 'Self-Reassembly' },
     tag: 'resilience',
@@ -13030,7 +13030,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'zebra-finch-neurogenesis-repair',
-    title: { zh: '鳴禽每年換季大腦海馬與歌聲區主動更新一批全新神經元', en: 'Songbird Seasonal Neurogenesis' },
+    title: { zh: '鳴禽換季更新大腦神經元庫', en: 'Songbird Seasonal Neurogenesis' },
     sci: 'Nottebohm · Adult neurons',
     field: { zh: '定期煥新', en: 'Rolling Replacement' },
     tag: 'resilience',
@@ -13046,7 +13046,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'liverwort-gemmae-clone-backup',
-    title: { zh: '地錢等苔蘚同時保留孢子遠征與無性「胞芽杯」原地快備份', en: 'Dual Reproduction Risk Split' },
+    title: { zh: '苔蘚遠征孢子與原地胞芽雙軌', en: 'Dual Reproduction Risk Split' },
     sci: 'Marchantia · Gemma cups',
     field: { zh: '雙軌備份', en: 'Dual-Track Backup' },
     tag: 'resilience',
@@ -13062,7 +13062,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bone-fracture-callus-temporary',
-    title: { zh: '骨折先架設快乾膨大軟骨鷹架穩住，再慢慢雕回原本精瘦骨形', en: 'Bone Callus Temporary Cast' },
+    title: { zh: '骨折軟骨鷹架的臨時快乾修', en: 'Bone Callus Temporary Cast' },
     sci: 'Endochondral ossification',
     field: { zh: '先穩後精', en: 'Scaffold-Then-Refine' },
     tag: 'resilience',
@@ -13078,7 +13078,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'gut-epithelium-5day-flush',
-    title: { zh: '腸道內壁乾脆每三到五天整層換皮一次，直接把受傷細胞衝掉', en: 'Rapid 5-Day Gut Wall Swap' },
+    title: { zh: '腸壁五日整層換皮的沖損法', en: 'Rapid 5-Day Gut Wall Swap' },
     sci: 'Lgr5+ intestinal crypts',
     field: { zh: '快速替換', en: 'Scheduled Turnover' },
     tag: 'resilience',
@@ -13094,7 +13094,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'antifreeze-wood-supercool-trees',
-    title: { zh: '北方落葉闊葉樹把水分抽離細胞內只留深過冷態避開冰晶刺膜', en: 'Deep Supercooling in Tree Wood' },
+    title: { zh: '落葉樹深過冷態的防冰晶術', en: 'Deep Supercooling in Tree Wood' },
     sci: 'Extracellular freezing',
     field: { zh: '分離傷害', en: 'Damage Isolation' },
     tag: 'resilience',
@@ -13110,7 +13110,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'seed-serotiny-dual-risk',
-    title: { zh: '部分松樹在同一枝頭同時留著「自動開」與「遇火才開」兩種松果', en: 'Mixed Serotiny Portfolio' },
+    title: { zh: '松樹兼蓄常開與火開的雙松果', en: 'Mixed Serotiny Portfolio' },
     sci: 'Pinus banksiana · Dual cones',
     field: { zh: '混合配置', en: 'Mixed Portfolio' },
     tag: 'resilience',
@@ -13126,7 +13126,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-fragmentation-clone-reset',
-    title: { zh: '颱風扯斷的鹿角珊瑚碎枝滾進沙地竟然各自長成全新分礁', en: 'Storm Breakage as Propagation' },
+    title: { zh: '鹿角珊瑚藉風災碎枝的擴張術', en: 'Storm Breakage as Propagation' },
     sci: 'Acropora · Asexual fragmentation',
     field: { zh: '逆轉損耗', en: 'Loss to Growth' },
     tag: 'resilience',
@@ -13142,7 +13142,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'blood-clot-hemophilia-backup',
-    title: { zh: '植物遇害蟲咬破葉片會先用胼胝質塞住篩管斷開擴散', en: 'Phloem Callose Rapid Plug' },
+    title: { zh: '植物胼胝質秒塞篩管的斷擴散', en: 'Phloem Callose Rapid Plug' },
     sci: 'Callose sieve-plate plugging',
     field: { zh: '瞬時隔離', en: 'Rapid Bulkhead' },
     tag: 'resilience',
@@ -13158,7 +13158,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'red-blood-cell-no-nucleus-risk',
-    title: { zh: '哺乳類紅血球丟棄細胞核換更高載氧容量但註定無法自修', en: 'Enucleated RBC Space Trade-Off' },
+    title: { zh: '紅血球棄核換載氧的不可自修', en: 'Enucleated RBC Space Trade-Off' },
     sci: '120-day disposable carrier',
     field: { zh: '棄核換量', en: 'Disposable Efficiency' },
     tag: 'resilience',
@@ -13174,7 +13174,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'hibernation-neuroprotection-tau',
-    title: { zh: '冬眠動物腦神經每年大幅退縮修剪卻能在春天零損傷重連', en: 'Reversible Hibernation Pruning' },
+    title: { zh: '冬眠腦神經的可逆修剪重連', en: 'Reversible Hibernation Pruning' },
     sci: 'Tau phosphorylation reversal',
     field: { zh: '可逆降載', en: 'Reversible Scaling' },
     tag: 'resilience',
@@ -13190,7 +13190,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fish-otolith-redundancy-balance',
-    title: { zh: '魚類雙耳石與側線搭配眼睛維持多源冗餘平衡防單點失明', en: 'Multi-Sensor Balance Redundancy' },
+    title: { zh: '魚類耳石側線視覺的多源備援', en: 'Multi-Sensor Balance Redundancy' },
     sci: 'Vestibular · Visual · Lateral line',
     field: { zh: '感官備援', en: 'Sensor Fusion' },
     tag: 'resilience',
@@ -13206,7 +13206,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-root-cap-sacrifice-lubricant',
-    title: { zh: '植物根尖戴著「拋棄式安全帽」邊磨損邊分泌潤滑黏液鑽硬土', en: 'Root Cap Sacrificial Shield' },
+    title: { zh: '植物根冠拋棄式安全帽鑽硬土', en: 'Root Cap Sacrificial Shield' },
     sci: 'Border cells · Mucilage sheath',
     field: { zh: '犧牲護頭', en: 'Sacrificial Nosecone' },
     tag: 'resilience',
@@ -13222,7 +13222,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ant-mycelium-backup-colony-sat',
-    title: { zh: '許多蟻種採用「多巢穴衛星分部」防單一場址遭暴雨或天敵端掉', en: 'Polydomous Multi-Nest Hedging' },
+    title: { zh: '蟻群多巢衛星分部的風險分散', en: 'Polydomous Multi-Nest Hedging' },
     sci: 'Polydomy · Risk dispersion',
     field: { zh: '異地備援', en: 'Geo-Redundancy' },
     tag: 'resilience',
@@ -13238,7 +13238,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'dormant-viral-prophage-alliance',
-    title: { zh: '部分休眠噬菌體竟轉而替細菌宿主提供抗他毒與毒素武器庫', en: 'Lysogenic Phage Backup Arms' },
+    title: { zh: '休眠噬菌體反成宿主武器備庫', en: 'Lysogenic Phage Backup Arms' },
     sci: 'Prophage · Moron genes',
     field: { zh: '敵轉盟友', en: 'Integrated Threat' },
     tag: 'resilience',
@@ -13254,7 +13254,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'lichen-cryo-space-survival',
-    title: { zh: '地衣外皮防禦網讓牠裸露太空中十八個月仍存活復甦', en: 'Lichen Open-Space Survival' },
+    title: { zh: '地衣外皮防禦網的太空存活術', en: 'Lichen Open-Space Survival' },
     sci: 'Rhizocarpon geographicum · UV/Vacuum',
     field: { zh: '極端護殼', en: 'Multi-Stress Shield' },
     tag: 'resilience',
@@ -13270,7 +13270,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'camel-thick-eyelash-nostril-valve',
-    title: { zh: '沙暴來襲時駱駝直接鎖緊雙排睫毛、瞬膜與鼻孔肌肉擋砂', en: 'Camel Mechanical Sand Airlocks' },
+    title: { zh: '駱駝睫毛鼻孔的機械防砂閘', en: 'Camel Mechanical Sand Airlocks' },
     sci: 'Triple mechanical sealing',
     field: { zh: '多道閘門', en: 'Layered Seals' },
     tag: 'resilience',
@@ -13286,7 +13286,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-placental-immune-shield',
-    title: { zh: '妊娠母體刻意調降局部排斥反應免得自家免疫誤殺半外來胎兒', en: 'Pregnancy Localized Immune Truce' },
+    title: { zh: '妊娠母體的局部免疫停戰區', en: 'Pregnancy Localized Immune Truce' },
     sci: 'HLA-G · Localized tolerance',
     field: { zh: '例外白名單', en: 'Scoped Whitelist' },
     tag: 'resilience',
@@ -13302,7 +13302,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'snake-shed-parasite-reset',
-    title: { zh: '蛇與甲殼類定期整套脫換外殼，順便一次清掉磨損刮痕與體表寄生蟲', en: 'Periodic Molting Full Reset' },
+    title: { zh: '蛇與甲殼類定期脫殼的整套清', en: 'Periodic Molting Full Reset' },
     sci: 'Ecdysis · Clean slate',
     field: { zh: '整包換新', en: 'Full Skin Swap' },
     tag: 'resilience',
@@ -13318,7 +13318,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bee-brood-hygienic-uncap',
-    title: { zh: '健康蜂群嗅出微弱死蛹臭味立刻掀蓋清出阻斷傳染病', en: 'Hygienic Bees Early Fault Removal' },
+    title: { zh: '健康蜂群秒清病蛹的早篩機制', en: 'Hygienic Bees Early Fault Removal' },
     sci: 'Uncapping infected brood',
     field: { zh: '早期剔除', en: 'Fast Quarantine' },
     tag: 'resilience',
@@ -13334,7 +13334,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'elephant-molar-conveyor-finite',
-    title: { zh: '大象六次換牙用完即面臨自然壽命終點，展示有限耗材的節律天花板', en: 'Elephant Six-Set Tooth Horizon' },
+    title: { zh: '大象六副換牙的有限耗材鐘', en: 'Elephant Six-Set Tooth Horizon' },
     sci: 'Horizontal molar progression',
     field: { zh: '耗材定壽', en: 'Wear Horizon' },
     tag: 'resilience',
@@ -13350,7 +13350,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'seed-hard-coat-physical-dormancy',
-    title: { zh: '部分灌木種皮完全不透水，非靠洪水砂石撞裂或高溫烘乾不准開工', en: 'Hard-Coat Abrasion Unlock' },
+    title: { zh: '硬種皮靠洪水磨裂的防誤開鎖', en: 'Hard-Coat Abrasion Unlock' },
     sci: 'Physical seed dormancy',
     field: { zh: '真實信號', en: 'Abrasion Gate' },
     tag: 'resilience',
@@ -13366,7 +13366,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'dna-error-proofread-three-tier',
-    title: { zh: 'DNA 複製靠「校對＋錯配修補＋事後修復」把錯誤壓到十億分之一', en: 'Three-Layer DNA Proofreading' },
+    title: { zh: 'DNA 複製三層校對的十億精準', en: 'Three-Layer DNA Proofreading' },
     sci: '10⁻⁵ → 10⁻⁷ → 10⁻⁹ error rate',
     field: { zh: '層層壓錯', en: 'Cascaded Accuracy' },
     tag: 'resilience',
@@ -13382,7 +13382,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-hibernation-telomere-pause',
-    title: { zh: '冬眠或低溫低代謝動物常同步減緩端粒磨損與細胞衰老鐘', en: 'Dormancy Slows Aging Clocks' },
+    title: { zh: '低代謝冬眠同步減緩老化鐘', en: 'Dormancy Slows Aging Clocks' },
     sci: 'Metabolic pause · Telomere care',
     field: { zh: '凍結損耗', en: 'Wear-Rate Pause' },
     tag: 'resilience',
@@ -13398,7 +13398,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'beaver-dam-patch-sound-cue',
-    title: { zh: '河狸一聽見漏水潺潺聲就本能衝過去拿泥巴堵住缺口', en: 'Beaver Leak-Sound Repair Reflex' },
+    title: { zh: '河狸聞漏水聲即修的本能反射', en: 'Beaver Leak-Sound Repair Reflex' },
     sci: 'Castor · Acoustic patching',
     field: { zh: '聲控補漏', en: 'Threshold Reflex' },
     tag: 'resilience',
@@ -13414,7 +13414,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-fever-mitochondria-stress',
-    title: { zh: '微弱壓力預處理讓細胞提前造滿防護盾迎接真正大衝擊（毒物興奮效應）', en: 'Hormesis: Mild Stress Builds Shield' },
+    title: { zh: '毒物興奮效應的微壓預護盾', en: 'Hormesis: Mild Stress Builds Shield' },
     sci: 'Hormesis · Nrf2 pathway',
     field: { zh: '抗壓鍛鍊', en: 'Hormetic Priming' },
     tag: 'resilience',
@@ -13430,7 +13430,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-mucus-heat-hardening',
-    title: { zh: '部分礁岩硬珊瑚擁有高密度熱休克蛋白預先緩衝短期潮池高溫', en: 'Tide-Pool Coral Heat Hardening' },
+    title: { zh: '潮池珊瑚的熱休克蛋白緩衝', en: 'Tide-Pool Coral Heat Hardening' },
     sci: 'Acropora hyacinthus · Front-loading',
     field: { zh: '預載緩衝', en: 'Pre-Loaded Buffers' },
     tag: 'resilience',
@@ -13446,7 +13446,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-wilting-reversible-turgor',
-    title: { zh: '葉片午間微垂其實是聰明的「暫時斷電求援」而非真的壞死', en: 'Midday Wilt Reversible Signal' },
+    title: { zh: '葉片午間微垂的暫時斷電訊', en: 'Midday Wilt Reversible Signal' },
     sci: 'Turgor loss point (TLP)',
     field: { zh: '早期限流', en: 'Soft Load-Shed' },
     tag: 'resilience',
@@ -13462,7 +13462,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-muscle-satellite-repair',
-    title: { zh: '骨骼肌把專用維修幹細胞貼在肌纖維外膜待機，隨撕裂即時喚醒', en: 'Dormant Muscle Satellite Reserves' },
+    title: { zh: '骨骼肌外膜待機的衛星幹細胞', en: 'Dormant Muscle Satellite Reserves' },
     sci: 'PAX7+ satellite cells',
     field: { zh: '就地待命', en: 'Local Standby Crew' },
     tag: 'resilience',
@@ -13478,7 +13478,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bird-feather-molt-staggered',
-    title: { zh: '雀鳥換羽左右對稱一根根慢慢換，確保換新裝備時仍能天天正常飛', en: 'Staggered Symmetrical Bird Molt' },
+    title: { zh: '雀鳥左右對稱漸換羽的續航術', en: 'Staggered Symmetrical Bird Molt' },
     sci: 'No-downtime flight upgrade',
     field: { zh: '滾動升級', en: 'Rolling Upgrade' },
     tag: 'resilience',
@@ -13494,7 +13494,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bamboo-synchronous-mast-gamble',
-    title: { zh: '整片竹林隔數十年集體開花死亡，是一場極端跨代重啟賭注', en: 'Bamboo Century Flowering Reset' },
+    title: { zh: '竹林百年集體開花死亡重啟', en: 'Bamboo Century Flowering Reset' },
     sci: 'Gregarious semelparity · 60–120 yr',
     field: { zh: '高險重置', en: 'Synchronized Reset' },
     tag: 'resilience',
@@ -13510,7 +13510,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'gecko-foot-self-clean-shed',
-    title: { zh: '壁虎腳掌不需肥皂洗腳，只要多走幾步路灰塵就會自動抖落', en: 'Gecko Self-Cleaning Dry Steps' },
+    title: { zh: '壁虎乾步自潔的微結構抖塵', en: 'Gecko Self-Cleaning Dry Steps' },
     sci: 'Contact self-cleaning · Uneven pull',
     field: { zh: '走動自潔', en: 'Dynamic Self-Clean' },
     tag: 'resilience',
@@ -13526,7 +13526,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-sleep-glymphatic-wash',
-    title: { zh: '深層睡眠時腦細胞悄悄縮小讓腦脊髓液沖洗白天累積的蛋白垃圾', en: 'Sleep Glymphatic Waste Wash' },
+    title: { zh: '深睡膠淋巴沖洗的腦垃圾清理', en: 'Sleep Glymphatic Waste Wash' },
     sci: 'Nedergaard · Interstitial expansion',
     field: { zh: '夜間清洗', en: 'Nightly Flush Cycle' },
     tag: 'resilience',
@@ -13542,7 +13542,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'lobster-molt-endless-growth-risk',
-    title: { zh: '龍蝦沒有明確「老死時鐘」，卻最終敗在越長越大後的換殼耗竭', en: 'Lobster Growth–Molt Scaling Trap' },
+    title: { zh: '龍蝦無老死卻敗於換殼尺度', en: 'Lobster Growth–Molt Scaling Trap' },
     sci: 'Negligible senescence limits',
     field: { zh: '規模瓶頸', en: 'Scaling Exhaustion' },
     tag: 'resilience',
@@ -13558,7 +13558,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'octopus-arm-independent-reflex',
-    title: { zh: '就算腦部失去聯絡，切下來的章魚觸手依然能自動抓取食物塞向口方向', en: 'Autonomous Arm Reflex Safety' },
+    title: { zh: '章魚斷腕自主抓食的邊緣安全', en: 'Autonomous Arm Reflex Safety' },
     sci: 'Sub-brained peripheral wiring',
     field: { zh: '斷線自治', en: 'Offline Autonomy' },
     tag: 'resilience',
@@ -13574,7 +13574,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mangrove-propagule-float-month',
-    title: { zh: '紅樹林胎生苗還沒脫離母樹就長成耐鹽魚雷，掉進海能漂一年才著陸', en: 'Mangrove Torpedo Seedling Survival' },
+    title: { zh: '紅樹林胎生魚雷苗的長漂著陸', en: 'Mangrove Torpedo Seedling Survival' },
     sci: 'Vivipary · Floating propagule',
     field: { zh: '長航耐受', en: 'Extended Transit' },
     tag: 'resilience',
@@ -13590,7 +13590,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-soil-seed-viability-depth',
-    title: { zh: '越小的種子反而能越長久休眠於黑暗土庫靜待開墾', en: 'Small Seeds Last Longer in Soil' },
+    title: { zh: '小種子在黑暗土庫的超長休眠', en: 'Small Seeds Last Longer in Soil' },
     sci: 'Seed size vs persistence',
     field: { zh: '低調長存', en: 'Stealth Persistence' },
     tag: 'resilience',
@@ -13606,7 +13606,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'shark-liver-wound-healing-clean',
-    title: { zh: '鯊魚與海豚在充滿細菌海水中遭受巨口撕咬卻極少致命敗血', en: 'Marine Predator Fast Clean Healing' },
+    title: { zh: '鯊魚海豚在菌海中的快癒奇力', en: 'Marine Predator Fast Clean Healing' },
     sci: 'Cetacean deep-bite recovery',
     field: { zh: '污境癒合', en: 'Dirty-Zone Healing' },
     tag: 'resilience',
@@ -13622,7 +13622,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'penguin-fasting-lipid-protein-shift',
-    title: { zh: '帝王企鵝孵蛋禁食四個月嚴守「先燒肥油再動肌肉」防提早癱瘓', en: 'Fasting Fuel-Phase Protection' },
+    title: { zh: '企鵝禁食先燒脂保肌的分期律', en: 'Fasting Fuel-Phase Protection' },
     sci: 'Phase I/II/III starvation triage',
     field: { zh: '燃料排程', en: 'Fuel Triage' },
     tag: 'resilience',
@@ -13638,7 +13638,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'cactus-cam-water-loss-guard',
-    title: { zh: '沙漠多肉植物靠厚角質蠟膜把非氣孔蒸散壓近絕對零值', en: 'Zero-Leak Cuticle Sealing' },
+    title: { zh: '沙漠多肉厚蠟膜的零滲漏封口', en: 'Zero-Leak Cuticle Sealing' },
     sci: 'Suberin & cuticular wax',
     field: { zh: '封漏優先', en: 'Plug Passive Leaks' },
     tag: 'resilience',
@@ -13654,7 +13654,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-spawn-cross-depth-hedge',
-    title: { zh: '深海暗礁成為淺礁遭受白化災難時的種源避風港（深礁避難假說）', en: 'Mesophotic Deep-Reef Refugia' },
+    title: { zh: '深海暗礁的淺礁白化避難假說', en: 'Mesophotic Deep-Reef Refugia' },
     sci: '30–100 m dimmer cooler belt',
     field: { zh: '深層備援', en: 'Vertical Refugia' },
     tag: 'resilience',
@@ -13670,7 +13670,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-fever-sick-behavior',
-    title: { zh: '生病時不想動、不想吃、躲起來並非懶惰而是精準的「資源重配」', en: 'Sickness Behavior Reallocation' },
+    title: { zh: '生病倦怠不動的精準資源重配', en: 'Sickness Behavior Reallocation' },
     sci: 'Hart (1988) · Cytokine shift',
     field: { zh: '停工止耗', en: 'Emergency Freeze' },
     tag: 'resilience',
@@ -13686,7 +13686,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'shark-cartilage-no-fracture',
-    title: { zh: '鯊魚以彈性軟骨取代硬脆骨骼，扭彎碰撞後不易脆斷難癒', en: 'Flexible Cartilage Over Brittle Bone' },
+    title: { zh: '鯊魚彈性軟骨勝過脆骨的韌性', en: 'Flexible Cartilage Over Brittle Bone' },
     sci: 'Chondrichthyes · Tessellated',
     field: { zh: '柔韌代剛', en: 'Flex Over Snap' },
     tag: 'resilience',
@@ -13702,7 +13702,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'seed-dispersal-heteromorphism',
-    title: { zh: '同一朵菊科花竟然長出「帶傘飛遠」與「無傘留原地」兩款截然不同種子', en: 'Dimorphic Seeds Hedge Distances' },
+    title: { zh: '菊科單花雙型種子的距離對沖', en: 'Dimorphic Seeds Hedge Distances' },
     sci: 'Asteraceae · Heterocarpy',
     field: { zh: '遠近雙押', en: 'Local & Far Split' },
     tag: 'resilience',
@@ -13718,7 +13718,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fungal-melanin-spore-longevity',
-    title: { zh: '真菌孢子厚壁耐極端乾旱凍結，一等就是數十年伺機萌發', en: 'Fungal Spore Endurance Vault' },
+    title: { zh: '真菌厚壁孢子的數十年耐候庫', en: 'Fungal Spore Endurance Vault' },
     sci: 'Chlamydospores · Thick wall',
     field: { zh: '極簡包裝', en: 'Hardened Packets' },
     tag: 'resilience',
@@ -13734,7 +13734,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-systemic-heat-memory',
-    title: { zh: '植物會留存短暫幾天的「高溫壓力記憶」讓第二波熱浪少受傷', en: 'Plant Short-Term Heat Memory' },
+    title: { zh: '植物留存數日的高溫壓力記憶', en: 'Plant Short-Term Heat Memory' },
     sci: 'HSFA2 · Chromatin priming',
     field: { zh: '短期快取', en: 'Short-Term Priming' },
     tag: 'resilience',
@@ -13750,7 +13750,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ecosystem-insurance-portfolio',
-    title: { zh: '「多樣性保險效應」：不同物種對壞天氣反應錯開讓總產量更穩', en: 'Biodiversity Portfolio Effect' },
+    title: { zh: '物種錯峰反應的多樣保險效應', en: 'Biodiversity Portfolio Effect' },
     sci: 'Tilman · Insurance hypothesis',
     field: { zh: '資產分散', en: 'Portfolio Smoothing' },
     tag: 'resilience',
@@ -13766,7 +13766,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'marine-coral-bleach-shade-clouds',
-    title: { zh: '自然海洋氣膠雲層遮蔭偶爾替過熱珊瑚爭取到關鍵救命兩度', en: 'Atmospheric Cooling Shields' },
+    title: { zh: '海洋氣膠雲層遮蔭的珊瑚救命', en: 'Atmospheric Cooling Shields' },
     sci: 'DMS cloud feedback',
     field: { zh: '微幅降溫', en: 'Ambient Buffering' },
     tag: 'resilience',
@@ -13782,7 +13782,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'tree-wind-thigmomorphogenesis',
-    title: { zh: '常受強風吹晃的樹苗會主動把樹幹加粗縮矮（觸碰形態發生）', en: 'Wind-Shaken Trees Build Thicker' },
+    title: { zh: '迎風搖晃樹苗的觸碰加粗反應', en: 'Wind-Shaken Trees Build Thicker' },
     sci: 'Thigmomorphogenesis · Biosphere 2',
     field: { zh: '抗風鍛鍊', en: 'Stress Calibration' },
     tag: 'resilience',
@@ -13798,7 +13798,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'immune-memory-tcell-fast-recall',
-    title: { zh: '經驗記憶 T 細胞駐守皮膚肺臟省去二戰時漫長總部動員等待', en: 'Resident Memory Tissue Guards' },
+    title: { zh: '駐守組織的記憶 T 細胞前哨站', en: 'Resident Memory Tissue Guards' },
     sci: 'T_RM cells · Local recall',
     field: { zh: '就地快反', en: 'Forward Staging' },
     tag: 'resilience',
@@ -13814,7 +13814,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-heart-ischemia-precond',
-    title: { zh: '極短暫無害缺血預演讓心臟耐受隨後來襲的嚴重阻塞', en: 'Ischemic Preconditioning Buffer' },
+    title: { zh: '短暫缺血預演的心臟抗阻緩衝', en: 'Ischemic Preconditioning Buffer' },
     sci: 'Murry et al. (1986) · Heart',
     field: { zh: '預演抗災', en: 'Chaos Rehearsal' },
     tag: 'resilience',
@@ -13830,7 +13830,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'whale-noise-resilience-plasticity',
-    title: { zh: '多條獨立遷徙族群混合的漁場比單一族群更扛得住氣候波動（組合效應）', en: 'Salmon Stock Portfolio Stability' },
+    title: { zh: '多族群混漁場的鮭魚組合穩定', en: 'Salmon Stock Portfolio Stability' },
     sci: 'Bristol Bay sockeye · Schindler 2010',
     field: { zh: '分散異質', en: 'Stock Diversification' },
     tag: 'resilience',
@@ -13846,7 +13846,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-root-aerenchyma-flood-pipe',
-    title: { zh: '水稻在淹水時主動讓部分根細胞「受控自殺」挖出空心通氣管', en: 'Rice Flood-Triggered Air Pipes' },
+    title: { zh: '水稻淹水自毀根胞的通氣管路', en: 'Rice Flood-Triggered Air Pipes' },
     sci: 'Lysigenous aerenchyma · PCD',
     field: { zh: '犧牲築路', en: 'Hollow-Out Salvage' },
     tag: 'resilience',
@@ -13862,7 +13862,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'lichen-respiration-dry-off',
-    title: { zh: '乾旱地區的捲尾蝸牛與蛙類懂得鑽進白蟻丘或地鼠廢棄洞借蔭過關', en: 'Commensal Shelter Borrowing' },
+    title: { zh: '乾旱物種借住廢洞的庇蔭搭便', en: 'Commensal Shelter Borrowing' },
     sci: 'Burrow microclimate refuge',
     field: { zh: '借殼避難', en: 'Borrowed Shelters' },
     tag: 'resilience',
@@ -13878,7 +13878,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ant-nest-sand-flood-drain',
-    title: { zh: '雨林行軍與樹棲物種遇暴雨自動把水導入疏水層而非硬堵', en: 'Hydrophobic Drainage Design' },
+    title: { zh: '雨林疏水層的暴雨導流設計', en: 'Hydrophobic Drainage Design' },
     sci: 'Porous water-shedding shells',
     field: { zh: '疏勝於堵', en: 'Drain Over Dam' },
     tag: 'resilience',
@@ -13894,7 +13894,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bat-white-nose-immune-wake',
-    title: { zh: '冬眠動物若在寒冬頻頻被驚醒，會因耗盡脂肪在開春前陣亡', en: 'Interrupted Recovery Kills Reserves' },
+    title: { zh: '冬眠頻遭驚醒的脂肪耗竭風險', en: 'Interrupted Recovery Kills Reserves' },
     sci: 'Pseudogymnoascus · Arousal drain',
     field: { zh: '保護休眠', en: 'Guard Downtime' },
     tag: 'resilience',
@@ -13910,7 +13910,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'octopus-camo-break-outline',
-    title: { zh: '章魚與蝶魚不追求完全隱身，而是用高對比色塊「打碎輪廓邊界」', en: 'Disruptive Outline Camouflage' },
+    title: { zh: '高對比色塊打碎輪廓的偽裝術', en: 'Disruptive Outline Camouflage' },
     sci: 'Cott (1940) · False edges',
     field: { zh: '破壞輪廓', en: 'Break Silhouettes' },
     tag: 'resilience',
@@ -13926,7 +13926,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'tree-compartmentalization-codit',
-    title: { zh: '大樹無法治癒腐爛，只能建起四道化學隔牆把病菌永遠鎖死在內圈', en: 'CODIT: Wall Off Unfixable Rot' },
+    title: { zh: '大樹四道化學隔牆的腐朽封鎖', en: 'CODIT: Wall Off Unfixable Rot' },
     sci: 'Shigo · Compartmentalization',
     field: { zh: '築牆封存', en: 'Wall-Off Strategy' },
     tag: 'resilience',
@@ -13942,7 +13942,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'tardigrade-dsup-dna-shield',
-    title: { zh: '水熊蟲專屬蛋白 Dsup 像透明護套般貼包染色體抵禦輻射裂解', en: 'Tardigrade Dsup DNA Coating' },
+    title: { zh: '水熊蟲 Dsup 的染色體護套', en: 'Tardigrade Dsup DNA Coating' },
     sci: 'Ramazzottius varieornatus',
     field: { zh: '緊身護套', en: 'Direct Shielding' },
     tag: 'resilience',
@@ -13958,7 +13958,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-bleach-deep-recovery-seed',
-    title: { zh: '森林野火後的灰燼雖黑卻恰好給新生幼苗滅盡病菌兼鋪好礦肥', en: 'Ash-Bed Sterilized Restart' },
+    title: { zh: '野火灰燼層的滅菌鋪肥重啟', en: 'Ash-Bed Sterilized Restart' },
     sci: 'Post-fire nutrient surge',
     field: { zh: '災後沃土', en: 'Restart Dividends' },
     tag: 'resilience',
@@ -13974,7 +13974,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'immune-innate-fast-adaptive-slow',
-    title: { zh: '雙速免疫系統：笨而快的先天部隊先頂三天，慢而準的特種部隊再收尾', en: 'Two-Speed Innate & Adaptive Defense' },
+    title: { zh: '先天快頂與後天精打的雙速軍', en: 'Two-Speed Innate & Adaptive Defense' },
     sci: 'Fast generalist + slow specialist',
     field: { zh: '雙速防線', en: 'Two-Speed Shield' },
     tag: 'resilience',
@@ -13990,7 +13990,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'whale-noise-mask-pause',
-    title: { zh: '遇見強噪音干擾時，動物會聰明拉長等待靜默期或改寫頻率保住完整訊息', en: 'Acoustic Burst-Wait Resilience' },
+    title: { zh: '噪音干擾下的靜默避讓與改頻', en: 'Acoustic Burst-Wait Resilience' },
     sci: 'Intermittent noise gaps',
     field: { zh: '隙縫重傳', en: 'Gap-Timed Retry' },
     tag: 'resilience',
@@ -14006,7 +14006,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'tardigrade-hydrostatic-tunnel-tun',
-    title: { zh: '水熊蟲進乾燥休眠時主動收縮成緊實圓桶形「tun 態」鎖住結構應變', en: 'Tardigrade Tun Compact Armor' },
+    title: { zh: '水熊蟲乾燥收縮的圓桶休眠態', en: 'Tardigrade Tun Compact Armor' },
     sci: 'Milnesium · Tun geometry',
     field: { zh: '幾何封存', en: 'Compact Lockdown' },
     tag: 'resilience',
@@ -14022,7 +14022,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'hydra-negligible-senescence-stem',
-    title: { zh: '淡水水螅幾乎不會老化，全靠三套持續更新的幹細胞線性流水線', en: 'Hydra Endless Stem-Cell Renewal' },
+    title: { zh: '水螅三套幹細胞的不老流水線', en: 'Hydra Endless Stem-Cell Renewal' },
     sci: 'Hydra vulgaris · FoxO factor',
     field: { zh: '永恆換新', en: 'Perpetual Refresh' },
     tag: 'resilience',
@@ -14038,7 +14038,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'gecko-tail-fracture-plane-pre',
-    title: { zh: '蜥蜴尾巴並非隨機扯斷，而是預先刻好「微栓塞＋平滑折痕線」防失血過多', en: 'Pre-Scored Tail-Drop Break Planes' },
+    title: { zh: '蜥蜴預刻斷尾線的微栓塞止血', en: 'Pre-Scored Tail-Drop Break Planes' },
     sci: 'Autotomy fracture planes',
     field: { zh: '預設熔斷', en: 'Pre-Scored Fuses' },
     tag: 'resilience',
@@ -14054,7 +14054,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-heat-shock-chaperone-refold',
-    title: { zh: '熱休克蛋白充當細胞「折疊救護員」，專門把被高溫烤歪的蛋白拉回正形', en: 'Chaperone Proteins Fix Misfolds' },
+    title: { zh: '熱休克伴侶蛋白的折疊救護員', en: 'Chaperone Proteins Fix Misfolds' },
     sci: 'Hsp70 / GroEL molecular cage',
     field: { zh: '就地修復', en: 'Refolding Rescue' },
     tag: 'resilience',
@@ -14070,7 +14070,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'immune-complement-cascade-check',
-    title: { zh: '先天補體系統用「常駐微滴漏監測」秒速鎖定異物，卻靠自身膜標記免遭誤傷', en: 'Complement Watchdog Self-Shield' },
+    title: { zh: '補體系統常駐微滴漏的自保鎖', en: 'Complement Watchdog Self-Shield' },
     sci: 'C3 tick-over · Factor H',
     field: { zh: '預設警巡', en: 'Tick-Over Patrol' },
     tag: 'resilience',
@@ -14086,7 +14086,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'octopus-ink-cloud-sensory-decoy',
-    title: { zh: '章魚與烏賊的墨汁不只是黑煙幕，還混合「假自己輪廓＋麻醉嗅覺分子」雙重脫身', en: 'Cephalopod Decoy Ink Pseudomorph' },
+    title: { zh: '章魚墨汁假影與麻嗅雙重脫身', en: 'Cephalopod Decoy Ink Pseudomorph' },
     sci: 'Melanin + Tyrosinase + Mucus',
     field: { zh: '誘餌掩護', en: 'Sensory Decoy' },
     tag: 'resilience',
@@ -14102,7 +14102,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-mollusk-pearl-encapsulation',
-    title: { zh: '珍珠其實是母貝遭遇「排不出來的異物」時改採層層包膜隔離的安全方案', en: 'Pearl Encapsulation Quarantine' },
+    title: { zh: '珍珠層層包膜隔離異物的封存', en: 'Pearl Encapsulation Quarantine' },
     sci: 'Nacreous foreign-body seal',
     field: { zh: '包覆隔離', en: 'Encapsulate Risk' },
     tag: 'resilience',
@@ -14118,7 +14118,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'seed-polyembryony-multiple-shots',
-    title: { zh: '柑橘與松樹偶爾在單一顆種子內塞進多顆胚胎，就算一顆受損仍有備胎萌發', en: 'Seed Polyembryony Spare Embryos' },
+    title: { zh: '單粒種子多胚胎的備胎保險', en: 'Seed Polyembryony Spare Embryos' },
     sci: 'Citrus · Multi-embryo hedge',
     field: { zh: '單殼多備', en: 'Multi-Seed Hedge' },
     tag: 'resilience',
@@ -14134,7 +14134,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-vascular-vasodilation-shunt',
-    title: { zh: '失血休克時身體主動「切斷四肢與腸道血流」把僅剩血壓全鎖給心腦保命', en: 'Shock Triage Blood Shunting' },
+    title: { zh: '休克切斷末梢血流的保心腦法', en: 'Shock Triage Blood Shunting' },
     sci: 'Centralization · Sympathetic clamp',
     field: { zh: '優先限電', en: 'Load Shedding' },
     tag: 'resilience',
@@ -14150,7 +14150,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'arctic-moss-rejuvenation-400yr',
-    title: { zh: '冰川退縮暴露出冰封四百年的古老苔蘚竟重新抽綠，證明「低溫暫存」奇效', en: '400-Year Frozen Moss Revival' },
+    title: { zh: '冰封四百年古苔蘚的低溫復甦', en: '400-Year Frozen Moss Revival' },
     sci: 'La Farge et al., PNAS (2013)',
     field: { zh: '極凍復甦', en: 'Deep Cold Archive' },
     tag: 'resilience',
@@ -14166,7 +14166,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'pine-bark-self-prune-lower',
-    title: { zh: '老齡大樹自動讓曬不到陽光的低處枯枝乾死斷落，減少風阻與火梯風險', en: 'Tree Self-Pruning Deadwood Ladder' },
+    title: { zh: '老樹自動斷落低枯枝的防火梯', en: 'Tree Self-Pruning Deadwood Ladder' },
     sci: 'Cladoptosis · Crown lift',
     field: { zh: '自動剪枝', en: 'Self-Pruning' },
     tag: 'resilience',
@@ -14182,7 +14182,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-redundant-kidney-lung-pair',
-    title: { zh: '雙腎、雙肺與雙側腦半球內建近對稱備援，單側報銷也能維持日常生存', en: 'Bilateral Paired Organ Redundancy' },
+    title: { zh: '雙腎雙肺近對稱的器官冗餘備', en: 'Bilateral Paired Organ Redundancy' },
     sci: 'Functional reserve margin',
     field: { zh: '雙機備援', en: 'Dual-Node Reserve' },
     tag: 'resilience',
@@ -14198,7 +14198,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-bleach-heterotrophic-backup',
-    title: { zh: '平時靠藻類供糖的珊瑚一旦遇見高溫白化，立刻轉靠觸手吃浮游肉類度過危機', en: 'Coral Heterotrophic Switch Backup' },
+    title: { zh: '珊瑚白化改捕浮游的異營備案', en: 'Coral Heterotrophic Switch Backup' },
     sci: 'Mixotrophy · Dual-mode fuel',
     field: { zh: '雙模供能', en: 'Dual-Fuel Switch' },
     tag: 'resilience',
@@ -14214,7 +14214,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-fever-cell-apoptosis-clean',
-    title: { zh: '細胞發現壞掉無法修復時主動啟動整齊「凋亡打包」（Apoptosis），免炸裂傷及鄰居', en: 'Tidy Apoptosis vs Messy Necrosis' },
+    title: { zh: '細胞整齊凋亡打包的防炸鄰居', en: 'Tidy Apoptosis vs Messy Necrosis' },
     sci: 'Programmed cell death · Blebbing',
     field: { zh: '優雅退場', en: 'Graceful Teardown' },
     tag: 'resilience',
@@ -14230,7 +14230,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bird-feather-wax-oil-barrier',
-    title: { zh: '水鳥定期分泌尾脂腺蠟油塗遍全身羽縫，兼做防水、抑菌與軟化抗脆', en: 'Preen Oil Multi-Barrier Coating' },
+    title: { zh: '水鳥尾脂蠟油的防水抑菌護層', en: 'Preen Oil Multi-Barrier Coating' },
     sci: 'Uropygial gland · Hydrophobic coat',
     field: { zh: '日常保養', en: 'Routine Coating' },
     tag: 'resilience',
@@ -14246,7 +14246,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-root-mycorrhizal-heavy-metal',
-    title: { zh: '部分耐重金屬真菌靠細胞壁螯合鎖住銅鎘鉛，替荒廢礦場上的植物築防毒濾芯', en: 'Mycorrhizal Heavy-Metal Filtering' },
+    title: { zh: '耐重金屬真菌的根際防毒濾芯', en: 'Mycorrhizal Heavy-Metal Filtering' },
     sci: 'Metal sequestration · Remediation',
     field: { zh: '入口攔毒', en: 'Entry Filtration' },
     tag: 'resilience',
@@ -14262,7 +14262,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bivalve-shell-repair-patch',
-    title: { zh: '貝殼意外被螃蟹夾裂或岩石刮破時，外套膜會從內部直接「打補丁」封死破口', en: 'Mollusk Internal Shell Patching' },
+    title: { zh: '貝類外套膜內側打補丁修裂殼', en: 'Mollusk Internal Shell Patching' },
     sci: 'Nacreous inner repair layer',
     field: { zh: '內部貼補', en: 'Internal Patching' },
     tag: 'resilience',
@@ -14280,7 +14280,7 @@ const NATURE_HEURISTICS = [
   // === Physics, Sensing & Self-Organization (expanded) (+110) ===
   {
     id: 'belousov-zhabotinsky-chem-waves',
-    title: { zh: '無生命的化學燒杯也能自發跳動出螺旋波振盪時鐘', en: 'BZ Self-Sustaining Chemical Waves' },
+    title: { zh: 'BZ 反應自發跳動的化學螺旋波', en: 'BZ Self-Sustaining Chemical Waves' },
     sci: 'Belousov–Zhabotinsky reaction',
     field: { zh: '化學自組', en: 'Chemical Waves' },
     tag: 'physics',
@@ -14296,7 +14296,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'rayleigh-benard-convection-cells',
-    title: { zh: '底部微加熱就能讓均勻液層自發排出整齊六角對流蜂巢', en: 'Rayleigh–Bénard Convection Cells' },
+    title: { zh: '雷利—貝納爾對流的六角蜂巢', en: 'Rayleigh–Bénard Convection Cells' },
     sci: 'Thermal buoyancy symmetry break',
     field: { zh: '熱對流秩序', en: 'Convection Order' },
     tag: 'physics',
@@ -14312,7 +14312,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sand-dune-barchan-self-org',
-    title: { zh: '單向穩定風勢把茫茫散沙自己雕塑成等速前進的新月沙丘', en: 'Barchan Dunes Self-Organization' },
+    title: { zh: '單向風雕塑的新月沙丘自組織', en: 'Barchan Dunes Self-Organization' },
     sci: 'Saltation · Wind ripple scale',
     field: { zh: '地貌物理', en: 'Granular Self-Org' },
     tag: 'physics',
@@ -14328,7 +14328,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'rivers-meander-sinuosity-law',
-    title: { zh: '寬平流域的河流為何總愛畫出 S 形曲流而非衝直？', en: 'River Meander Wavelength Law' },
+    title: { zh: '河流曲流波長的自然正弦律', en: 'River Meander Wavelength Law' },
     sci: 'Helicoidal secondary flow',
     field: { zh: '流體自組', en: 'Fluvial Physics' },
     tag: 'physics',
@@ -14344,7 +14344,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'karman-vortex-street-clouds',
-    title: { zh: '小島背後整排交替打轉的「卡門渦街」竟然橫跨數百公里天空', en: 'Island-Wake Cloud Vortex Streets' },
+    title: { zh: '孤島背風雲層的百里卡門渦街', en: 'Island-Wake Cloud Vortex Streets' },
     sci: 'Strouhal number St ≈ 0.2',
     field: { zh: '渦街通用', en: 'Universal Wakes' },
     tag: 'physics',
@@ -14360,7 +14360,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sync-metronome-coupled-pendulum',
-    title: { zh: '連毫無神經的三十台木座節拍器只要共用一塊搖晃木板就會齊步同拍', en: 'Coupled Metronomes Self-Sync' },
+    title: { zh: '共板節拍器的無神經自發同步', en: 'Coupled Metronomes Self-Sync' },
     sci: 'Huygens (1665) · Weak coupling',
     field: { zh: '耦合同步', en: 'Passive Sync' },
     tag: 'physics',
@@ -14376,7 +14376,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'firefly-vs-kuramoto-phase-crit',
-    title: { zh: '倉本模型揭露：群體「突然齊心同步」並非漸進，而像結冰一樣陡峭相變', en: 'Kuramoto Synchronization Threshold' },
+    title: { zh: '倉本模型的群體同步陡峭相變', en: 'Kuramoto Synchronization Threshold' },
     sci: 'Kuramoto (1975) · Critical K_c',
     field: { zh: '相變臨界', en: 'Phase Transitions' },
     tag: 'physics',
@@ -14392,7 +14392,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'barnacle-goose-resonance-heart',
-    title: { zh: '呼吸與心跳頻率的微小諧振耦合（RSA）幫肺部省下無謂泵血浪費', en: 'Respiratory Sinus Arrhythmia' },
+    title: { zh: '呼吸與心跳耦合的省力諧振', en: 'Respiratory Sinus Arrhythmia' },
     sci: 'RSA · Heart-lung coupling',
     field: { zh: '相位省功', en: 'Coupled Efficiency' },
     tag: 'physics',
@@ -14408,7 +14408,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-wilson-chladni-standing-wave',
-    title: { zh: '蜘蛛與袋鼠靠肌腱共振頻率踩點跳躍大幅放大步幅能效', en: 'Resonance-Tuned Elastic Gaits' },
+    title: { zh: '肌腱共振頻率放大的彈跳步幅', en: 'Resonance-Tuned Elastic Gaits' },
     sci: 'Natural frequency matching',
     field: { zh: '共振省能', en: 'Tuned Resonance' },
     tag: 'physics',
@@ -14424,7 +14424,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bates-brownian-ratchet-myosin',
-    title: { zh: '細胞分子馬達利用隨機熱噪音加上單向棘輪不消耗巨力也能穩定搬貨', en: 'Brownian Ratchet Molecular Motors' },
+    title: { zh: '分子馬達借熱噪音的布朗棘輪', en: 'Brownian Ratchet Molecular Motors' },
     sci: 'Feynman ratchet · ATP bias',
     field: { zh: '噪音整流', en: 'Rectified Noise' },
     tag: 'physics',
@@ -14440,7 +14440,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coffee-ring-capillary-edge',
-    title: { zh: '咖啡漬乾後色環全堆在邊緣，展示不均勻蒸發如何自發濃縮微粒', en: 'Coffee-Ring Capillary Sorting' },
+    title: { zh: '咖啡環蒸發效應的微粒自濃縮', en: 'Coffee-Ring Capillary Sorting' },
     sci: 'Deegan et al. (1997) · Pinning',
     field: { zh: '邊界濃縮', en: 'Passive Edge Drag' },
     tag: 'physics',
@@ -14456,7 +14456,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'marangoni-tear-wine-flow',
-    title: { zh: '液體表面張力微小差異驅動「馬蘭戈尼流」自行搬運塗膜與水黽急逃', en: 'Marangoni Surface Propulsion' },
+    title: { zh: '表面張力差驅動的馬蘭戈尼流', en: 'Marangoni Surface Propulsion' },
     sci: 'Surface-tension gradient',
     field: { zh: '界面驅動', en: 'Tension Drive' },
     tag: 'physics',
@@ -14472,7 +14472,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'snapping-shrimp-cavitation-bubble',
-    title: { zh: '槍蝦單憑氣泡崩塌瞬間產生的等離子閃光與聲震擊暈獵物', en: 'Snapping Shrimp Cavitation Gun' },
+    title: { zh: '槍蝦空化氣泡崩塌的聲光重砲', en: 'Snapping Shrimp Cavitation Gun' },
     sci: 'Alpheus · Bubble collapse shock',
     field: { zh: '相變爆破', en: 'Cavitation Leverage' },
     tag: 'physics',
@@ -14488,7 +14488,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sonar-whale-click-multipath',
-    title: { zh: '蝙蝠與海豚利用寬頻掃頻（FM）壓縮脈衝同時兼顧遠距與毫米解析度', en: 'Chirp Pulse Compression Sonar' },
+    title: { zh: '掃頻壓縮脈衝的蝙蝠高解聲納', en: 'Chirp Pulse Compression Sonar' },
     sci: 'Matched-filter echolocation',
     field: { zh: '訊號壓縮', en: 'Chirp Compression' },
     tag: 'physics',
@@ -14504,7 +14504,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'owl-ear-asymmetry-3d-localize',
-    title: { zh: '貓頭鷹左右耳一高一低不對稱排位，一耳鎖左右一耳鎖上下秒出 3D 座標', en: 'Asymmetric Owl Ears 3D Lock' },
+    title: { zh: '貓頭鷹高低耳的瞬間立體定位', en: 'Asymmetric Owl Ears 3D Lock' },
     sci: 'Tyto alba · ITD + ILD',
     field: { zh: '不對稱優勢', en: 'Asymmetric Sensing' },
     tag: 'physics',
@@ -14520,7 +14520,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mantis-shrimp-16-receptor-myth',
-    title: { zh: '螳螂蝦有十六種感光細胞不是為了看更鮮豔色彩而是「免大腦硬查表省延遲」', en: 'Mantis Shrimp Fast Lookup Eyes' },
+    title: { zh: '螳螂蝦十六感色的硬體快查表', en: 'Mantis Shrimp Fast Lookup Eyes' },
     sci: 'Stomatopoda · 12-channel scan',
     field: { zh: '硬體查表', en: 'Lookup Over Compute' },
     tag: 'physics',
@@ -14536,7 +14536,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'polar-sky-polarized-compass',
-    title: { zh: '許多昆蟲即使烏雲蔽日仍能讀取天空瑞利散射偏振光精準定出北向', en: 'Polarized Skylight Navigation' },
+    title: { zh: '陰天讀取天空偏振光的昆蟲羅盤', en: 'Polarized Skylight Navigation' },
     sci: 'Rayleigh sky polarization band',
     field: { zh: '隱藏維度', en: 'Hidden Channels' },
     tag: 'physics',
@@ -14552,7 +14552,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'pigeon-visual-motion-stabilize',
-    title: { zh: '鴿子走路「一頓一頓」點頭不是滑稽而是幫視覺系統定格消除運動模糊', en: 'Pigeon Head-Bob Stabilization' },
+    title: { zh: '鴿子點頭定格的視覺防手震', en: 'Pigeon Head-Bob Stabilization' },
     sci: 'Hold-and-thrust optokinetic',
     field: { zh: '定格去模糊', en: 'Hold-Then-Snap' },
     tag: 'physics',
@@ -14568,7 +14568,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'electric-eel-doublet-probe',
-    title: { zh: '電鰻放完高壓暈魚前先吐兩道弱電脈衝把躲起來的獵物「嚇抽筋暴露位置」', en: 'Electric Eel Remote Muscle Ping' },
+    title: { zh: '電鰻弱電預掃逼出藏身獵物', en: 'Electric Eel Remote Muscle Ping' },
     sci: 'Electrophorus · Doublet pulses',
     field: { zh: '主動探測', en: 'Active Ping Reveal' },
     tag: 'physics',
@@ -14584,7 +14584,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bat-cilia-flow-speedometer',
-    title: { zh: '蝙蝠翼膜上長著比髮絲還細的微感毛，即時測量氣流剝離防止失速', en: 'Bat Wing-Hair Stall Sensors' },
+    title: { zh: '蝙蝠翼膜微毛的氣流防失速計', en: 'Bat Wing-Hair Stall Sensors' },
     sci: 'Merkel-linked microhairs',
     field: { zh: '邊界感測', en: 'Edge Telemetry' },
     tag: 'physics',
@@ -14600,7 +14600,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'pid-chemotaxis-saccade-fly',
-    title: { zh: '果蠅靠「氣味濃度變化＋側風方向」瞬間折線搶攻果香源頭', en: 'Fly Cast-and-Surge Plume Tracking' },
+    title: { zh: '果蠅逆風折線鎖定氣味源頭', en: 'Fly Cast-and-Surge Plume Tracking' },
     sci: 'Drosophila · Anemotaxis',
     field: { zh: '雙線尋源', en: 'Cast-and-Surge' },
     tag: 'physics',
@@ -14616,7 +14616,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sandpile-avalanche-powerlaw',
-    title: { zh: '持續緩慢加沙終究讓沙堆逼近「臨界坡度」，下一粒微沙即可引發大小不一雪崩', en: 'Bak–Tang–Wiesenfeld Sandpile' },
+    title: { zh: '沙堆臨界坡度的大小雪崩自組織', en: 'Bak–Tang–Wiesenfeld Sandpile' },
     sci: 'Self-organized criticality (SOC)',
     field: { zh: '臨界雪崩', en: 'Critical Cascades' },
     tag: 'physics',
@@ -14632,7 +14632,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'heart-pacemaker-coupled-chaos',
-    title: { zh: '健康心跳間距其實略帶複雜微幅起伏，過度死板節拍反是心臟衰竭前兆', en: 'Healthy Heart Fractal Variability' },
+    title: { zh: '健康心跳間距的分形微幅起伏', en: 'Healthy Heart Fractal Variability' },
     sci: '1/f fractal variability',
     field: { zh: '健康雜訊', en: 'Healthy Fluctuation' },
     tag: 'physics',
@@ -14648,7 +14648,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'slime-mold-chemical-repulsion-maze',
-    title: { zh: '自然界幾乎所有斑馬條紋與豹紋都來自「局部活化＋遠距抑制」同一組方程', en: 'Short-Range Activation, Long Inhibition' },
+    title: { zh: '局部活化與遠距抑制的圖靈紋', en: 'Short-Range Activation, Long Inhibition' },
     sci: 'Alan Turing (1952) · Gierer–Meinhardt',
     field: { zh: '圖案湧現', en: 'Pattern Emergence' },
     tag: 'physics',
@@ -14664,7 +14664,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'desert-tiger-bush-vegetation',
-    title: { zh: '乾燥坡地植物沒種樹人規劃卻自動排成一排排等距弧帶「虎斑林」截留雨水', en: 'Tiger-Bush Vegetation Bands' },
+    title: { zh: '乾燥坡地截雨自排的虎斑林帶', en: 'Tiger-Bush Vegetation Bands' },
     sci: 'Dryland Turing self-org',
     field: { zh: '荒漠斑紋', en: 'Dryland Patterns' },
     tag: 'physics',
@@ -14680,7 +14680,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mussel-bed-self-organized-stripes',
-    title: { zh: '荷蘭泥灘淡菜群自發結成整齊條紋，用犧牲幾米寬度擋住浪蝕提高總存活', en: 'Mussel Bed Wave-Pattern Boost' },
+    title: { zh: '淡菜泥灘自結波紋的擋浪增活', en: 'Mussel Bed Wave-Pattern Boost' },
     sci: 'Mytilus edulis · Self-org bands',
     field: { zh: '聚散平衡', en: 'Structured Density' },
     tag: 'physics',
@@ -14696,7 +14696,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'shark-lateral-ampullae-earth-mag',
-    title: { zh: '鯊魚除了偵測心跳微電場還能靠游過地球磁場產生的「感應微電壓」導航', en: 'Shark Electromagnetic Compass' },
+    title: { zh: '鯊魚感應地磁微電壓的海洋羅盤', en: 'Shark Electromagnetic Compass' },
     sci: 'Faraday induction · Ampullae',
     field: { zh: '跨場導航', en: 'Field Induction' },
     tag: 'physics',
@@ -14712,7 +14712,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bird-magneto-radical-pair-eye',
-    title: { zh: '部分候鳥不只感應地磁強弱，還是靠「傾角」判斷往赤道還是往極區飛', en: 'Inclination Compass Physics' },
+    title: { zh: '候鳥判讀地磁傾角的極赤導航', en: 'Inclination Compass Physics' },
     sci: 'Inclination vs polarity compass',
     field: { zh: '幾何羅盤', en: 'Inclination Lock' },
     tag: 'physics',
@@ -14728,7 +14728,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sea-turtle-geomagnetic-imprint',
-    title: { zh: '海龜出生刻錄下家鄉磁場座標指紋，二十年後跨半個地球精準返灘產卵', en: 'Sea Turtle Magnetic Map Imprint' },
+    title: { zh: '海龜刻錄家鄉磁紋的跨洋返灘', en: 'Sea Turtle Magnetic Map Imprint' },
     sci: 'Natal magnetic imprinting',
     field: { zh: '座標指紋', en: 'Imprinted Maps' },
     tag: 'physics',
@@ -14744,7 +14744,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'spider-ear-acoustic-silk-detect',
-    title: { zh: '跳蛛沒有耳朵卻靠腿毛感測空氣粒子速度，意外能聽見數公尺外的人聲', en: 'Jumping Spider Distant Air Hearing' },
+    title: { zh: '跳蛛腿毛感測氣流的遠距聽覺', en: 'Jumping Spider Distant Air Hearing' },
     sci: 'Phidippus audax · Trichobothria',
     field: { zh: '微粒感測', en: 'Velocity Sensing' },
     tag: 'physics',
@@ -14760,7 +14760,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'insect-campaniform-strain-gauge',
-    title: { zh: '蒼蠅翅膀根部埋著數十顆天然應變規，微秒級感測陣風與體角變化', en: 'Fly Wing-Base Strain Gauges' },
+    title: { zh: '蒼蠅翅根應變規的微秒陣風感', en: 'Fly Wing-Base Strain Gauges' },
     sci: 'Campaniform sensilla · Halteres',
     field: { zh: '體內陀螺', en: 'Onboard Gyroscope' },
     tag: 'physics',
@@ -14776,7 +14776,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'dolphin-biosonar-phase-blind-cancel',
-    title: { zh: '回聲定位動物會趁發聲瞬間自動「暫時關低耳朵敏感度」免被自己震聾', en: 'Echo-Gating Self-Deafening Reflex' },
+    title: { zh: '回聲定位發聲瞬間的自閉防聾', en: 'Echo-Gating Self-Deafening Reflex' },
     sci: 'Stapedius reflex · Bats & dolphins',
     field: { zh: '防回授遮蔽', en: 'Self-Echo Gating' },
     tag: 'physics',
@@ -14792,7 +14792,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'firefly-cold-light-luciferase-myth',
-    title: { zh: '螢火蟲發光常被吹捧成「幾乎百分之百效率」，實測精準數字約為四成一', en: 'Firefly Quantum Yield Reality Check' },
+    title: { zh: '螢火蟲發光量子產率的實測值', en: 'Firefly Quantum Yield Reality Check' },
     sci: 'Photinus · ~41% quantum yield',
     field: { zh: '數字考證', en: 'Efficiency Check' },
     tag: 'physics',
@@ -14808,7 +14808,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'gecko-water-drop-jump-selfclean',
-    title: { zh: '蟬翅與壁虎皮上奈米柱令相鄰兩顆微霧珠「融合彈跳」自己飛離表面', en: 'Coalescence-Induced Droplet Jump' },
+    title: { zh: '蟬翅奈米柱的微霧融合自彈跳', en: 'Coalescence-Induced Droplet Jump' },
     sci: 'Surface-to-kinetic energy snap',
     field: { zh: '界面彈射', en: 'Self-Propelled Drops' },
     tag: 'physics',
@@ -14824,7 +14824,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-turgor-water-hammer-snap',
-    title: { zh: '泥炭蘚爆破與鳳仙花彈果利用內部高壓流體打造毫秒無馬達彈藥', en: 'Hydrostatic Explosive Seed Cannons' },
+    title: { zh: '泥炭蘚與鳳仙花的高壓流體砲', en: 'Hydrostatic Explosive Seed Cannons' },
     sci: 'Sphagnum vortex-ring shot',
     field: { zh: '壓縮發射', en: 'Hydrostatic Launch' },
     tag: 'physics',
@@ -14840,7 +14840,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'wood-cell-non-newtonian-impact',
-    title: { zh: '動物關節滑液與大象足墊呈「非牛頓流體」特性，慢動柔滑快撞剛硬護衝擊', en: 'Non-Newtonian Joint Cushioning' },
+    title: { zh: '關節滑液的非牛頓遇撞變硬護', en: 'Non-Newtonian Joint Cushioning' },
     sci: 'Shear-thickening & thinning',
     field: { zh: '動態黏度', en: 'Adaptive Viscosity' },
     tag: 'physics',
@@ -14856,7 +14856,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fish-swim-snell-window-vision',
-    title: { zh: '水下魚類與海鳥須繞開「史乃爾窗」全反射鏡面才能看清跨界敵影', en: 'Snell’s Window Underwater Limit' },
+    title: { zh: '水下史乃爾窗的跨界全反射限', en: 'Snell’s Window Underwater Limit' },
     sci: '97.6° total internal reflection cone',
     field: { zh: '跨界視窗', en: 'Boundary Horizon' },
     tag: 'physics',
@@ -14872,7 +14872,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'archerfish-water-jet-gravity-focus',
-    title: { zh: '射水魚吐出水柱竟會在飛行途中「後端追上前端」壓縮成重拳砸落蟲子', en: 'Archerfish Ballistic Jet Bunching' },
+    title: { zh: '射水魚水柱聚束的空中重拳', en: 'Archerfish Ballistic Jet Bunching' },
     sci: 'Toxotes jaculatrix · Velocity ramp',
     field: { zh: '動態壓縮', en: 'Velocity Focusing' },
     tag: 'physics',
@@ -14888,7 +14888,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'cat-lapping-inertia-gravity-race',
-    title: { zh: '家貓喝水不靠舀水而靠舌尖輕點水皮拉出微水柱，搶在重力拉斷前咬住', en: 'Cat Lapping Inertia–Gravity Race' },
+    title: { zh: '家貓舌尖拉水柱的慣性重力賽', en: 'Cat Lapping Inertia–Gravity Race' },
     sci: 'Surface-pinch column · Reis 2010',
     field: { zh: '臨界時機', en: 'Critical Pinch' },
     tag: 'physics',
@@ -14904,7 +14904,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'dog-wet-shake-frequency-scale',
-    title: { zh: '小老鼠甩乾水珠要每秒三十次，大黑熊只要四次（離心力尺度律）', en: 'Wet-Mammal Shake Scaling Law' },
+    title: { zh: '哺乳動物甩水頻率的離心尺度律', en: 'Wet-Mammal Shake Scaling Law' },
     sci: 'f ∝ R^(−0.5) · Centrifugal drying',
     field: { zh: '物理縮放', en: 'Scale-Tuned Tempo' },
     tag: 'physics',
@@ -14920,7 +14920,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'whale-breach-physics-splash',
-    title: { zh: '海星蠕動、軟體魚與蚯蚓皆用「蠕動波」靠摩擦逆差鑽破窄縫', en: 'Peristaltic Friction Crawling' },
+    title: { zh: '蚯蚓與海星的蠕動波摩擦鑽縫', en: 'Peristaltic Friction Crawling' },
     sci: 'Retrograde & direct waves',
     field: { zh: '波動推進', en: 'Wave Locomotion' },
     tag: 'physics',
@@ -14936,7 +14936,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'spider-eye-parallax-jump-focus',
-    title: { zh: '跳蛛靠「不同焦距的四層模糊視網膜」一眼量出獵物精準距離', en: 'Jumping Spider Defocus Depth' },
+    title: { zh: '跳蛛四層失焦視網膜的單眼測距', en: 'Jumping Spider Defocus Depth' },
     sci: 'Hasarius adansoni · Chromatic blur',
     field: { zh: '模糊測距', en: 'Depth From Blur' },
     tag: 'physics',
@@ -14952,7 +14952,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'squid-iridescence-polarized-code',
-    title: { zh: '烏賊利用偏振光條紋進行水下「大多數捕食者看不見」的私密對話', en: 'Cephalopod Polarized Stealth Signals' },
+    title: { zh: '烏賊偏振光條紋的私密暗號網', en: 'Cephalopod Polarized Stealth Signals' },
     sci: 'Sepia · Linear polarization',
     field: { zh: '隱密頻段', en: 'Private Spectrum' },
     tag: 'physics',
@@ -14968,7 +14968,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'gecko-water-repel-cassie-baxter',
-    title: { zh: '空氣墊讓液滴懸浮於微凸頂端（凱西態），大幅降低沾濕與熱傳導', en: 'Cassie–Baxter Air-Cushion State' },
+    title: { zh: '凱西態空氣墊的超疏水隔熱效', en: 'Cassie–Baxter Air-Cushion State' },
     sci: 'Cassie–Baxter vs Wenzel',
     field: { zh: '兩態潤濕', en: 'Wetting Regimes' },
     tag: 'physics',
@@ -14984,7 +14984,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'shark-tooth-piezoelectric-bone',
-    title: { zh: '骨骼受壓產生微小壓電電流引導礦物質往應力最重處結晶補強', en: 'Bone Piezoelectric Remodeling' },
+    title: { zh: '骨骼受壓壓電引導的應力補強', en: 'Bone Piezoelectric Remodeling' },
     sci: 'Fukada & Yasuda (1957)',
     field: { zh: '電場導向', en: 'Stress-to-Signal' },
     tag: 'physics',
@@ -15000,7 +15000,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'ant-solar-polar-compass-uv',
-    title: { zh: '沙丘波紋波長被風速與粒徑鎖定，如同水流與水面波動同源', en: 'Aeolian Ripple Physics Scaling' },
+    title: { zh: '風速與粒徑鎖定的沙丘波紋律', en: 'Aeolian Ripple Physics Scaling' },
     sci: 'Impact-splash wavelength',
     field: { zh: '自然節律', en: 'Ripple Wavelengths' },
     tag: 'physics',
@@ -15016,7 +15016,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'butterfly-proboscis-capillary-pump',
-    title: { zh: '蝴蝶捲曲口器靠「微槽毛細＋雙相壓力」像海綿吸管般吸取花蜜與露水', en: 'Butterfly Hybrid Capillary Straw' },
+    title: { zh: '蝴蝶捲曲口器的毛細雙相吸管', en: 'Butterfly Hybrid Capillary Straw' },
     sci: 'Lepidoptera · Split-tube fiber',
     field: { zh: '毛細雙工', en: 'Hybrid Wicking' },
     tag: 'physics',
@@ -15032,7 +15032,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'leaf-stomata-diffusion-edge',
-    title: { zh: '氣孔「邊緣效應」讓無數微小散開小孔的總通氣率遠勝同等面積一個大洞', en: 'Perimeter-Dominated Pore Diffusion' },
+    title: { zh: '氣孔邊緣效應的散孔擴散優勢', en: 'Perimeter-Dominated Pore Diffusion' },
     sci: 'Stefan’s diameter law (∝ r, not r²)',
     field: { zh: '邊緣紅利', en: 'Small-Hole Leverage' },
     tag: 'physics',
@@ -15048,7 +15048,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'whale-singing-harmonic-phase',
-    title: { zh: '陸地與水中動物多數利用「頻率越低體型越大」的自然物理誠實訊號', en: 'Physics-Enforced Honest Pitch' },
+    title: { zh: '低頻映大體型的物理誠實訊號', en: 'Physics-Enforced Honest Pitch' },
     sci: 'Formant dispersion · Mass scaling',
     field: { zh: '物理錨定', en: 'Unfakeable Physics' },
     tag: 'physics',
@@ -15064,7 +15064,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'spider-silk-supercontraction',
-    title: { zh: '蜘蛛絲遇見晨露高濕會自動「超收縮」拉緊鬆弛網面回復彈性', en: 'Spider Silk Humidity Re-Tension' },
+    title: { zh: '蜘蛛絲遇晨露超收縮的自動繃網', en: 'Spider Silk Humidity Re-Tension' },
     sci: 'Supercontraction · Morning dew',
     field: { zh: '濕度校準', en: 'Passive Retuning' },
     tag: 'physics',
@@ -15080,7 +15080,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bee-static-charge-flower-sense',
-    title: { zh: '飛行的蜜蜂帶微正電，能憑花朵剛被吸走花蜜的「微弱靜電變化」秒判是否空花', en: 'Bee Floral Electric-Field Sensing' },
+    title: { zh: '蜜蜂感測花朵靜電的空花秒判', en: 'Bee Floral Electric-Field Sensing' },
     sci: 'Bumblebee mechanosensory hairs',
     field: { zh: '隱形標籤', en: 'Electro-Stamps' },
     tag: 'physics',
@@ -15096,7 +15096,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'earthworm-fluid-skeleton-hydrostat',
-    title: { zh: '章魚腕足與大象鼻子全無硬骨頭，靠「體液不可壓縮」達成無限自由度操縱', en: 'Hydrostatic Zero-Bone Actuators' },
+    title: { zh: '無骨液壓肌的章魚與象鼻操控', en: 'Hydrostatic Zero-Bone Actuators' },
     sci: 'Muscular hydrostat',
     field: { zh: '軟性致動', en: 'Infinite Degrees' },
     tag: 'physics',
@@ -15112,7 +15112,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coyote-sound-refractions-night',
-    title: { zh: '沙漠夜晚冷地暖空把聲波彎折壓回地面，讓鳴叫與警報傳得比白晝遠數倍', en: 'Nocturnal Thermal Sound Ducting' },
+    title: { zh: '沙漠冷地暖空的夜間聲波導管', en: 'Nocturnal Thermal Sound Ducting' },
     sci: 'Atmospheric temperature inversion',
     field: { zh: '聲學導波', en: 'Thermal Inversion' },
     tag: 'physics',
@@ -15128,7 +15128,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'gecko-water-drop-bounce-super',
-    title: { zh: '自然界中幾乎所有飛撲或急停皆服從「控制論負回饋＋前饋預測」雙環', en: 'Predictive Forward-Model Control' },
+    title: { zh: '負回饋加前饋預測的雙環捕獵', en: 'Predictive Forward-Model Control' },
     sci: 'Efference copy · Cerebellum',
     field: { zh: '前饋預測', en: 'Feedforward Control' },
     tag: 'physics',
@@ -15144,7 +15144,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'slime-mold-wave-memory-freq',
-    title: { zh: '多頭絨泡菌竟然懂得記住「每隔六十分鐘就變冷一次」的節奏並提早減速', en: 'Slime Mold Periodic Anticipation' },
+    title: { zh: '黏菌記憶週期降溫的提早預期', en: 'Slime Mold Periodic Anticipation' },
     sci: 'Physarum · Interval memory',
     field: { zh: '節奏預測', en: 'Cyclic Anticipation' },
     tag: 'physics',
@@ -15160,7 +15160,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'butterfly-wing-vein-flapping-drag',
-    title: { zh: '飛蟲拍翼瞬間「拍合後猛然甩開」（Clap and Fling）在微小尺寸搾出巨大升力', en: 'Insect Clap-and-Fling Lift' },
+    title: { zh: '昆蟲拍合甩翼的微型升力秘技', en: 'Insect Clap-and-Fling Lift' },
     sci: 'Weis-Fogh (1973) · Encarsia',
     field: { zh: '微渦增升', en: 'Vortex Boosting' },
     tag: 'physics',
@@ -15176,7 +15176,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bat-doppler-hair-sensor-wind',
-    title: { zh: '鯨豚、鳥類與人類走路皆不約而同落入「弗勞德數」（Fr ≈ 0.5）換檔邊界', en: 'Froude Number Gait Boundary' },
+    title: { zh: '跨物種共守的弗勞德換檔邊界', en: 'Froude Number Gait Boundary' },
     sci: 'Fr = v² / (g·L)',
     field: { zh: '無因次邊界', en: 'Universal Cutoff' },
     tag: 'physics',
@@ -15192,7 +15192,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'dolphin-bubble-wall-impedance',
-    title: { zh: '座頭鯨吐出密實氣泡牆形成聲學「鏡面屏障」將魚聲與回音封死在圈內', en: 'Bubble Curtain Acoustic Shield' },
+    title: { zh: '座頭鯨氣泡幕牆的聲學圍網鏡', en: 'Bubble Curtain Acoustic Shield' },
     sci: 'Air-water impedance cliff',
     field: { zh: '阻抗隔絕', en: 'Impedance Wall' },
     tag: 'physics',
@@ -15208,7 +15208,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'wood-spider-web-frequency-filter',
-    title: { zh: '蜥蜴斷尾掉在地上會持續劇烈抽搐超過半小時，靠「離線中樞脈衝器」騙敵', en: 'Detached Tail Autonomous Thrash' },
+    title: { zh: '蜥蜴斷尾離線抽搐的騙敵脈衝', en: 'Detached Tail Autonomous Thrash' },
     sci: 'Central pattern generator (CPG)',
     field: { zh: '離線節律', en: 'Autonomous CPG' },
     tag: 'physics',
@@ -15224,7 +15224,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-circadian-entrainment-blue',
-    title: { zh: '眼球除了看世界的視桿與視錐，還藏著只測藍光日夜的第三種感光通道', en: 'Non-Visual Blue-Light Clock Sensor' },
+    title: { zh: '眼球第三通道的藍光日夜鐘感', en: 'Non-Visual Blue-Light Clock Sensor' },
     sci: 'ipRGC · Melanopsin (~480 nm)',
     field: { zh: '雙軌感官', en: 'Dedicated Clock Eye' },
     tag: 'physics',
@@ -15240,7 +15240,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-bleach-heat-diff-balance',
-    title: { zh: '海浪捲動波浪碎沫與風吹水面波紋遵循「能量級聯」一路破碎成微米熱量', en: 'Kolmogorov Turbulent Energy Cascade' },
+    title: { zh: '海浪碎沫的能量級聯耗散尺度', en: 'Kolmogorov Turbulent Energy Cascade' },
     sci: 'Richardson · k^(−5/3) spectrum',
     field: { zh: '亂流拆解', en: 'Energy Cascade' },
     tag: 'physics',
@@ -15256,7 +15256,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'lotus-leaf-super-elastic-water',
-    title: { zh: '壁虎攀壁與蒼蠅爬天花板依靠微觀「凡得瓦引力」且完全不受重力方向影響', en: 'Scale-Free Van der Waals Grip' },
+    title: { zh: '壁虎跨重力方向的凡得瓦吸力', en: 'Scale-Free Van der Waals Grip' },
     sci: 'Electrodynamic short-range force',
     field: { zh: '微觀黏力', en: 'Short-Range Glue' },
     tag: 'physics',
@@ -15272,7 +15272,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'salmon-magnetic-orientation-field',
-    title: { zh: '沙丁魚與蜜蜂體內發現微米磁鐵礦顆粒可能提供局部地磁感測，但完整機轉仍審慎查證', en: 'Biogenic Magnetite Nuance' },
+    title: { zh: '生物磁鐵礦地磁感測的審慎考', en: 'Biogenic Magnetite Nuance' },
     sci: 'Magnetosomes · Magnetotactic bacteria',
     field: { zh: '磁感考證', en: 'Magnetosome Audit' },
     tag: 'physics',
@@ -15288,7 +15288,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'tumble-homeostasis-integral-control',
-    title: { zh: '大腸桿菌能自動適應高出十萬倍濃度的蔗糖背景仍保持靈敏，靠內建「積分負回饋」', en: 'Bacterial Perfect Integral Control' },
+    title: { zh: '大腸桿菌積分負回饋的萬倍適', en: 'Bacterial Perfect Integral Control' },
     sci: 'CheR/CheB methylation · Robustness',
     field: { zh: '背景歸零', en: 'Background Reset' },
     tag: 'physics',
@@ -15304,7 +15304,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fish-lateral-line-dipole-map',
-    title: { zh: '盲洞魚與普通魚靠體側水壓陣列直接讀出對手距離與方向（水動力成像）', en: 'Lateral-Line Hydrodynamic Imaging' },
+    title: { zh: '魚類側線水壓陣列的水動成像', en: 'Lateral-Line Hydrodynamic Imaging' },
     sci: 'Neuromasts · Dipole velocity field',
     field: { zh: '壓力視覺', en: 'Flow Imaging' },
     tag: 'physics',
@@ -15320,7 +15320,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'electric-fish-active-sphere-image',
-    title: { zh: '弱電魚藉物體「扭曲自身電場線」分辨岩石與導電魚肉的電容差異', en: 'Active Electrolocation Capacitance' },
+    title: { zh: '弱電魚電場畸變的電容辨物術', en: 'Active Electrolocation Capacitance' },
     sci: 'Apteronotus · Conductivity map',
     field: { zh: '電場探傷', en: 'Field Distortion' },
     tag: 'physics',
@@ -15336,7 +15336,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'frog-ear-pressure-gradient-pin',
-    title: { zh: '樹蛙體格太小無法靠雙耳時間差定位聲音，改靠「兩耳相通的空氣管」放大相位差', en: 'Internally Coupled Frog Ears' },
+    title: { zh: '樹蛙雙耳通氣管的相位差放大', en: 'Internally Coupled Frog Ears' },
     sci: 'Pressure-gradient receiver',
     field: { zh: '內部耦合', en: 'Coupled Detectors' },
     tag: 'physics',
@@ -15352,7 +15352,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'gecko-water-repel-leaf-acoustic',
-    title: { zh: '鯨豚、鳥類與人類聲帶發聲竟然共享同套物理「肌彈氣動振盪機制」', en: 'Universal Myoelastic Voice Engine' },
+    title: { zh: '跨物種共用的肌彈氣動發聲引擎', en: 'Universal Myoelastic Voice Engine' },
     sci: 'Self-sustained vocal fold oscillation',
     field: { zh: '跨界發聲', en: 'Shared Voice Physics' },
     tag: 'physics',
@@ -15368,7 +15368,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sperm-whale-ambergris-lipid-buff',
-    title: { zh: '植物幹細胞靠「兩套極簡相反激素（生長素／細胞分裂素）」決定長根還是長葉', en: 'Hormone Ratio Developmental Switch' },
+    title: { zh: '雙相反激素比值的根葉發育開關', en: 'Hormone Ratio Developmental Switch' },
     sci: 'Auxin vs Cytokinin ratio',
     field: { zh: '雙閥比例', en: 'Ratio Steering' },
     tag: 'physics',
@@ -15384,7 +15384,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'phytoplankton-gyrotaxis-swim',
-    title: { zh: '微藻上浮聚集靠「重力拉偏重心＋剪切流扭轉」的純物理自動導航（迴轉趨性）', en: 'Microalgal Passive Gyrotaxis' },
+    title: { zh: '微藻重力剪切流的迴轉趨性導航', en: 'Microalgal Passive Gyrotaxis' },
     sci: 'Bottom-heavy swimming equilibrium',
     field: { zh: '純物理導', en: 'Passive Steering' },
     tag: 'physics',
@@ -15400,7 +15400,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'lizard-heat-shiver-thermal-hyst',
-    title: { zh: '多數變溫與溫血生物開關溫控皆帶有「滯後區」（Hysteresis）防止狂開狂關', en: 'Thermal Hysteresis Anti-Chatter' },
+    title: { zh: '生物溫控滯後區的防震盪開關', en: 'Thermal Hysteresis Anti-Chatter' },
     sci: 'Deadband / Schmitt trigger',
     field: { zh: '防抖死區', en: 'Anti-Chatter Bands' },
     tag: 'physics',
@@ -15416,7 +15416,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'squid-chromatic-neural-diffusion',
-    title: { zh: '許多自然界極限現象皆遵循「幾何布朗／Lévy 間歇」爭議：長步飛行更需統計檢核', en: 'Lévy Flight Empirical Reality Check' },
+    title: { zh: 'Lévy 飛行的統計實證審慎核查', en: 'Lévy Flight Empirical Reality Check' },
     sci: 'Power-law step length audit',
     field: { zh: '統計複核', en: 'Model Skepticism' },
     tag: 'physics',
@@ -15432,7 +15432,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fractal-allometry-pipe-model',
-    title: { zh: '大樹樹冠橫截面總面積往往近似等於下方主樹幹截面積（達文西法則）', en: 'Da Vinci Tree Area Rule' },
+    title: { zh: '樹冠與樹幹等截面的達文西律', en: 'Da Vinci Tree Area Rule' },
     sci: 'A₀ ≈ Σ Aᵢ · Pipe model nuance',
     field: { zh: '截面守恆', en: 'Area Conservation' },
     tag: 'physics',
@@ -15448,7 +15448,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-wilson-gravitropism-statolith',
-    title: { zh: '植物根尖靠「滾動的澱粉重石」感測哪邊是地下（澱粉體平衡石）', en: 'Plant Gravity-Sensing Pebbles' },
+    title: { zh: '植物根尖澱粉石的重力感測器', en: 'Plant Gravity-Sensing Pebbles' },
     sci: 'Amyloplast statoliths',
     field: { zh: '極簡傾斜儀', en: 'Gravity Pebbles' },
     tag: 'physics',
@@ -15464,7 +15464,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'dolphin-ring-vortex-play',
-    title: { zh: '部分水生植物與荷葉透過氣室氣體微壓差進行「主動熱加壓通氣」', en: 'Lotus Thermal Air Pump' },
+    title: { zh: '荷葉氣室微壓差的熱加壓通氣', en: 'Lotus Thermal Air Pump' },
     sci: 'Nelumbo nucifera · Thermo-osmosis',
     field: { zh: '熱壓通氣', en: 'Thermal Pumping' },
     tag: 'physics',
@@ -15480,7 +15480,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'pine-wood-acoustics-violin',
-    title: { zh: '冷杉均勻細密縱向木質細胞讓聲音順軸極速傳播，成就小提琴完美共鳴板', en: 'Spruce Wood Anisotropic Sound' },
+    title: { zh: '冷杉縱向木細胞的異向共鳴板', en: 'Spruce Wood Anisotropic Sound' },
     sci: 'Picea abies · High E/ρ ratio',
     field: { zh: '材質聲學', en: 'Acoustic Ratio' },
     tag: 'physics',
@@ -15496,7 +15496,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-circadian-noise-robust',
-    title: { zh: '細胞時鐘靠「極長蛋白質翻譯延遲＋負回饋」自動生出穩定二十四小時節拍', en: 'Delayed Negative-Feedback Clocks' },
+    title: { zh: '蛋白延遲負回饋的晝夜節律鐘', en: 'Delayed Negative-Feedback Clocks' },
     sci: 'Delay differential oscillator',
     field: { zh: '延遲振盪', en: 'Delay Oscillators' },
     tag: 'physics',
@@ -15512,7 +15512,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bird-feather-oil-angle-rainbow',
-    title: { zh: '水滴落入沸騰高溫鐵鍋會浮起滑動（萊頓弗羅斯特）；生物蒸汽與微毛則借類似氣墊減阻', en: 'Vapor & Air-Cushion Slip Physics' },
+    title: { zh: '萊頓弗羅斯特氣墊的微毛減阻', en: 'Vapor & Air-Cushion Slip Physics' },
     sci: 'Plastron diving · Air sheath',
     field: { zh: '氣膜隔水', en: 'Plastron Breathing' },
     tag: 'physics',
@@ -15528,7 +15528,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'mammal-ear-cochlea-logarithmic',
-    title: { zh: '人類耳蝸把一萬倍頻率與一兆倍音量壓進對數螺旋通道，免系統瞬間溢位', en: 'Cochlear Logarithmic Compression' },
+    title: { zh: '耳蝸對數螺旋的萬億動態壓縮', en: 'Cochlear Logarithmic Compression' },
     sci: 'Tonotopic basilar membrane',
     field: { zh: '對數壓縮', en: 'Dynamic Range' },
     tag: 'physics',
@@ -15544,7 +15544,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'wave-diffraction-elephant-foot',
-    title: { zh: '極低頻次聲波（<20 Hz）波長數十公尺能輕鬆繞過樹幹山丘覆蓋十公里平原', en: 'Infrasound Long-Wave Diffraction' },
+    title: { zh: '次聲波繞射障壁的十公里傳播', en: 'Infrasound Long-Wave Diffraction' },
     sci: 'λ > obstacle · Rayleigh bypass',
     field: { zh: '長波繞射', en: 'Obstacle Bypass' },
     tag: 'physics',
@@ -15560,7 +15560,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fluid-boundary-layer-laminar-turb',
-    title: { zh: '高爾夫球凹坑與鳥類絨羽同樣借微亂流延遲「氣流分離」，反而總阻力驟降', en: 'Tripped Turbulence Lowers Pressure Drag' },
+    title: { zh: '微亂流延遲氣流剝離的減阻術', en: 'Tripped Turbulence Lowers Pressure Drag' },
     sci: 'Drag crisis · Re transition',
     field: { zh: '反向降阻', en: 'Controlled Turbulence' },
     tag: 'physics',
@@ -15576,7 +15576,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'sand-hourglass-constant-flow',
-    title: { zh: '為何沙漏不管上面剩多少沙，流出速度永遠恆定？（不同於水鐘越低越慢）', en: 'Hourglass Constant Janssen Flow' },
+    title: { zh: '沙漏恆定流速的揚森壓力效應', en: 'Hourglass Constant Janssen Flow' },
     sci: 'Janssen effect · Wall friction',
     field: { zh: '恆速卸壓', en: 'Constant-Rate Flow' },
     tag: 'physics',
@@ -15592,7 +15592,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'soap-film-steiner-tree-analog',
-    title: { zh: '把四根釘子插進肥皂水提起，表面張力瞬間幫你解出難倒電腦的「史泰納最短樹」', en: 'Soap Film Analog Steiner Solver' },
+    title: { zh: '肥皂膜表面張力的史泰納解樹', en: 'Soap Film Analog Steiner Solver' },
     sci: 'Minimal energy analog computing',
     field: { zh: '物理算力', en: 'Analog Compute' },
     tag: 'physics',
@@ -15608,7 +15608,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'butterfly-wing-scaling-heat',
-    title: { zh: '蝴蝶翅膀色彩與血管散熱雙層共構，說明生物極少只為單一指標設計', en: 'Multi-Objective Pareto Surfaces' },
+    title: { zh: '蝴蝶翅色與散熱的帕累托雙標', en: 'Multi-Objective Pareto Surfaces' },
     sci: 'Color · Heat · Drag · Flight',
     field: { zh: '多目標權衡', en: 'Pareto Balance' },
     tag: 'physics',
@@ -15624,7 +15624,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-water-cavitation-pop',
-    title: { zh: '乾旱樹木導管氣泡爆裂時竟然會發出人耳聽不見的高頻「超音波哀鳴」', en: 'Plant Drought Ultrasonic Clicks' },
+    title: { zh: '乾旱樹木導管爆氣的超音波鳴', en: 'Plant Drought Ultrasonic Clicks' },
     sci: 'Xylem cavitation acoustics',
     field: { zh: '壓力警報', en: 'Stress Acoustics' },
     tag: 'physics',
@@ -15640,7 +15640,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'whale-singing-echo-shadow',
-    title: { zh: '越靠近相變臨界點的生物網路對微小擾動越敏感，能一口氣切換全體姿態', en: 'Criticality Balances Memory & Agility' },
+    title: { zh: '臨界點平衡記憶與敏捷的相變', en: 'Criticality Balances Memory & Agility' },
     sci: 'Edge of chaos · Phase boundary',
     field: { zh: '臨界邊界', en: 'Edge of Chaos' },
     tag: 'physics',
@@ -15656,7 +15656,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'earth-tidal-circalunar-clock',
-    title: { zh: '潮間帶海蟹與沙蠶即使搬進黑暗恆溫實驗室，體內仍精準跟著 12.4 小時潮汐起落', en: 'Internal Circatidal Clock' },
+    title: { zh: '潮間帶生物內建的潮汐生物鐘', en: 'Internal Circatidal Clock' },
     sci: '12.4 h lunar tidal rhythm',
     field: { zh: '多頻時鐘', en: 'Stacked Clocks' },
     tag: 'physics',
@@ -15672,7 +15672,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'honeybee-waggle-quantum-myth',
-    title: { zh: '水母與海龜利用極低雷諾摩擦與柔性邊緣，實現無齒輪平滑轉向消能', en: 'Compliant Hinges Cut Joint Wear' },
+    title: { zh: '柔性邊緣無齒輪的平滑消能轉', en: 'Compliant Hinges Cut Joint Wear' },
     sci: 'Living flexures vs pin joints',
     field: { zh: '柔性鉸鏈', en: 'Flexure Hinges' },
     tag: 'physics',
@@ -15688,7 +15688,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'coral-bleach-heat-diff-surface',
-    title: { zh: '海灘砂紋、木紋與動物斑點都是物理約束在有限材料預算下的最短表達', en: 'Physics Prunes the Search Space' },
+    title: { zh: '物理約束裁出的最短花紋搜尋', en: 'Physics Prunes the Search Space' },
     sci: 'Morphogenesis + physics limits',
     field: { zh: '物理剪枝', en: 'Constraint Leverage' },
     tag: 'physics',
@@ -15704,7 +15704,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bird-feather-micro-struct-black',
-    title: { zh: '天堂鳥「超黑羽毛」用亂數微陷阱把 99.95% 陽光困在裡面反彈到死', en: 'Bird-of-Paradise Super-Black Traps' },
+    title: { zh: '天堂鳥超黑羽毛的九九光陷阱', en: 'Bird-of-Paradise Super-Black Traps' },
     sci: 'McCoy et al. (2018) · Cavity trap',
     field: { zh: '多次反射', en: 'Optical Trap' },
     tag: 'physics',
@@ -15720,7 +15720,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-wilting-solar-heat-pipe',
-    title: { zh: '地球生命本質上並非對抗熵增的怪物，而是借消耗太陽高質能順便加速局域有序的通道', en: 'Entropy Export Powers Local Order' },
+    title: { zh: '生命輸出熵增維繫的局域有序', en: 'Entropy Export Powers Local Order' },
     sci: 'Schrödinger (1944) · Negentropy',
     field: { zh: '熱力本質', en: 'Order From Flux' },
     tag: 'physics',
@@ -15736,7 +15736,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'batesian-fire-ant-drop-bounce',
-    title: { zh: '動物神經反應速度遵循希克定律（選項越多，決策延遲對數上升）', en: 'Hick’s Law in Predator Choice' },
+    title: { zh: '掠食者選擇延遲的希克定律', en: 'Hick’s Law in Predator Choice' },
     sci: 'Reaction time ∝ log₂(n + 1)',
     field: { zh: '選項代價', en: 'Choice Overload' },
     tag: 'physics',
@@ -15752,7 +15752,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'water-strider-marangoni-gap',
-    title: { zh: '最小作用量原理與肥皂泡極小曲面，揭示宇宙總愛沿「最省餘力彎道」收斂', en: 'Least-Action Optimization Arc' },
+    title: { zh: '最小作用量與極小曲面的省力弧', en: 'Least-Action Optimization Arc' },
     sci: 'δS = 0 · Fermat · Euler–Lagrange',
     field: { zh: '自然極值', en: 'Least Action' },
     tag: 'physics',
@@ -15768,7 +15768,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'praying-mantis-3d-stereo-vision',
-    title: { zh: '螳螂演化出截然不同於人類的「只鎖動態變化」3D 立體視覺大大節省算力', en: 'Mantis Motion-Only 3D Vision' },
+    title: { zh: '螳螂只鎖動態的省算力立體視', en: 'Mantis Motion-Only 3D Vision' },
     sci: 'Sphodromantis · Contrast-free stereo',
     field: { zh: '極簡演算', en: 'Motion-Only Stereo' },
     tag: 'physics',
@@ -15784,7 +15784,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'barnacle-goose-flow-reentry',
-    title: { zh: '植物氣流邊緣「捲曲吸力」與魚類鰓蓋節律，皆在壓低非定常分離耗損', en: 'Dynamic Vortex Reattachment' },
+    title: { zh: '非定常渦流再附著的減損吸力', en: 'Dynamic Vortex Reattachment' },
     sci: 'Unsteady flow control',
     field: { zh: '動態重附', en: 'Flow Reattachment' },
     tag: 'physics',
@@ -15800,7 +15800,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'surface-tension-cheerios-effect',
-    title: { zh: '漂浮在牛奶上的穀片會自動聚成一團（麥片效應），正如蚊卵與水生浮萍集結', en: 'Cheerios Effect Meniscus Pull' },
+    title: { zh: '浮萍與蚊卵集結的麥片彎月效', en: 'Cheerios Effect Meniscus Pull' },
     sci: 'Capillary meniscus attraction',
     field: { zh: '介面吸附', en: 'Passive Clustering' },
     tag: 'physics',
@@ -15816,7 +15816,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'gecko-water-drop-skating',
-    title: { zh: '水母與海龜利用柔軟翼尖的微小被動彎折消除渦流損耗，與機翼小翼同源', en: 'Flexible Wingtip Feather Slots' },
+    title: { zh: '柔性翼尖被動彎折的消渦小翼', en: 'Flexible Wingtip Feather Slots' },
     sci: 'Slotted primary feathers · Eagles',
     field: { zh: '翼尖拆分', en: 'Vortex Splitting' },
     tag: 'physics',
@@ -15832,7 +15832,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'snakes-sidewinding-hill-physics',
-    title: { zh: '響尾蛇爬鬆軟陡沙坡時改用「側繞步態」把滑坡難題拆成「接觸面積調變」', en: 'Sidewinder Sand-Climb Control' },
+    title: { zh: '響尾蛇側繞爬沙的接觸調變術', en: 'Sidewinder Sand-Climb Control' },
     sci: 'Crotalus cerastes · Wave template',
     field: { zh: '軟基攀爬', en: 'Granular Control' },
     tag: 'physics',
@@ -15848,7 +15848,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'electric-discharge-lightning-tree',
-    title: { zh: '閃電分岔、河流支流、微血管與肺氣道為何長著同一副樹狀分形面孔？', en: 'Dielectric Breakdown Branching' },
+    title: { zh: '閃電與肺氣道的介電擊穿分形', en: 'Dielectric Breakdown Branching' },
     sci: 'Laplacian growth instability',
     field: { zh: '場論同構', en: 'Field-Driven Trees' },
     tag: 'physics',
@@ -15864,7 +15864,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bat-doppler-constant-bearing',
-    title: { zh: '老鷹與蜻蜓攔截逃竄飛蟲全靠「保持目標視角不變」（恆定方位角攔截）', en: 'Constant-Bearing Intercept Rule' },
+    title: { zh: '老鷹蜻蜓攔截的恆定方位角律', en: 'Constant-Bearing Intercept Rule' },
     sci: 'Motion camouflage · PN guidance',
     field: { zh: '極簡導引', en: 'Simple Pursuit' },
     tag: 'physics',
@@ -15880,7 +15880,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'spider-silk-drag-twist-free',
-    title: { zh: '為何高空吊著的蜘蛛不會像普通繩子一樣原地瘋狂旋轉頭暈？（高阻尼扭轉）', en: 'Spider Silk Anti-Spin Damping' },
+    title: { zh: '蜘蛛絲高阻尼扭轉的抗旋防暈', en: 'Spider Silk Anti-Spin Damping' },
     sci: 'Viscoelastic torsional damping',
     field: { zh: '抗旋阻尼', en: 'Twist Stability' },
     tag: 'physics',
@@ -15896,7 +15896,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'whale-singing-subsurface-duct',
-    title: { zh: '海獅與海豚用「眼睛眨瞬間折射微調」切換空氣清晰與水下清晰雙視界', en: 'Dual-Medium Amphibious Eye Optics' },
+    title: { zh: '海獅海豚水陸切換的雙介質眼', en: 'Dual-Medium Amphibious Eye Optics' },
     sci: 'Anableps · Split pupil fish',
     field: { zh: '雙境視窗', en: 'Dual-Medium Optics' },
     tag: 'physics',
@@ -15912,7 +15912,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fire-ant-viscoelastic-ooze',
-    title: { zh: '一整罐上千隻活螞蟻竟然兼具「固體彈球」與「濃蜂蜜液體」的雙重物理相態', en: 'Active-Matter Dual Solid–Fluid' },
+    title: { zh: '活蟻團兼具彈球與蜜液的雙態', en: 'Active-Matter Dual Solid–Fluid' },
     sci: 'Solenopsis · Shear thinning swarm',
     field: { zh: '活體相變', en: 'Active Matter' },
     tag: 'physics',
@@ -15928,7 +15928,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'snake-infrared-contrast-sub',
-    title: { zh: '蝴蝶鱗片與蓮葉同時利用「奈米粗糙＋低表面能化學」雙層疊加才能達到超疏水', en: 'Two-Scale Roughness Super-Repel' },
+    title: { zh: '奈米粗糙加疏水化學的雙層盾', en: 'Two-Scale Roughness Super-Repel' },
     sci: 'Micro + nano hierarchical lotus',
     field: { zh: '雙尺疊加', en: 'Two-Scale Armor' },
     tag: 'physics',
@@ -15944,7 +15944,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'peacock-feather-sound-infrasound',
-    title: { zh: '孔雀開屏震動羽毛竟能發出人類聽不見的次聲波「顫音」，同時刺激雌孔雀視覺與觸覺', en: 'Peacock Infrasound Fan Vibration' },
+    title: { zh: '孔雀開屏羽震的次聲波求偶訊', en: 'Peacock Infrasound Fan Vibration' },
     sci: 'Pavo cristatus · 26 Hz resonance',
     field: { zh: '多感共振', en: 'Multi-Channel Cue' },
     tag: 'physics',
@@ -15960,7 +15960,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'bird-feather-oil-thin-film',
-    title: { zh: '某些甲蟲與植物利用「光柵超薄干擾」產生極不費材料的警戒虹彩但易被角度隱藏', en: 'Iridescence Angle-Shifting Cloaks' },
+    title: { zh: '甲蟲光柵干涉的變角警戒虹彩', en: 'Iridescence Angle-Shifting Cloaks' },
     sci: 'Thin-film constructive color',
     field: { zh: '視角濾波', en: 'Angle-Gated Signal' },
     tag: 'physics',
@@ -15976,7 +15976,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'plant-stomata-harmonic-oscillate',
-    title: { zh: '植物氣孔在乾燥與風吹交錯下偶爾會自己進入數十分鐘週期的「同步水力震盪」', en: 'Plant Hydraulic Stomatal Waves' },
+    title: { zh: '植物氣孔乾風交錯的水力震盪', en: 'Plant Hydraulic Stomatal Waves' },
     sci: 'Feedback delay oscillation',
     field: { zh: '耦合振盪', en: 'Hydraulic Loops' },
     tag: 'physics',
@@ -15991,8 +15991,8 @@ const NATURE_HEURISTICS = [
     query: 'stomatal oscillations plant hydraulic delay feedback rhythm'
   },
   {
-    id: 'ant-solar-polar-rain-drop',
-    title: { zh: '雨滴從高空砸向小蚊子為何打不死牠？靠「極輕質量跟著雨滴一起加速度下降」', en: 'Mosquito Raindrop Momentum Survival' },
+    id: 'mosquito-raindrop-momentum',
+    title: { zh: '蚊子的雨滴隨動卸力', en: 'Mosquito Raindrop Momentum Survival' },
     sci: 'Mass ratio ~1:50 · Free-fall ride',
     field: { zh: '順勢卸力', en: 'Co-Moving Yield' },
     tag: 'physics',
@@ -16008,7 +16008,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'wood-cell-spiral-buckling-tendril',
-    title: { zh: '爬藤植物捲鬚能把原本筆直的細絲扭成「中間反向打結」的雙手性彈簧', en: 'Tendril Perversion Reversed Helices' },
+    title: { zh: '爬藤捲鬚雙手性反轉的彈簧結', en: 'Tendril Perversion Reversed Helices' },
     sci: 'Darwin · Intrinsic curvature twist',
     field: { zh: '拓撲守恆', en: 'Topological Twist' },
     tag: 'physics',
@@ -16024,7 +16024,7 @@ const NATURE_HEURISTICS = [
   },
   {
     id: 'fractal-allometry-scaling-zipf',
-    title: { zh: '從城市人口、溪流長度到詞頻與基因表現，自然與人類的開放競逐常收斂至厚尾冪律', en: 'Preferential Growth Heavy Tails' },
+    title: { zh: '開放競逐收斂的偏好成長厚尾', en: 'Preferential Growth Heavy Tails' },
     sci: 'Yule–Simon · Heavy-tail dynamics',
     field: { zh: '動態厚尾', en: 'Preferential Tails' },
     tag: 'physics',

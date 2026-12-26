@@ -196,6 +196,42 @@ body {
   min-height: var(--tap-min);
 }
 
+.card-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.prev-btn {
+  min-width: 36px;
+  min-height: var(--tap-min);
+  margin-inline-start: -10px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 140ms ease, background-color 140ms ease, opacity 140ms ease;
+}
+
+.prev-btn:hover:not(:disabled) {
+  color: var(--ink);
+  background-color: rgba(30, 38, 34, 0.05);
+}
+
+.prev-btn:disabled {
+  opacity: 0.24;
+  cursor: default;
+}
+
+[dir="rtl"] .prev-btn svg {
+  transform: scaleX(-1);
+}
+
 .card-index {
   font-family: var(--font-mono);
   font-size: 0.84rem;
@@ -223,13 +259,21 @@ body {
 }
 
 .card-tag {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   color: var(--accent);
-  border: 1px solid rgba(44, 74, 62, 0.25);
-  background-color: rgba(44, 74, 62, 0.06);
-  border-radius: 999px;
-  padding: 2px 9px;
+  letter-spacing: 0.04em;
   white-space: nowrap;
+  opacity: 0.88;
+}
+
+.card-tag::before {
+  content: "· ";
+  color: var(--ink-soft);
+  opacity: 0.65;
+}
+
+.card-tag:empty {
+  display: none;
 }
 
 .bookmark-btn {
@@ -407,8 +451,9 @@ body {
 /* --- Non-shifting Toast --- */
 .toast {
   position: fixed;
-  left: 50%;
-  bottom: calc(env(safe-area-inset-bottom, 0px) + 82px);
+  inset: auto auto calc(env(safe-area-inset-bottom, 0px) + 82px) 50%;
+  margin: 0;
+  border: 0;
   transform: translateX(-50%);
   background-color: var(--ink);
   color: var(--surface);
@@ -595,6 +640,9 @@ dialog::backdrop {
   font-family: var(--font-serif);
   font-size: 0.96rem;
   font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .bookmark-jump span {
@@ -821,7 +869,7 @@ dialog details pre {
   }
 
   .card-tag {
-    display: none;
+    font-size: 0.72rem;
   }
 }
 
@@ -866,7 +914,7 @@ dialog details pre {
 
 /* --- Respect Reduced Motion --- */
 @media (prefers-reduced-motion: reduce) {
-  .paper-card, .btn, .icon-btn, .bookmark-btn {
+  .paper-card, .btn, .icon-btn, .bookmark-btn, .prev-btn {
     transition: none;
   }
   .paper-card.is-turning {

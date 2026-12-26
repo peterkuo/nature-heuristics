@@ -4,8 +4,19 @@
 // local bookmarks, #id deep linking, optional soft river-stone tap sound, and 18-language shell.
 const STORAGE_KEY = 'nature-heuristics:state:v1';
 const SCHEMA_VERSION = 1;
+const MAX_HISTORY = 20;
+const ID_ALIASES = {
+  'ant-solar-polar-rain-drop': 'mosquito-raindrop-momentum'
+};
 const ITEMS = typeof NATURE_HEURISTICS !== 'undefined' ? NATURE_HEURISTICS : [];
 const ITEM_BY_ID = new Map(ITEMS.map(item => [item.id, item]));
+
+function resolveItemId(id) {
+  if (typeof id !== 'string') return '';
+  if (ITEM_BY_ID.has(id)) return id;
+  const alias = ID_ALIASES[id];
+  return alias && ITEM_BY_ID.has(alias) ? alias : '';
+}
 
 let state = {
   schemaVersion: SCHEMA_VERSION,
@@ -19,6 +30,8 @@ let state = {
 
 let currentLang = 'en';
 let activeItemId = '';
+let historyStack = [];
+let viewingExternal = false;
 let audioCtx = null;
 let toastTimer = null;
 let turnTimer = null;
@@ -87,9 +100,10 @@ function loadState() {
       const unique = [];
       const seen = new Set();
       for (const id of saved.bookmarks) {
-        if (typeof id === 'string' && ITEM_BY_ID.has(id) && !seen.has(id)) {
-          seen.add(id);
-          unique.push(id);
+        const resolved = resolveItemId(id);
+        if (resolved && !seen.has(resolved)) {
+          seen.add(resolved);
+          unique.push(resolved);
         }
       }
       state.bookmarks = unique;
@@ -139,7 +153,9 @@ function showToast(text, onUndo) {
     undoBtn.textContent = messages[currentLang].bookmarkUndo;
   }
   toast.hidden = false;
+  try { toast.showPopover?.(); } catch {}
   toastTimer = setTimeout(() => {
+    try { toast.hidePopover?.(); } catch {}
     toast.hidden = true;
     undoAction = null;
   }, undoAction ? 3600 : 1900);
@@ -211,9 +227,22 @@ function closeAudioQuietly() {
 function updateFeedbackLink() {
   const feedback = document.getElementById('feedback');
   if (!feedback) return;
-  const rel = typeof RELEASE === 'string' ? RELEASE : 'v002';
+  const rel = typeof RELEASE === 'string' ? RELEASE : 'v003';
   feedback.setAttribute('href', 'https://peterkuo.github.io/webApps/feedback/?app=nature-heuristics&v=' +
     encodeURIComponent(rel) + '&lang=' + encodeURIComponent(currentLang));
+}
+
+function pushHistory(id) {
+  if (!id || !ITEM_BY_ID.has(id)) return;
+  if (historyStack[historyStack.length - 1] === id) return;
+  historyStack.push(id);
+  if (historyStack.length > MAX_HISTORY) historyStack.shift();
+}
+
+function updatePrevButton() {
+  const prevBtn = document.getElementById('prevBtn');
+  if (!prevBtn) return;
+  prevBtn.disabled = historyStack.length === 0;
 }
 
 function renderCard(item, animate) {
@@ -256,6 +285,7 @@ function renderCard(item, animate) {
       bmBtn.setAttribute('aria-pressed', String(isSaved));
       bmBtn.setAttribute('aria-label', isSaved ? t.bookmarkRemove : t.bookmarkAdd);
     }
+    updatePrevButton();
   };
 
   const reduceMotion = typeof matchMedia === 'function' &&
@@ -299,6 +329,8 @@ function renderBookmarks() {
     sub.textContent = (item.sci ? item.sci + ' — ' : '') + item.body[gk];
     jump.append(title, sub);
     jump.addEventListener('click', () => {
+      if (activeItemId && activeItemId !== id) pushHistory(activeItemId);
+      viewingExternal = false;
       const idx = state.deck.indexOf(id);
       if (idx >= 0) {
         state.cursor = idx;
@@ -367,6 +399,11 @@ function applyLanguage(lang) {
   if (helpBtn) helpBtn.setAttribute('aria-label', t.help);
   const closeBtn = document.getElementById('close');
   if (closeBtn) closeBtn.setAttribute('aria-label', t.close);
+  const prevBtn = document.getElementById('prevBtn');
+  if (prevBtn) {
+    prevBtn.setAttribute('aria-label', t.prevCard);
+    prevBtn.setAttribute('title', t.prevCard);
+  }
   const otherApps = document.getElementById('otherApps');
   if (otherApps) otherApps.setAttribute('aria-label', t.otherAppsAria);
 
@@ -411,6 +448,20 @@ function updateHash(id) {
 function drawNext() {
   if (!ITEMS.length) return;
   const lastId = activeItemId || state.deck[state.cursor];
+  pushHistory(lastId);
+
+  if (viewingExternal) {
+    viewingExternal = false;
+    const resumeId = state.deck[state.cursor];
+    if (resumeId && resumeId !== lastId && ITEM_BY_ID.has(resumeId)) {
+      const resumeItem = ITEM_BY_ID.get(resumeId);
+      playSpecimenSound();
+      renderCard(resumeItem, true);
+      updateHash(resumeItem.id);
+      return;
+    }
+  }
+
   let nextCursor = state.cursor + 1;
   if (nextCursor >= state.deck.length) {
     state.deck = shuffledIds(lastId);
@@ -423,6 +474,24 @@ function drawNext() {
   playSpecimenSound();
   renderCard(nextItem, true);
   updateHash(nextItem.id);
+}
+
+function drawPrev() {
+  if (!historyStack.length) return;
+  const prevId = historyStack.pop();
+  const prevItem = ITEM_BY_ID.get(prevId);
+  if (!prevItem) {
+    updatePrevButton();
+    return;
+  }
+  if (!viewingExternal && state.cursor > 0 && state.deck[state.cursor - 1] === prevId) {
+    state.cursor -= 1;
+    writeStorage();
+  }
+  playSpecimenSound();
+  renderCard(prevItem, true);
+  updateHash(prevItem.id);
+  updatePrevButton();
 }
 
 function toggleBookmark() {
@@ -491,12 +560,17 @@ async function shareCurrentCard() {
   if (!item) return;
   updateHash(item.id);
   const url = buildShareURL(item);
+  const t = messages[currentLang];
   const gk = glossKey(currentLang);
-  const text = item.title[gk] + (item.sci ? ' (' + item.sci + ')' : '') + ' — ' + item.body[gk];
+  const headline = gk === 'zh'
+    ? '「' + item.title[gk] + '」' + (item.sci ? '（' + item.sci + '）' : '')
+    : item.title[gk] + (item.sci ? ' (' + item.sci + ')' : '');
+  const text = headline + ' — ' + item.body[gk];
+  const clipText = headline + '\n' + item.body[gk] + '\n— ' + t.appName + ' ' + url;
 
   if (navigator.share) {
     try {
-      await navigator.share({ title: messages[currentLang].appName, text, url });
+      await navigator.share({ title: t.appName, text, url });
       return;
     } catch (err) {
       if (err && err.name === 'AbortError') return;
@@ -504,24 +578,25 @@ async function shareCurrentCard() {
   }
   if (navigator.clipboard?.writeText) {
     try {
-      await navigator.clipboard.writeText(url);
-      showToast(messages[currentLang].copied);
+      await navigator.clipboard.writeText(clipText);
+      showToast(t.copied);
       return;
     } catch {
       // Fall through to execCommand fallback.
     }
   }
-  if (copyFallback(url)) {
-    showToast(messages[currentLang].copied);
+  if (copyFallback(clipText)) {
+    showToast(t.copied);
   } else {
-    showToast(messages[currentLang].shareFailed);
+    showToast(t.shareFailed);
   }
 }
 
 function readHashItem() {
   try {
     const raw = decodeURIComponent((location.hash || '').replace(/^#/, '')).trim();
-    if (raw && ITEM_BY_ID.has(raw)) return ITEM_BY_ID.get(raw);
+    const resolved = resolveItemId(raw);
+    if (resolved) return ITEM_BY_ID.get(resolved);
   } catch {
     // Ignore malformed hash.
   }
@@ -535,6 +610,7 @@ function showErrorEscape() {
 
 function bindEvents() {
   document.getElementById('nextBtn')?.addEventListener('click', drawNext);
+  document.getElementById('prevBtn')?.addEventListener('click', drawPrev);
   document.getElementById('shareBtn')?.addEventListener('click', shareCurrentCard);
   document.getElementById('bookmarkBtn')?.addEventListener('click', toggleBookmark);
 
@@ -576,7 +652,11 @@ function bindEvents() {
       const fn = undoAction;
       undoAction = null;
       if (toastTimer) clearTimeout(toastTimer);
-      document.getElementById('toast').hidden = true;
+      const toast = document.getElementById('toast');
+      if (toast) {
+        try { toast.hidePopover?.(); } catch {}
+        toast.hidden = true;
+      }
       fn();
     }
   });
@@ -590,11 +670,8 @@ function bindEvents() {
   window.addEventListener('hashchange', () => {
     const target = readHashItem();
     if (target && target.id !== activeItemId) {
-      const idx = state.deck.indexOf(target.id);
-      if (idx >= 0) {
-        state.cursor = idx;
-        writeStorage();
-      }
+      pushHistory(activeItemId);
+      viewingExternal = state.deck[state.cursor] !== target.id;
       renderCard(target, true);
     }
   });
@@ -625,9 +702,16 @@ function bindEvents() {
       if (tag === 'BUTTON' || tag === 'A') return;
       event.preventDefault();
       drawNext();
+    } else if (event.key === 'ArrowLeft') {
+      if (tag === 'BUTTON' || tag === 'A') return;
+      event.preventDefault();
+      drawPrev();
     } else if (event.key === 'n' || event.key === 'N') {
       event.preventDefault();
       drawNext();
+    } else if (event.key === 'p' || event.key === 'P') {
+      event.preventDefault();
+      drawPrev();
     } else if (event.key === 'b' || event.key === 'B') {
       event.preventDefault();
       toggleBookmark();
@@ -649,8 +733,7 @@ function init() {
   const hashed = readHashItem();
   if (hashed) {
     activeItemId = hashed.id;
-    const idx = state.deck.indexOf(hashed.id);
-    if (idx >= 0) state.cursor = idx;
+    viewingExternal = state.deck[state.cursor] !== hashed.id;
   } else {
     activeItemId = state.deck[state.cursor] || ITEMS[0]?.id || '';
   }

@@ -33,6 +33,8 @@ test('nature-heuristics dataset has >= 1000 unique verified entries with complet
     enTitles.add(item.title.en.toLowerCase());
     zhBodies.add(item.body.zh);
     enBodies.add(item.body.en.toLowerCase());
+    assert.ok(item.title?.zh?.length <= 16, 'Overlong zh title: ' + item.id + ' (' + item.title?.zh + ')');
+    assert.doesNotMatch(item.title?.zh || '', /[?？]/, 'Question mark in zh title: ' + item.id);
     assert.ok(item.sci?.trim(), item.id + ' sci');
     assert.ok(item.field?.zh?.trim() && item.field?.en?.trim(), item.id + ' field');
     assert.ok(allowedTags.has(item.tag), item.id + ' tag');
@@ -48,7 +50,8 @@ test('nature-heuristics dataset has >= 1000 unique verified entries with complet
     'yellowstone-wolves-rivers',
     'mycorrhizal-network',
     'ant-pheromone-routing',
-    'fibonacci-phyllotaxis'
+    'fibonacci-phyllotaxis',
+    'mosquito-raindrop-momentum'
   ]) {
     assert.ok(ids.has(required), 'Missing required entry: ' + required);
   }

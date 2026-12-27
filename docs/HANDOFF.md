@@ -69,3 +69,5 @@ node ../webapp-kit/tools/stability-smoke.mjs nature-heuristics
 ## 已知限制與下一步
 - 法則內容目前提供 `zh-TW` 與 `en`（其他 16 語系外殼完整，內容回退英文）。
 - 轉正式版（移除 `Beta` 標記）前，依規範須先執行 5 角色黑盒假人驗貨（Persona QA）。
+
+- 2026-12-27 (v004): 依 R105/R154 補齊 `[hidden] { display: none !important; }` / `#toast:not(:popover-open):not(.show)` 防護，`stability-lint` 0 錯誤與 `stability-smoke` 8/8 通過。

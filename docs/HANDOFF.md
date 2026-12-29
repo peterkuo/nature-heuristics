@@ -71,3 +71,7 @@ node ../webapp-kit/tools/stability-smoke.mjs nature-heuristics
 - 轉正式版（移除 `Beta` 標記）前，依規範須先執行 5 角色黑盒假人驗貨（Persona QA）。
 
 - 2026-12-27 (v004): 依 R105/R154 補齊 `[hidden] { display: none !important; }` / `#toast:not(:popover-open):not(.show)` 防護，`stability-lint` 0 錯誤與 `stability-smoke` 8/8 通過。
+
+## v005 回歸檢查
+
+讓窄螢幕的長標題、工具列及操作文字可換行，避免英文字型較寬時水平溢位。
